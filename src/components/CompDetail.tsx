@@ -169,7 +169,11 @@ export function CompDetail({
                 ))}
               </div>
             )}
-            <div className="scrollbar-thin max-h-[calc(100dvh-7.5rem)] overflow-y-auto">{showPanel ? sidePanel.node : recipes}</div>
+            <div className="relative">
+              <div className="scrollbar-thin max-h-[calc(100dvh-6rem-env(safe-area-inset-bottom))] overflow-y-auto pb-6">{showPanel ? sidePanel.node : recipes}</div>
+              {/* 底部漸層：提示還可以往下捲 */}
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-6 bg-linear-to-t from-ink-900 to-transparent" />
+            </div>
           </div>
         </div>
       </div>

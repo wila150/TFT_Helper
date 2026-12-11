@@ -57,7 +57,7 @@ export function HexBoard({ comp, size = 'md' }: { comp: Comp; size?: 'sm' | 'md'
                   </div>
                   {u?.role && (
                     <span
-                      className={`absolute top-[6%] left-1/2 z-10 -translate-x-1/2 rounded px-1 text-[clamp(8px,1.4vw,11px)] font-bold leading-tight ${
+                      className={`absolute top-[2%] left-1/2 z-10 -translate-x-1/2 rounded px-1 text-[clamp(8px,1.3vw,11px)] leading-tight font-bold whitespace-nowrap shadow ${
                         u.role === 'carry' ? 'bg-gold text-ink-900' : 'bg-sky-500 text-white'
                       }`}
                     >
