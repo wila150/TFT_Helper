@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
-import { Pin, PinOff } from 'lucide-react';
+import { PencilLine, Pin, PinOff } from 'lucide-react';
+import { usePlannerStore } from '../store/usePlannerStore';
 import type { Comp } from '../types';
 import { championById, itemById } from '../data';
 import { useComponentCounts } from '../hooks/useTft';
@@ -182,4 +183,33 @@ export function CompDetail({
       {recipes}
     </div>
   );
+}
+
+/** 把陣容載入排陣頁，改成自己的版本後再「儲存為我的陣容」 */
+export function EditAsCustomButton({ comp, onDone }: { comp: Comp; onDone?: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        const p = usePlannerStore.getState();
+        p.setBoard(comp.champions.filter((u) => u.row != null && u.col != null).map((u) => ({ id: u.id, star: u.star ?? 2, items: [...u.items], row: u.row!, col: u.col! })));
+        p.setLevel(Math.max(comp.level ?? 0, comp.champions.length));
+        goPlanBoard();
+        onDone?.();
+      }}
+      className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg bg-ink-700 px-3 text-sm font-semibold text-slate-200 hover:bg-sky-600"
+      title="載入到排陣頁，修改後存成自己的陣容"
+    >
+      <PencilLine size={16} /> 改成自訂
+    </button>
+  );
+}
+
+export function goPlanBoard() {
+  const s = useTftStore.getState();
+  s.setOpenCompId(null);
+  s.setPlanView('board');
+  s.setMobileTab('plan');
+  s.setDesktopMode('plan');
+  window.scrollTo({ top: 0 });
 }

@@ -7,6 +7,7 @@ import { useTftStore } from './store/useTftStore';
 import { DesktopLayout, LandscapeLayout, MobileLayout } from './components/Layouts';
 import { PipPortal } from './components/Pinned';
 import { Tour } from './components/Tour';
+import { EndGameHost } from './components/MatchLog';
 import { tourSeen, useTourStore } from './store/useTourStore';
 import { useComponentHotkeys, useLaunchParams, useWakeLock } from './hooks/useBattleHelpers';
 
@@ -54,6 +55,7 @@ export default function App() {
       {mode === 'desktop' ? <DesktopLayout /> : mode === 'landscape' ? <LandscapeLayout /> : <MobileLayout />}
       <PipPortal />
       <Tour />
+      <EndGameHost />
     </>
   );
 }

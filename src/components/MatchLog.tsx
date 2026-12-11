@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { create } from 'zustand';
 import { Bot, ChevronDown, Download, Flag, Loader2, Trash2, Trophy, Upload } from 'lucide-react';
 import type { Comp } from '../types';
 import { championById, compsFile, itemById } from '../data';
@@ -17,8 +18,16 @@ export const PLACE_CLS = (p: number) =>
   p === 1 ? 'bg-gold text-ink-900' : p <= 4 ? 'bg-emerald-500 text-ink-900' : p <= 6 ? 'bg-slate-500 text-white' : 'bg-rose-600 text-white';
 
 // ───────────────────────── 結束這局 ─────────────────────────
+export const useEndGame = create<{ open: boolean; set: (v: boolean) => void }>((set) => ({ open: false, set: (open) => set({ open }) }));
+
+export function EndGameHost() {
+  const open = useEndGame((s) => s.open);
+  const set = useEndGame((s) => s.set);
+  return open ? <EndGameDialog onClose={() => set(false)} /> : null;
+}
+
 export function EndGameButton({ className = '' }: { className?: string }) {
-  const [open, setOpen] = useState(false);
+  const setOpen = useEndGame((s) => s.set);
   return (
     <>
       <button
@@ -28,7 +37,6 @@ export function EndGameButton({ className = '' }: { className?: string }) {
       >
         <Flag size={16} className="text-gold" /> 結束這局
       </button>
-      {open && <EndGameDialog onClose={() => setOpen(false)} />}
     </>
   );
 }

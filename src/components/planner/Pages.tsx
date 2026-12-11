@@ -9,6 +9,7 @@ import { UnlockPanel } from './UnlockPanel';
 import { AiPanel, AiSettings } from './AiPanel';
 import { MatchHistory } from '../MatchLog';
 import { RiotPanel } from '../RiotPanel';
+import { AccountPanel } from '../AccountPanel';
 
 const VIEWS: { key: PlanView; label: string; short: string; icon: typeof LayoutGrid }[] = [
   { key: 'board', label: '排陣與預測', short: '排陣', icon: LayoutGrid },
@@ -94,6 +95,7 @@ export function ReviewPage({ twoCol }: { twoCol: boolean }) {
   return (
     <div className={twoCol ? 'grid items-start gap-4 [grid-template-columns:minmax(0,1.3fr)_minmax(0,1fr)]' : 'space-y-3'}>
       <div className="space-y-3">
+        <AccountPanel />
         <MatchHistory />
         <AiPanel mode="review" />
       </div>

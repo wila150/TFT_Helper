@@ -3,7 +3,7 @@ import type { RankedComp } from '../utils/itemMatcher';
 import { carryOf } from '../utils/itemMatcher';
 import { useTftStore } from '../store/useTftStore';
 import { ChampionAvatar, ItemIcon, TierBadge } from './icons';
-import { CompDetail, CompMeta, PinButton } from './CompDetail';
+import { CompDetail, CompMeta, EditAsCustomButton, PinButton } from './CompDetail';
 
 function FitBar({ fit, matched, total, craftable }: { fit: number; matched: number; total: number; craftable: number }) {
   const pct = Math.round(fit * 100);
@@ -66,7 +66,12 @@ export function CompCard({ ranked, showFit }: { ranked: RankedComp; showFit: boo
 
       {open && (
         <div className="border-t border-ink-700 p-4">
-          <div className="mx-auto max-w-3xl">
+          <div className="mx-auto max-w-3xl space-y-3">
+            {!comp.custom && (
+              <div className="flex justify-end">
+                <EditAsCustomButton comp={comp} />
+              </div>
+            )}
             <CompDetail comp={comp} boardSize="lg" />
           </div>
         </div>

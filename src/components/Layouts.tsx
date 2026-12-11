@@ -8,12 +8,16 @@ import { carryOf } from '../utils/itemMatcher';
 import { ComponentPicker } from './ComponentPicker';
 import { CraftableList } from './CraftableList';
 import { CompCard, CompCardMobile } from './CompCard';
-import { CompDetail, PinButton } from './CompDetail';
+import { CompDetail, EditAsCustomButton, goPlanBoard, PinButton } from './CompDetail';
+import { FlowBar } from './FlowBar';
+import { useEndGame } from './MatchLog';
+import { Plus } from 'lucide-react';
 import { MobileTopBar, PinnedBanner, PipButton, WakeLockButton } from './Pinned';
 import { ChampionAvatar, TierBadge } from './icons';
 import { PlanPage, ReviewPage } from './planner/Pages';
 import { LivePanel } from './LivePanel';
 import { EndGameButton } from './MatchLog';
+import { AccountChip } from './AccountPanel';
 
 function DataFooter() {
   const date = compsFile.updatedAt ? new Date(compsFile.updatedAt).toLocaleString('zh-TW', { hour12: false }) : '—';
@@ -38,9 +42,16 @@ function CompGrid({ variant }: { variant: 'desktop' | 'portrait' | 'landscape' }
         : 'space-y-2.5';
   return (
     <section>
-      <div className="mb-3 flex items-baseline justify-between">
+      <div className="mb-3 flex items-center gap-2">
         <h2 className="text-base font-bold text-white">陣容推薦</h2>
-        <span className="text-xs text-slate-400">{hasSel ? '依目前散件契合度排序' : '依強度排序'}</span>
+        <span className="text-xs text-slate-400">{hasSel ? '依散件契合度' : '依強度'}</span>
+        <button
+          type="button"
+          onClick={goPlanBoard}
+          className="ml-auto inline-flex h-9 items-center gap-1 rounded-lg bg-sky-500/15 px-3 text-xs font-semibold text-sky-200 ring-1 ring-sky-400/40 hover:bg-sky-500/25"
+        >
+          <Plus size={14} /> 新增自訂陣容
+        </button>
       </div>
       {compsFile.source === 'mock' && (
         <p className="mb-3 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-200 ring-1 ring-amber-500/30">目前顯示的是預設範例陣容（OP.GG 資料暫時無法解析）。</p>
@@ -72,6 +83,7 @@ function DesktopQuick() {
     <div className="flex h-full min-h-0">
       <aside className="scrollbar-thin flex h-full w-[380px] shrink-0 flex-col gap-5 overflow-y-auto border-r border-ink-700 bg-ink-950/60 p-5">
         <div>
+          <FlowBar onEndGame={() => useEndGame.getState().set(true)} />
           <ComponentPicker hotkeys />
         </div>
         <CraftableList />
@@ -125,6 +137,7 @@ export function DesktopLayout() {
         >
           <GraduationCap size={16} /> 新手教學
         </button>
+        <AccountChip onOpen={() => setMode('review')} />
       </header>
       <div className="min-h-0 flex-1">
         {mode === 'quick' ? (
@@ -178,6 +191,7 @@ function CompDrawer({ split }: { split: boolean }) {
         <div className="flex h-14 shrink-0 items-center gap-2 border-b border-ink-700 px-3">
           <TierBadge custom={comp.custom} tier={comp.tier} />
           <h2 className="min-w-0 flex-1 truncate font-bold text-white">{comp.name}</h2>
+          {!comp.custom && <EditAsCustomButton comp={comp} />}
           <PinButton comp={comp} variant={split ? 'full' : 'icon'} />
           <button type="button" onClick={() => setOpen(null)} className="flex h-11 w-11 items-center justify-center rounded-xl bg-ink-700 active:bg-ink-600" aria-label="關閉">
             <X size={22} />
@@ -254,8 +268,10 @@ function CraftTab({ split }: { split: boolean }) {
 
 function TabContent({ split }: { split: boolean }) {
   const tab = useTftStore((s) => s.mobileTab);
+  const endGame = useEndGame((s) => s.set);
   return (
     <>
+      {(tab === 'comps' || tab === 'craft' || tab === 'pinned') && <FlowBar onEndGame={() => endGame(true)} />}
       {tab === 'comps' && <CompGrid variant={split ? 'landscape' : 'portrait'} />}
       {tab === 'craft' && <CraftTab split={split} />}
       {tab === 'pinned' && <PinnedTab split={split} />}
