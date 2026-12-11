@@ -212,11 +212,11 @@ export function LivePanel({ comp }: { comp: Comp }) {
           </button>
         </span>
       </div>
-      <div className="grid grid-cols-[repeat(auto-fill,minmax(52px,1fr))] gap-1.5">
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(52px,1fr))] gap-1.5" data-tour="live-avatars">
         {comp.champions.map((cu) => {
           const u = onBoard(cu.id);
           return (
-            <button key={cu.id} type="button" onClick={() => cycle(cu.id)} className={`animate-pop relative flex flex-col items-center rounded-xl p-1 ${u ? 'bg-accent/15' : 'opacity-40 grayscale'}`}>
+            <button key={cu.id} type="button" data-tour={cu.role === 'carry' ? 'live-avatar' : undefined} onClick={() => cycle(cu.id)} className={`animate-pop relative flex flex-col items-center rounded-xl p-1 ${u ? 'bg-accent/15' : 'opacity-40 grayscale'}`}>
               <ChampionAvatar id={cu.id} size={44} highlight={cu.role} star={u?.star} title={false} />
               <span className="mt-1 w-full truncate text-center text-[10px] text-slate-300">{championById.get(cu.id)?.name}</span>
             </button>
@@ -255,7 +255,7 @@ export function LivePanel({ comp }: { comp: Comp }) {
 
       {/* 即時結果 */}
       {board.length > 0 && (
-        <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
+        <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3" data-tour="live-results">
           <div className="rounded-xl bg-ink-900/70 p-2">
             <div className="text-[10px] text-slate-400">預估名次 / 前四</div>
             <div className="text-lg font-black text-white tabular-nums">

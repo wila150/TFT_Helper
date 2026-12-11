@@ -11,7 +11,7 @@ export function AiSettings() {
   const setAi = usePlannerStore((s) => s.setAi);
   const [show, setShow] = useState(false);
   return (
-    <Card title="AI 設定" icon={<KeyRound size={18} className="text-accent" />}>
+    <Card title="AI 設定" icon={<KeyRound size={18} className="text-accent" />} tour="ai-settings">
       <div className="mb-2 flex gap-2">
         {(['anthropic', 'openai'] as AiProvider[]).map((p) => (
           <button

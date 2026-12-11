@@ -73,3 +73,42 @@
 .animate-slide-up {
   animation: slide-up 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
+
+/* ── 新手教學動畫 ── */
+@keyframes tour-tap {
+  0% { transform: translate(18px, 28px) scale(1); opacity: 0; }
+  35% { transform: translate(0, 0) scale(1); opacity: 1; }
+  55% { transform: translate(0, 0) scale(0.82); }
+  75% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(0, 0) scale(1); opacity: 1; }
+}
+.tour-finger { animation: tour-tap 0.9s ease-out both; filter: drop-shadow(0 4px 6px rgba(0,0,0,.6)); }
+@keyframes tour-pulse {
+  0%, 100% { outline: 2px solid rgba(34,211,238,0.0); outline-offset: 2px; }
+  50% { outline: 2px solid rgba(34,211,238,0.7); outline-offset: 8px; }
+}
+.tour-spot { animation: tour-pulse 1.6s ease-in-out infinite; }
+@keyframes tour-install-finger {
+  0%, 10% { right: -8px; bottom: -14px; opacity: 0; }
+  25%, 40% { right: 0px; bottom: -6px; opacity: 1; transform: scale(1); }
+  45% { transform: scale(0.85); }
+  50%, 60% { right: 0px; bottom: -6px; transform: scale(1); }
+  75%, 85% { right: 36px; bottom: 4px; transform: scale(1); }
+  88% { transform: scale(0.85); }
+  100% { right: 36px; bottom: 4px; opacity: 1; transform: scale(1); }
+}
+.tour-install-finger { animation: tour-install-finger 3.2s ease-in-out infinite; }
+@keyframes tour-install-sheet {
+  0%, 48% { transform: translateY(120%); opacity: 0; }
+  58%, 100% { transform: translateY(0); opacity: 1; }
+}
+.tour-install-sheet { animation: tour-install-sheet 3.2s ease-in-out infinite; }
+@keyframes tour-install-icon {
+  0%, 40% { box-shadow: 0 0 0 0 rgba(34,211,238,0.7); }
+  48% { box-shadow: 0 0 0 6px rgba(34,211,238,0); }
+  100% { box-shadow: 0 0 0 0 rgba(34,211,238,0); }
+}
+.tour-install-icon { animation: tour-install-icon 3.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .tour-finger, .tour-spot, .tour-install-finger, .tour-install-sheet, .tour-install-icon { animation: none; }
+}

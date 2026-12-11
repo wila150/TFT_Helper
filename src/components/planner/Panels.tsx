@@ -8,9 +8,9 @@ import { ChampionAvatar, TierBadge } from '../icons';
 
 const STYLE_CLS = ['bg-ink-700 text-slate-400', 'bg-amber-800/70 text-amber-100', 'bg-amber-700/80 text-amber-50', 'bg-slate-300 text-ink-900', 'bg-gold text-ink-900', 'bg-linear-to-r from-fuchsia-400 to-cyan-300 text-ink-900'];
 
-export function Card({ title, icon, children, right }: { title: string; icon?: ReactNode; children: ReactNode; right?: ReactNode }) {
+export function Card({ title, icon, children, right, tour }: { title: string; icon?: ReactNode; children: ReactNode; right?: ReactNode; tour?: string }) {
   return (
-    <section className="rounded-2xl bg-ink-800 p-3 ring-1 ring-ink-700 sm:p-4">
+    <section className="rounded-2xl bg-ink-800 p-3 ring-1 ring-ink-700 sm:p-4" data-tour={tour}>
       <div className="mb-3 flex items-center gap-2">
         {icon}
         <h3 className="flex-1 text-sm font-bold text-white">{title}</h3>

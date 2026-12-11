@@ -26,13 +26,14 @@ export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolea
           <RotateCcw size={14} /> 一鍵清空
         </button>
       </div>
-      <div className={`grid grid-cols-3 ${big ? 'gap-3' : 'gap-2'}`}>
+      <div className={`grid grid-cols-3 ${big ? 'gap-3' : 'gap-2'}`} data-tour="comp-grid">
         {componentItems.map((it, idx) => {
           const n = counts[it.id] ?? 0;
           return (
             <div key={it.id} className="relative">
               <button
                 type="button"
+                data-tour={`comp-${idx}`}
                 onClick={() => add(it.id)}
                 onContextMenu={(e) => {
                   e.preventDefault();

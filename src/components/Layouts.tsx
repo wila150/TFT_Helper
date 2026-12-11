@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
-import { Bot, ClipboardList, Hammer, LayoutGrid, Pin, Swords, X, Zap } from 'lucide-react';
+import { Bot, ClipboardList, GraduationCap, Hammer, LayoutGrid, Pin, Swords, X, Zap } from 'lucide-react';
+import { useTourStore } from '../store/useTourStore';
 import { championsFile, compById, compsFile, withBase } from '../data';
 import { usePinnedComp, useRankedComps } from '../hooks/useTft';
 import { useTftStore, type DesktopMode, type MobileTab } from '../store/useTftStore';
@@ -12,6 +13,7 @@ import { MobileTopBar, PinnedBanner, PipButton, WakeLockButton } from './Pinned'
 import { ChampionAvatar, TierBadge } from './icons';
 import { PlanPage, ReviewPage } from './planner/Pages';
 import { LivePanel } from './LivePanel';
+import { EndGameButton } from './MatchLog';
 
 function DataFooter() {
   const date = compsFile.updatedAt ? new Date(compsFile.updatedAt).toLocaleString('zh-TW', { hour12: false }) : '—';
@@ -116,6 +118,13 @@ export function DesktopLayout() {
           ))}
         </nav>
         <span className="ml-auto hidden text-xs text-slate-500 xl:block">{MODES.find((m) => m.key === mode)?.hint}</span>
+        <button
+          type="button"
+          onClick={() => useTourStore.getState().start()}
+          className="ml-auto inline-flex h-9 items-center gap-1.5 rounded-lg bg-ink-800 px-3 text-sm text-slate-300 ring-1 ring-ink-600 hover:text-white xl:ml-3"
+        >
+          <GraduationCap size={16} /> 新手教學
+        </button>
       </header>
       <div className="min-h-0 flex-1">
         {mode === 'quick' ? (
@@ -217,6 +226,7 @@ function PinnedTab({ split }: { split: boolean }) {
         sidePanel={split ? { label: '賽中面板', node: <LivePanel comp={pinned} /> } : undefined}
       />
       <div className="flex flex-wrap gap-2">
+        <EndGameButton />
         {!split && <PinButton comp={pinned} variant="full" />}
         <WakeLockButton />
         <PipButton />

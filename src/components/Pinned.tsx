@@ -7,6 +7,7 @@ import { useComponentCounts, usePinnedComp } from '../hooks/useTft';
 import { closePip, openPip, pipSupported, usePipStore, wakeLockSupported } from '../hooks/useBattleHelpers';
 import { HexBoard } from './HexBoard';
 import { LivePanel } from './LivePanel';
+import { EndGameButton } from './MatchLog';
 import { carryOf } from '../utils/itemMatcher';
 import { useTftStore } from '../store/useTftStore';
 import { ChampionAvatar, ItemIcon, TierBadge } from './icons';
@@ -41,6 +42,7 @@ export function PinnedBanner({ comp }: { comp: Comp | null }) {
             ))}
           </div>
         )}
+        <EndGameButton />
         <PipButton />
         <button type="button" onClick={() => setOpen(!open)} className="rounded-lg bg-ink-700 p-2 hover:bg-ink-600" title={open ? '收合' : '展開'}>
           {open ? <ChevronUp size={18} /> : <ChevronDown size={18} />}

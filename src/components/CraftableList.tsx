@@ -16,7 +16,7 @@ export function CraftableList({ onOpenComp }: { onOpenComp?: (compId: string) =>
   const openComp = onOpenComp ?? setOpenCompId;
 
   return (
-    <section>
+    <section data-tour="craftable">
       <h2 className="mb-2 text-sm font-bold tracking-wide text-slate-200">
         可合成成裝 <span className="ml-1 text-xs font-normal text-slate-400">{craftable.length} 種</span>
       </h2>

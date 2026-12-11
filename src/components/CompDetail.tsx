@@ -46,6 +46,7 @@ export function PinButton({ comp, variant = 'icon' }: { comp: Comp; variant?: 'i
         togglePin(comp.id);
       }}
       aria-pressed={pinned}
+      data-tour="pin-btn"
       className={`animate-pop inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg font-semibold transition-colors ${base} ${
         variant === 'full' ? 'h-11 px-4 text-sm' : 'h-10 w-10'
       }`}
@@ -115,7 +116,7 @@ export function CompDetail({
     </div>
   );
   const board = (
-    <div className="rounded-xl bg-ink-850 p-2 ring-1 ring-ink-700">
+    <div className="rounded-xl bg-ink-850 p-2 ring-1 ring-ink-700" data-tour="pinned-board">
       <HexBoard comp={comp} size={boardSize} />
     </div>
   );

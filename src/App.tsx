@@ -5,6 +5,8 @@ import { useLayoutMode } from './hooks/useTft';
 import { useTftStore } from './store/useTftStore';
 import { DesktopLayout, LandscapeLayout, MobileLayout } from './components/Layouts';
 import { PipPortal } from './components/Pinned';
+import { Tour } from './components/Tour';
+import { tourSeen, useTourStore } from './store/useTourStore';
 import { useComponentHotkeys, useLaunchParams, useWakeLock } from './hooks/useBattleHelpers';
 
 function NoData() {
@@ -26,6 +28,12 @@ export default function App() {
   useLaunchParams();
   useComponentHotkeys(mode === 'desktop');
   useWakeLock(keepAwake);
+  useEffect(() => {
+    if (hasData && !tourSeen() && !new URLSearchParams(location.search).has('tab')) {
+      const t = setTimeout(() => useTourStore.getState().start(), 600);
+      return () => clearTimeout(t);
+    }
+  }, []);
   const pinnedCompId = useTftStore((s) => s.pinnedCompId);
   const unpin = useTftStore((s) => s.unpin);
   const setOpen = useTftStore((s) => s.setOpenCompId);
@@ -44,6 +52,7 @@ export default function App() {
     <>
       {mode === 'desktop' ? <DesktopLayout /> : mode === 'landscape' ? <LandscapeLayout /> : <MobileLayout />}
       <PipPortal />
+      <Tour />
     </>
   );
 }
