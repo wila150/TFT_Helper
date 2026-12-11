@@ -1,7 +1,11 @@
 import { useState } from 'react';
-import { ChevronDown, ChevronUp, Pin, X } from 'lucide-react';
+import { createPortal } from 'react-dom';
+import { ChevronDown, ChevronUp, PictureInPicture2, Pin, Sun, X } from 'lucide-react';
 import type { Comp } from '../types';
-import { championById } from '../data';
+import { championById, compById, itemById } from '../data';
+import { useComponentCounts } from '../hooks/useTft';
+import { closePip, openPip, pipSupported, usePipStore, wakeLockSupported } from '../hooks/useBattleHelpers';
+import { HexBoard } from './HexBoard';
 import { carryOf } from '../utils/itemMatcher';
 import { useTftStore } from '../store/useTftStore';
 import { ChampionAvatar, ItemIcon, TierBadge } from './icons';
@@ -36,6 +40,7 @@ export function PinnedBanner({ comp }: { comp: Comp | null }) {
             ))}
           </div>
         )}
+        <PipButton />
         <button type="button" onClick={() => setOpen(!open)} className="rounded-lg bg-ink-700 p-2 hover:bg-ink-600" title={open ? '收合' : '展開'}>
           {open ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
         </button>
@@ -85,5 +90,78 @@ export function MobileTopBar({ comp }: { comp: Comp }) {
         </button>
       </div>
     </div>
+  );
+}
+
+// ───────────────────────── 對戰中便利工具 ─────────────────────────
+/** 置頂小視窗內容：主C、三神裝、棋盤 */
+export function PinnedMini({ comp }: { comp: Comp | null }) {
+  const counts = useComponentCounts();
+  if (!comp) {
+    return <div className="flex h-screen items-center justify-center p-4 text-center text-sm text-slate-400">尚未釘選本局陣容，回主視窗挑一套陣容並釘選。</div>;
+  }
+  const carriers = comp.champions.filter((u) => u.role && u.items.length);
+  return (
+    <div className="space-y-2 p-2">
+      <div className="flex items-center gap-2">
+        <TierBadge tier={comp.tier} size="sm" />
+        <span className="truncate text-sm font-bold text-white">{comp.name}</span>
+      </div>
+      <HexBoard comp={comp} size="sm" />
+      <div className="space-y-1">
+        {carriers.map((u) => (
+          <div key={u.id} className="flex items-center gap-1.5">
+            <ChampionAvatar id={u.id} size={26} highlight={u.role} title={false} />
+            {u.items.map((id, i) => {
+              const it = itemById.get(id);
+              const ok = it?.composition.length === 2 && (it.composition[0] === it.composition[1] ? (counts[it.composition[0]] ?? 0) >= 2 : it.composition.every((c) => counts[c]));
+              return <ItemIcon key={i} id={id} size={24} className={ok ? 'rounded-md ring-2 ring-emerald-400' : ''} />;
+            })}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** 把 PinnedMini 渲染進置頂小視窗 */
+export function PipPortal() {
+  const pip = usePipStore((s) => s.pip);
+  const pinnedId = useTftStore((s) => s.pinnedCompId);
+  if (!pip) return null;
+  return createPortal(<PinnedMini comp={pinnedId ? compById.get(pinnedId) ?? null : null} />, pip.document.body);
+}
+
+export function PipButton({ className = '' }: { className?: string }) {
+  const pip = usePipStore((s) => s.pip);
+  if (!pipSupported()) return null;
+  return (
+    <button
+      type="button"
+      onClick={() => (pip ? closePip() : openPip())}
+      className={`inline-flex h-10 items-center gap-1.5 rounded-lg px-3 text-sm font-semibold ${pip ? 'bg-accent text-ink-900' : 'bg-ink-700 text-slate-200 hover:bg-ink-600'} ${className}`}
+      title="開一個永遠置頂的小視窗（遊戲請用無邊框視窗模式）"
+    >
+      <PictureInPicture2 size={16} />
+      {pip ? '關閉小視窗' : '置頂小視窗'}
+    </button>
+  );
+}
+
+export function WakeLockButton() {
+  const on = useTftStore((s) => s.keepAwake);
+  const set = useTftStore((s) => s.setKeepAwake);
+  if (!wakeLockSupported()) return null;
+  return (
+    <button
+      type="button"
+      onClick={() => set(!on)}
+      aria-pressed={on}
+      className={`inline-flex h-10 items-center gap-1.5 rounded-lg px-3 text-sm font-semibold ${on ? 'bg-amber-400 text-ink-900' : 'bg-ink-700 text-slate-200'}`}
+      title="切在這個畫面時，螢幕不會自動關閉"
+    >
+      <Sun size={16} />
+      {on ? '常亮中' : '螢幕常亮'}
+    </button>
   );
 }

@@ -18,6 +18,9 @@ interface TftState {
   planView: PlanView;
   /** 手機版頂部迷你條是否收合 */
   topBarCollapsed: boolean;
+  /** 螢幕常亮 */
+  keepAwake: boolean;
+  setKeepAwake: (v: boolean) => void;
   /** 目前展開/開啟詳細的陣容（不儲存） */
   openCompId: string | null;
 
@@ -45,6 +48,8 @@ export const useTftStore = create<TftState>()(
       planView: 'board',
       topBarCollapsed: false,
       openCompId: null,
+      keepAwake: false,
+      setKeepAwake: (keepAwake) => set({ keepAwake }),
 
       addComponent: (id) =>
         set((s) =>
@@ -79,6 +84,7 @@ export const useTftStore = create<TftState>()(
         desktopMode: s.desktopMode,
         planView: s.planView,
         topBarCollapsed: s.topBarCollapsed,
+        keepAwake: s.keepAwake,
       }),
     },
   ),

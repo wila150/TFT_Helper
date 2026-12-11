@@ -4,7 +4,7 @@ import { useComponentCounts } from '../hooks/useTft';
 import { useTftStore } from '../store/useTftStore';
 
 /** 9 宮格基礎散件點擊器：點擊 +1、右鍵或「−」-1 */
-export function ComponentPicker({ big = false }: { big?: boolean }) {
+export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolean; hotkeys?: boolean }) {
   const counts = useComponentCounts();
   const total = useTftStore((s) => s.selectedComponents.length);
   const add = useTftStore((s) => s.addComponent);
@@ -27,7 +27,7 @@ export function ComponentPicker({ big = false }: { big?: boolean }) {
         </button>
       </div>
       <div className={`grid grid-cols-3 ${big ? 'gap-3' : 'gap-2'}`}>
-        {componentItems.map((it) => {
+        {componentItems.map((it, idx) => {
           const n = counts[it.id] ?? 0;
           return (
             <div key={it.id} className="relative">
@@ -49,7 +49,10 @@ export function ComponentPicker({ big = false }: { big?: boolean }) {
                   draggable={false}
                   className={`rounded-lg ${big ? 'h-[52%] w-[52%] min-h-12 min-w-12' : 'h-11 w-11'} ${n ? '' : 'opacity-80'}`}
                 />
-                <span className={`w-full truncate text-center ${big ? 'text-sm' : 'text-[11px]'} text-slate-300`}>{it.name}</span>
+                <span className={`w-full truncate text-center ${big ? 'text-sm' : 'text-[11px]'} text-slate-300`}>
+                  {hotkeys && <kbd className="mr-1 rounded bg-ink-900 px-1 font-mono text-[10px] text-slate-500">{idx + 1}</kbd>}
+                  {it.name}
+                </span>
               </button>
               {n > 0 && (
                 <>
@@ -76,6 +79,7 @@ export function ComponentPicker({ big = false }: { big?: boolean }) {
           );
         })}
       </div>
+      {hotkeys && <p className="mt-2 text-[11px] text-slate-500">快捷鍵：1–9 加入散件、Shift+數字 減少、0 清空</p>}
     </section>
   );
 }

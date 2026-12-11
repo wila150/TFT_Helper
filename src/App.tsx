@@ -4,6 +4,8 @@ import { compById, hasData } from './data';
 import { useLayoutMode } from './hooks/useTft';
 import { useTftStore } from './store/useTftStore';
 import { DesktopLayout, LandscapeLayout, MobileLayout } from './components/Layouts';
+import { PipPortal } from './components/Pinned';
+import { useComponentHotkeys, useLaunchParams, useWakeLock } from './hooks/useBattleHelpers';
 
 function NoData() {
   return (
@@ -20,6 +22,10 @@ function NoData() {
 
 export default function App() {
   const mode = useLayoutMode();
+  const keepAwake = useTftStore((s) => s.keepAwake);
+  useLaunchParams();
+  useComponentHotkeys(mode === 'desktop');
+  useWakeLock(keepAwake);
   const pinnedCompId = useTftStore((s) => s.pinnedCompId);
   const unpin = useTftStore((s) => s.unpin);
   const setOpen = useTftStore((s) => s.setOpenCompId);
@@ -33,6 +39,10 @@ export default function App() {
   useEffect(() => setOpen(null), [mode, setOpen]);
 
   if (!hasData) return <NoData />;
-  if (mode === 'desktop') return <DesktopLayout />;
-  return mode === 'landscape' ? <LandscapeLayout /> : <MobileLayout />;
+  return (
+    <>
+      {mode === 'desktop' ? <DesktopLayout /> : mode === 'landscape' ? <LandscapeLayout /> : <MobileLayout />}
+      <PipPortal />
+    </>
+  );
 }

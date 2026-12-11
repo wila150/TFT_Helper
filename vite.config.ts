@@ -29,6 +29,11 @@ export default defineConfig({
         orientation: 'any',
         start_url: base,
         scope: base,
+        shortcuts: [
+          { name: '本局釘選', short_name: '釘選', url: `${base}?tab=pinned`, icons: [{ src: 'pwa-192.png', sizes: '192x192' }] },
+          { name: '散件合成', short_name: '散件', url: `${base}?tab=craft`, icons: [{ src: 'pwa-192.png', sizes: '192x192' }] },
+          { name: '機率計算', short_name: '機率', url: `${base}?tab=odds`, icons: [{ src: 'pwa-192.png', sizes: '192x192' }] },
+        ],
         icons: [
           { src: 'pwa-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512.png', sizes: '512x512', type: 'image/png' },

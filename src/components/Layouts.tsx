@@ -8,7 +8,7 @@ import { ComponentPicker } from './ComponentPicker';
 import { CraftableList } from './CraftableList';
 import { CompCard, CompCardMobile } from './CompCard';
 import { CompDetail, PinButton } from './CompDetail';
-import { MobileTopBar, PinnedBanner } from './Pinned';
+import { MobileTopBar, PinnedBanner, PipButton, WakeLockButton } from './Pinned';
 import { ChampionAvatar, TierBadge } from './icons';
 import { PlanPage, ReviewPage } from './planner/Pages';
 
@@ -68,7 +68,9 @@ function DesktopQuick() {
   return (
     <div className="flex h-full min-h-0">
       <aside className="scrollbar-thin flex h-full w-[380px] shrink-0 flex-col gap-5 overflow-y-auto border-r border-ink-700 bg-ink-950/60 p-5">
-        <ComponentPicker />
+        <div>
+          <ComponentPicker hotkeys />
+        </div>
         <CraftableList />
       </aside>
       <main className="scrollbar-thin h-full min-w-0 flex-1 overflow-y-auto">
@@ -206,7 +208,11 @@ function PinnedTab({ split }: { split: boolean }) {
   return (
     <div className="space-y-3">
       <CompDetail comp={pinned} boardSize="lg" showHeader split={split} />
-      {!split && <PinButton comp={pinned} variant="full" />}
+      <div className="flex flex-wrap gap-2">
+        {!split && <PinButton comp={pinned} variant="full" />}
+        <WakeLockButton />
+        <PipButton />
+      </div>
     </div>
   );
 }
