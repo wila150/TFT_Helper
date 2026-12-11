@@ -59,6 +59,8 @@ export function PinButton({ comp, variant = 'icon' }: { comp: Comp; variant?: 'i
 export function CompMeta({ comp }: { comp: Comp }) {
   return (
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400">
+      {comp.isReroll && <span className="rounded bg-emerald-500/15 px-1.5 text-emerald-300">重抽</span>}
+      {comp.level != null && !comp.isReroll && <span className="rounded bg-sky-500/15 px-1.5 text-sky-300">升 {comp.level}</span>}
       {comp.avgPlacement != null && (
         <span>
           平均名次 <b className="text-slate-100">{comp.avgPlacement.toFixed(2)}</b>

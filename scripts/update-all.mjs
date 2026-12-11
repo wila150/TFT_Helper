@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 /**
  * TFT 資料同步腳本
- * 1. CommunityDragon：最新賽季英雄 / 裝備（繁中）→ src/data/champions.json、items.json，圖片下載到 public/assets/**
- * 2. OP.GG：強勢陣容 → src/data/comps.json（抓不到時輸出 scripts/opgg_debug.json 並產生 3 套預設陣容）
+ * 主要來源 OP.GG（與遊戲當前賽季同步）：
+ *   英雄 / 裝備 / 陣容（Tier、平均名次、主C主坦、三神裝、站位）→ src/data/*.json，圖片 → public/assets/**
+ * 備援：OP.GG 解析失敗時輸出 scripts/opgg_debug.json，改用 CommunityDragon 英雄裝備 + 3 套預設陣容。
  *
  * 用法：npm run sync            （已存在的圖片會略過）
  *       npm run sync -- --force  （強制重新下載所有圖片）
@@ -11,6 +12,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { OPGG_BASE, cleanText, jsonAfter, normOpggTier, objectsWithKey, positionsFromDetail, rscText, ROLE_MAP, cellToRowCol } from './opgg.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -115,6 +117,17 @@ async function downloadImage(candidates, dest) {
     }
   }
   return 'failed';
+}
+
+async function downloadUrl(url, dest) {
+  if (!FORCE && (await exists(dest))) return 'cached';
+  try {
+    const buf = await fetchWithRetry(url, { as: 'buffer' });
+    await fs.writeFile(dest, buf);
+    return 'downloaded';
+  } catch {
+    return 'failed';
+  }
 }
 
 const safeFile = (id) => id.replace(/[^A-Za-z0-9_\-]/g, '_');
@@ -590,25 +603,231 @@ export function buildMockComps(champions, items) {
   return comps;
 }
 
+
+// ───────────────────────────── OP.GG 主流程 ─────────────────────────────
+const OPGG_COMPONENTS = [
+  'DA_Component_BFSword',
+  'DA_Component_RecurveBow',
+  'DA_Component_NeedlesslyLargeRod',
+  'DA_Component_TearOfTheGoddess',
+  'DA_Component_ChainVest',
+  'DA_Component_NegatronCloak',
+  'DA_Component_GiantsBelt',
+  'DA_Component_SparringGloves',
+  'DA_Component_Spatula',
+];
+const OPGG_TANK_COMPONENTS = new Set(['DA_Component_ChainVest', 'DA_Component_NegatronCloak', 'DA_Component_GiantsBelt']);
+
+async function opggPage(url) {
+  const html = await fetchWithRetry(url, {
+    as: 'text',
+    headers: { 'Accept-Language': 'zh-TW,zh;q=0.9', Accept: 'text/html,application/xhtml+xml' },
+  });
+  return { html, rsc: rscText(html) };
+}
+
+const extOf = (url, def) => (url?.match(/\.(png|jpe?g|webp|svg)(?:\?|$)/i)?.[1] ?? def).toLowerCase();
+
+export async function syncFromOpgg() {
+  log('抓取 OP.GG 陣容列表 …');
+  const list = await opggPage(`${OPGG_BASE}/comps`);
+  const payload = jsonAfter(list.rsc, '"payload":');
+  const tables = payload?.tables;
+  const value = payload?.value;
+  if (!tables?.champions?.length || !Array.isArray(value?.comps) || !value.comps.length) {
+    const err = new Error('陣容頁 RSC 中找不到 payload.tables / value.comps（OP.GG 結構可能已變動）');
+    err.debug = { reason: err.message, fetchedAt: new Date().toISOString(), hasNextData: /__NEXT_DATA__/.test(list.html), rscLength: list.rsc.length, rscHead: list.rsc.slice(0, 20000) };
+    throw err;
+  }
+  const season = value.comps.map((c) => c.teamCode?.match(/TFTSet(\d+)/)?.[1]).find(Boolean) ?? '';
+  const patch = list.rsc.match(/"game_version":"([^"]+)"/)?.[1] ?? '';
+
+  // ---- 裝備（完整合成表）----
+  log('抓取 OP.GG 裝備表 …');
+  let itemObjs = [];
+  try {
+    const itemPage = await opggPage(`${OPGG_BASE}/item`);
+    itemObjs = objectsWithKey(itemPage.rsc, (o) => typeof o.key === 'string' && o.key.startsWith('DA_') && typeof o.name === 'string' && 'compositions' in o);
+  } catch (e) {
+    warn('裝備頁抓取失敗，改用陣容頁的裝備資料：', e.message);
+  }
+  const itemByKey = new Map();
+  for (const o of itemObjs) if (!itemByKey.has(o.key)) itemByKey.set(o.key, o);
+  // 陣容頁 tables.items 也合併進來（含 componentItems）
+  for (const it of tables.items || []) {
+    if (!itemByKey.has(it.key)) itemByKey.set(it.key, { ...it, compositions: it.components ?? it.compositions ?? [] });
+    for (const c of it.componentItems || []) if (!itemByKey.has(c.key)) itemByKey.set(c.key, { ...c, category: 'component', compositions: [] });
+  }
+
+  const KEEP = new Set(['core', 'emblem', 'component']);
+  const items = [];
+  for (const o of itemByKey.values()) {
+    const isComponent = o.key.startsWith('DA_Component_') || o.category === 'component';
+    const comp = Array.isArray(o.compositions) ? o.compositions : [];
+    if (!isComponent && !(KEEP.has(o.category) && comp.length === 2)) continue;
+    if (!o.name || /CHANGEME/i.test(o.key)) continue;
+    items.push({
+      id: o.key,
+      name: o.name,
+      desc: [cleanText(o.description), cleanText(o.statDescription)].filter(Boolean).join('\n'),
+      icon: `/assets/items/${safeFile(o.key)}.${extOf(o.imageUrl, 'png')}`,
+      composition: isComponent ? [] : comp,
+      isComponent,
+      isEmblem: o.category === 'emblem' || /Emblem/i.test(o.key),
+      _url: o.imageUrl,
+    });
+  }
+  const components = OPGG_COMPONENTS.filter((k) => items.some((i) => i.id === k));
+  if (components.length < 9) warn(`基礎散件只找到 ${components.length}/9 個`);
+
+  // ---- 英雄 ----
+  const traitName = (idx) => tables.traits?.[idx]?.name;
+  const champions = [];
+  const seenImg = new Set();
+  const pushChamp = (c, traits) => {
+    if (!c?.key || !c.name || seenImg.has(c.imageUrl)) return;
+    seenImg.add(c.imageUrl);
+    const st = c.combatStats || {};
+    const range = Number(st.range ?? 1);
+    champions.push({
+      id: c.key,
+      name: c.name,
+      cost: Number(c.cost) || 1,
+      traits,
+      role: range > 1 ? 'carry' : Number(st.armor) >= 50 || Number(st.health) >= 800 ? 'tank' : 'fighter',
+      range,
+      icon: `/assets/champions/${safeFile(c.key)}.${extOf(c.imageUrl, 'jpg')}`,
+      _url: c.imageUrl,
+    });
+  };
+  for (const c of tables.champions) pushChamp(c, (c.traits || []).map((t) => traitName(t.trait ?? t)).filter(Boolean));
+  for (const c of value.champions || []) pushChamp(c, []);
+  champions.sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'zh-Hant'));
+  const champById = new Map(champions.map((c) => [c.id, c]));
+  const itemsById = new Map(items.map((i) => [i.id, i]));
+
+  // ---- 陣容 ----
+  const comps = value.comps.map((c) => {
+    const units = (c.units || [])
+      .map((u) => {
+        const key = tables.champions[u.champion]?.key;
+        if (!key) return null;
+        const rc = cellToRowCol(u.cell);
+        return {
+          id: key,
+          items: (u.items || []).map((i) => tables.items?.[i]?.key).filter((k) => k && itemsById.has(k)).slice(0, 3),
+          row: rc?.row ?? null,
+          col: rc?.col ?? null,
+          star: Number(u.star) || null,
+          role: ROLE_MAP[u.role] ?? null,
+        };
+      })
+      .filter(Boolean);
+    const st = c.stats || {};
+    return {
+      id: String(c.id),
+      name: c.name,
+      tier: normOpggTier(c.integratedTier?.tier ?? st.tier),
+      avgPlacement: st.avgPlacement != null ? Math.round(st.avgPlacement * 100) / 100 : null,
+      top4Rate: st.top4Rate ?? null,
+      winRate: st.winRate ?? null,
+      level: c.level ?? null,
+      isReroll: Boolean(c.isReroll),
+      champions: units,
+    };
+  }).filter((c) => c.champions.length >= 3);
+
+  // ---- 站位（從陣容詳細頁的前/中期棋盤）----
+  log(`抓取 ${comps.length} 套陣容的站位 …`);
+  let posHit = 0;
+  await pool(comps, 4, async (comp) => {
+    try {
+      const { rsc } = await opggPage(`${OPGG_BASE}/comps/${comp.id}`);
+      const pos = positionsFromDetail(rsc);
+      const taken = new Set();
+      // 先放主C / 主坦，再放其他
+      const order = [...comp.champions].sort((a, b) => (a.role ? 0 : 1) - (b.role ? 0 : 1));
+      for (const u of order) {
+        const rc = pos.get(u.id);
+        if (rc && !taken.has(`${rc.row},${rc.col}`)) {
+          u.row = rc.row;
+          u.col = rc.col;
+          taken.add(`${rc.row},${rc.col}`);
+          posHit++;
+        }
+      }
+    } catch (e) {
+      warn(`站位抓取失敗 ${comp.name}: ${e.message}`);
+    }
+    // 主坦裝備判定（OP.GG 沒標 tank 時）
+    if (!comp.champions.some((u) => u.role === 'tank')) {
+      const tank = comp.champions
+        .filter((u) => u.role !== 'carry' && u.items.length)
+        .map((u) => ({ u, s: u.items.reduce((n, id) => n + (itemsById.get(id)?.composition || []).filter((x) => OPGG_TANK_COMPONENTS.has(x)).length, 0) }))
+        .sort((a, b) => b.s - a.s)[0];
+      if (tank?.s) tank.u.role = 'tank';
+    }
+    autoPlace(comp.champions, champById);
+  });
+  log(`站位：${posHit} 個英雄取得 OP.GG 座標，其餘自動擺位`);
+
+  // ---- 圖片 ----
+  await fs.mkdir(CHAMP_IMG_DIR, { recursive: true });
+  await fs.mkdir(ITEM_IMG_DIR, { recursive: true });
+  const stat = { downloaded: 0, cached: 0, failed: 0 };
+  const failed = [];
+  await pool([...champions, ...items], 8, async (e) => {
+    const dir = e.icon.startsWith('/assets/champions/') ? CHAMP_IMG_DIR : ITEM_IMG_DIR;
+    const r = e._url ? await downloadUrl(e._url, path.join(dir, path.basename(e.icon))) : 'failed';
+    stat[r]++;
+    if (r === 'failed') failed.push(e.id);
+  });
+  log(`圖片：新下載 ${stat.downloaded}、已存在 ${stat.cached}、失敗 ${stat.failed}`);
+  if (failed.length) warn('下載失敗：', failed.slice(0, 20).join(', '));
+
+  const strip = ({ _url, ...rest }) => rest;
+  const now = new Date().toISOString();
+  return {
+    champions: { set: { number: season, name: patch ? `版本 ${patch}` : '', mutator: `TFTSet${season}` }, updatedAt: now, champions: champions.map(strip) },
+    items: { updatedAt: now, components, items: items.map(strip) },
+    comps: { updatedAt: now, source: 'opgg', patch, comps },
+  };
+}
+
 // ───────────────────────────── main ─────────────────────────────
 async function main() {
   const t0 = Date.now();
+  const debugFile = path.join(__dirname, 'opgg_debug.json');
+  try {
+    const out = await syncFromOpgg();
+    await writeJson(path.join(DATA_DIR, 'champions.json'), out.champions);
+    await writeJson(path.join(DATA_DIR, 'items.json'), out.items);
+    await writeJson(path.join(DATA_DIR, 'comps.json'), out.comps);
+    log(`✔ OP.GG：Set ${out.champions.set.number}（${out.comps.patch}）英雄 ${out.champions.champions.length}、裝備 ${out.items.items.length}、陣容 ${out.comps.comps.length}`);
+    log(`完成，耗時 ${((Date.now() - t0) / 1000).toFixed(1)}s`);
+    return;
+  } catch (e) {
+    warn(`OP.GG 同步失敗：${e.message}`);
+    await writeJson(debugFile, e.debug ?? { reason: e.message, stack: e.stack, fetchedAt: new Date().toISOString() });
+    warn('已輸出除錯資料到 scripts/opgg_debug.json，改用 CommunityDragon + 預設陣容');
+  }
+
   let data;
   try {
     data = await syncCommunityDragon();
   } catch (e) {
-    console.error('[sync] ✖ CommunityDragon 同步失敗：', e.message);
+    console.error('[sync] ✖ CommunityDragon 同步也失敗：', e.message);
     console.error('[sync]   既有的 src/data/*.json 未被修改。');
     process.exit(1);
   }
-  const { source, reason, comps } = await syncOpgg(data.champions, data.items);
+  const comps = buildMockComps(data.champions, data.items);
   await writeJson(path.join(DATA_DIR, 'comps.json'), {
     updatedAt: new Date().toISOString(),
-    source,
-    ...(reason ? { note: reason } : {}),
+    source: 'mock',
+    note: 'OP.GG 解析失敗，使用預設陣容',
     comps,
   });
-  log(`✔ comps.json：${comps.length} 套（來源：${source}）`);
+  log(`✔ comps.json：${comps.length} 套（來源：mock）`);
   log(`完成，耗時 ${((Date.now() - t0) / 1000).toFixed(1)}s`);
 }
 

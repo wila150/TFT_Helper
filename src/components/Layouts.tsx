@@ -14,7 +14,8 @@ function DataFooter() {
   const date = compsFile.updatedAt ? new Date(compsFile.updatedAt).toLocaleString('zh-TW', { hour12: false }) : '—';
   return (
     <p className="py-4 text-center text-[11px] text-slate-600">
-      Set {championsFile.set.number} · 陣容來源 {compsFile.source === 'opgg' ? 'OP.GG' : compsFile.source === 'mock' ? '預設範例' : '—'} · 更新 {date}
+      Set {championsFile.set.number}
+      {compsFile.patch ? `（${compsFile.patch}）` : ''} · 陣容來源 {compsFile.source === 'opgg' ? 'OP.GG' : compsFile.source === 'mock' ? '預設範例' : '—'} · 更新 {date}
       <br />
       資料來源：CommunityDragon / OP.GG，非 Riot Games 官方產品。
     </p>

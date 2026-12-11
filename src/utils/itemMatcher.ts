@@ -64,7 +64,7 @@ export interface CompFit {
   score: number;
 }
 
-const TIER_BONUS: Record<Tier, number> = { S: 4, A: 3, B: 2, C: 1, D: 0 };
+const TIER_BONUS: Record<Tier, number> = { OP: 5, S: 4, A: 3, B: 2, C: 1, D: 0 };
 
 export function scoreComp(comp: Comp, selected: readonly string[], itemById: ReadonlyMap<string, Item>): CompFit {
   const need: Counts = new Map();

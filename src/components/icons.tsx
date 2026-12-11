@@ -69,6 +69,7 @@ export function ItemIcon({ id, size = 24, dim, className }: { id: string; size?:
 }
 
 const TIER_STYLE: Record<Tier, string> = {
+  OP: 'bg-linear-to-br from-fuchsia-500 to-rose-500 text-white',
   S: 'bg-linear-to-br from-rose-500 to-orange-400 text-white',
   A: 'bg-linear-to-br from-amber-400 to-yellow-300 text-ink-900',
   B: 'bg-linear-to-br from-emerald-500 to-teal-400 text-ink-900',
@@ -77,6 +78,6 @@ const TIER_STYLE: Record<Tier, string> = {
 };
 
 export function TierBadge({ tier, size = 'md' }: { tier: Tier; size?: 'sm' | 'md' | 'lg' }) {
-  const s = size === 'sm' ? 'h-5 w-5 text-xs' : size === 'lg' ? 'h-9 w-9 text-lg' : 'h-7 w-7 text-sm';
-  return <span className={`inline-flex shrink-0 items-center justify-center rounded-md font-black ${s} ${TIER_STYLE[tier]}`}>{tier}</span>;
+  const s = size === 'sm' ? 'h-5 min-w-5 px-0.5 text-xs' : size === 'lg' ? 'h-9 min-w-9 px-1 text-lg' : 'h-7 min-w-7 px-0.5 text-sm';
+  return <span className={`inline-flex shrink-0 items-center justify-center rounded-md font-black tracking-tighter ${s} ${TIER_STYLE[tier]}`}>{tier}</span>;
 }

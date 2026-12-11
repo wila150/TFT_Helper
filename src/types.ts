@@ -33,7 +33,7 @@ export interface CompUnit {
   role: CompRole;
 }
 
-export type Tier = 'S' | 'A' | 'B' | 'C' | 'D';
+export type Tier = 'OP' | 'S' | 'A' | 'B' | 'C' | 'D';
 
 export interface Comp {
   id: string;
@@ -42,6 +42,10 @@ export interface Comp {
   avgPlacement: number | null;
   top4Rate: number | null;
   winRate: number | null;
+  /** 建議到達等級 */
+  level?: number | null;
+  /** 是否為重抽（低費三星）陣容 */
+  isReroll?: boolean;
   champions: CompUnit[];
 }
 
@@ -60,6 +64,7 @@ export interface ItemsFile {
 export interface CompsFile {
   updatedAt: string | null;
   source: 'opgg' | 'mock' | 'empty';
+  patch?: string;
   note?: string;
   comps: Comp[];
 }
