@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:28:28.236Z",
+  "updatedAt": "2026-12-11T11:36:52.338Z",
   "traits": [
     {
       "id": "DA_Pentakill19",
@@ -859,48 +859,6 @@
       ]
     },
     {
-      "id": "DA_Seraphine19_IndieTrait",
-      "name": "獨立音樂",
-      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
-      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Teemo19_UniqueTrait",
-      "name": "熱潮製造者",
-      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
-      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Seraphine19_IndieTrait",
-      "name": "獨立音樂",
-      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
-      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Teemo19_UniqueTrait",
-      "name": "熱潮製造者",
-      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
-      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_KDA19",
       "name": "K/DA",
       "desc": "K/DA英雄會根據其總星等發表新曲。戰鬥開始時以及8秒後，他們會從自身的每首歌曲獲得力量。",
@@ -1039,6 +997,48 @@
           "desc": "(6) 55% 攻速、12% 全能吸血"
         }
       ]
+    },
+    {
+      "id": "DA_Seraphine19_IndieTrait",
+      "name": "獨立音樂",
+      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
+      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "熱潮製造者",
+      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
+      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Seraphine19_IndieTrait",
+      "name": "獨立音樂",
+      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
+      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "熱潮製造者",
+      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
+      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
+      "levels": []
     },
     {
       "id": "DA_Amumu19_UniqueTrait",
@@ -1269,6 +1269,20 @@
       "levels": []
     },
     {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_EDM19",
       "name": "電子舞曲",
       "desc": "",
@@ -1280,20 +1294,6 @@
           "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
         }
       ]
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
     },
     {
       "id": "DA_Illbeats19",
