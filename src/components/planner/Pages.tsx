@@ -1,4 +1,4 @@
-import { Calculator, GraduationCap, History, KeyRound, LayoutGrid, ShieldCheck, Swords } from 'lucide-react';
+import { Calculator, GraduationCap, KeyRound, LayoutGrid, ShieldCheck, Swords } from 'lucide-react';
 import { useTourStore } from '../../store/useTourStore';
 import { useTftStore, type PlanView } from '../../store/useTftStore';
 import { usePlannerStore } from '../../store/usePlannerStore';
@@ -8,6 +8,7 @@ import { OddsPanel } from './OddsPanel';
 import { UnlockPanel } from './UnlockPanel';
 import { AiPanel, AiSettings } from './AiPanel';
 import { MatchHistory } from '../MatchLog';
+import { RiotPanel } from '../RiotPanel';
 
 const VIEWS: { key: PlanView; label: string; short: string; icon: typeof LayoutGrid }[] = [
   { key: 'board', label: '排陣與預測', short: '排陣', icon: LayoutGrid },
@@ -94,11 +95,6 @@ export function ReviewPage({ twoCol }: { twoCol: boolean }) {
       <div className="space-y-3">
         <MatchHistory />
         <AiPanel mode="review" />
-        <Card title="對戰紀錄自動分析" icon={<History size={18} className="text-slate-400" />}>
-          <p className="text-sm leading-relaxed text-slate-400">
-            之後可以接上 Riot 官方 API，輸入 Riot ID 自動抓最近幾場的最終陣容與名次。這需要 Riot API Key 與一個小型後端（Key 不能放在公開網頁），目前尚未啟用。
-          </p>
-        </Card>
       </div>
       <div className="space-y-3">
         <button
@@ -108,6 +104,7 @@ export function ReviewPage({ twoCol }: { twoCol: boolean }) {
         >
           <GraduationCap size={18} className="text-accent" /> 新手教學（動畫示範）
         </button>
+        <RiotPanel />
         <AiSettings />
         <Card title="使用原則" icon={<ShieldCheck size={18} className="text-emerald-300" />}>
           <ul className="list-disc space-y-1 pl-5 text-xs leading-relaxed text-slate-400">

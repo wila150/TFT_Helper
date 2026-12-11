@@ -14,6 +14,9 @@ interface PlannerState {
   odds: OddsInput & { championId: string | null };
   tables: OddsTables;
   ai: { provider: AiProvider; apiKey: string; model: string };
+  /** Riot API 通道（Key 只存在本機） */
+  riot: { apiKey: string; riotId: string; platform: string; lastSync: string | null };
+  setRiot: (patch: Partial<PlannerState['riot']>) => void;
   /** 賽後檢討筆記 */
   notes: string;
 
@@ -61,6 +64,8 @@ export const usePlannerStore = create<PlannerState>()(
       },
       tables: DEFAULT_TABLES,
       ai: { provider: 'anthropic', apiKey: '', model: DEFAULT_MODELS.anthropic },
+      riot: { apiKey: '', riotId: '', platform: 'tw2', lastSync: null },
+      setRiot: (patch) => set((s) => ({ riot: { ...s.riot, ...patch } })),
       notes: '',
 
       placeUnit: (id, row, col) =>
