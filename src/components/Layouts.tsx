@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Hammer, LayoutGrid, Pin, X } from 'lucide-react';
-import { championsFile, compById, compsFile } from '../data';
+import { championsFile, compById, compsFile, withBase } from '../data';
 import { usePinnedComp, useRankedComps } from '../hooks/useTft';
 import { useTftStore, type MobileTab } from '../store/useTftStore';
 import { ComponentPicker } from './ComponentPicker';
@@ -57,7 +57,7 @@ export function DesktopLayout() {
     <div className="flex h-full">
       <aside className="scrollbar-thin flex h-full w-[380px] shrink-0 flex-col gap-5 overflow-y-auto border-r border-ink-700 bg-ink-950/60 p-5">
         <header className="flex items-center gap-2">
-          <img src="/favicon.svg" alt="" className="h-8 w-8" />
+          <img src={withBase('/favicon.svg')} alt="" className="h-8 w-8" />
           <div>
             <h1 className="text-lg leading-tight font-black text-white">聯盟戰棋輔助</h1>
             <p className="text-[11px] text-slate-500">散件合成 · 陣容推薦 · 本局釘選</p>

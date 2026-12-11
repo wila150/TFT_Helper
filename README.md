@@ -5,7 +5,7 @@ Vite + React + TypeScript + Tailwind CSS v4 + Zustand + vite-plugin-pwa + lucide
 - **散件合成**：9 宮格散件點擊器（點擊 +1、右鍵或「−」-1、一鍵清空），即時列出可合成成裝與推薦配戴陣容。
 - **陣容推薦**：依目前散件對「主C / 主坦」核心裝的契合度排序；沒有散件時依 Tier → 平均名次排序。
 - **本局釘選**：釘選陣容後，電腦版右欄頂部固定橫幅、手機版頂部迷你狀態條 + 「本局釘選」分頁放大 4×7 棋盤。
-- **PWA**：App shell 預先快取，`/assets/**` 英雄與裝備圖片採 CacheFirst，加入主畫面後離線秒開。
+- **PWA**：部署於 GitHub Pages 子路徑，App shell 預先快取，`/assets/**` 英雄與裝備圖片採 CacheFirst，加入主畫面後離線秒開。
 
 ## 指令
 
@@ -18,17 +18,17 @@ npm run build     # 型別檢查 + 打包到 dist/
 
 `npm run sync -- --force` 會重新下載所有圖片。OP.GG 結構變動解析不到陣容時，會把 `pageProps`（或頁面開頭）存到 `scripts/opgg_debug.json`，並自動產生 3 套以當前賽季英雄組成的預設陣容，確保畫面能正常渲染。
 
-## 自動同步（GitHub Actions）
+## 自動同步與部署（GitHub Actions → GitHub Pages）
 
-`.github/workflows/sync.yml` 會在每天台灣時間 04:17、手動觸發或推送程式碼時執行 `sync` → `build`，並把更新後的資料與圖片 commit 回 `main`。OP.GG 除錯檔與 `dist` 會上傳為 workflow artifact。
+`.github/workflows/sync.yml` 會在每天台灣時間 04:17、手動觸發或推送程式碼時執行：
 
-## 部署到 Cloudflare Pages
+1. `npm install` → `npm run sync` → `npm run build`（以 `BASE_PATH=/<repo 名稱>/` 打包）
+2. 把更新後的 `src/data`、`public/assets` commit 回 `main`
+3. 部署 `dist/` 到 GitHub Pages：`https://<帳號>.github.io/<repo 名稱>/`
 
-1. Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git，選這個 repo。
-2. Framework preset：`Vite`；Build command：`npm run build`；Build output directory：`dist`。
-3. Environment variables：`NODE_VERSION = 22`。
+第一次使用請到 repo 的 **Settings → Pages → Build and deployment → Source** 選 **GitHub Actions**。免費帳號的 GitHub Pages 需要 repo 為 public。
 
-資料由 GitHub Actions 每日 commit，Cloudflare 會在每次 push 後自動重新部署。`public/_headers` 已設定圖片與打包檔的快取標頭，`sw.js` 不快取。
+OP.GG 解析失敗時，`scripts/opgg_debug.json` 會上傳為 workflow artifact（`opgg-debug`）。
 
 ## 資料結構
 

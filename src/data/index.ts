@@ -7,8 +7,11 @@ export const championsFile = championsRaw as unknown as ChampionsFile;
 export const itemsFile = itemsRaw as unknown as ItemsFile;
 export const compsFile = compsRaw as unknown as CompsFile;
 
-export const champions: Champion[] = championsFile.champions;
-export const items: Item[] = itemsFile.items;
+/** 資料中的圖片路徑是 /assets/...，部署在子路徑（GitHub Pages）時要加上 BASE_URL */
+export const withBase = (p: string) => (p.startsWith('/') ? import.meta.env.BASE_URL + p.slice(1) : p);
+
+export const champions: Champion[] = championsFile.champions.map((c) => ({ ...c, icon: withBase(c.icon) }));
+export const items: Item[] = itemsFile.items.map((i) => ({ ...i, icon: withBase(i.icon) }));
 export const comps: Comp[] = compsFile.comps;
 
 export const championById = new Map(champions.map((c) => [c.id, c]));

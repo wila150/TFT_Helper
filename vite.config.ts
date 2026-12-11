@@ -3,7 +3,11 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// GitHub Pages 專案網址為 https://<user>.github.io/<repo>/，由 Actions 傳入 BASE_PATH=/<repo>/
+const base = process.env.BASE_PATH || '/';
+
 export default defineConfig({
+  base,
   build: {
     // 打包後的 JS/CSS 放在 /static，避免與 /assets/** 圖片快取規則混在一起
     assetsDir: 'static',
@@ -23,8 +27,8 @@ export default defineConfig({
         background_color: '#0b0f19',
         display: 'standalone',
         orientation: 'any',
-        start_url: '/',
-        scope: '/',
+        start_url: base,
+        scope: base,
         icons: [
           { src: 'pwa-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512.png', sizes: '512x512', type: 'image/png' },
@@ -35,11 +39,11 @@ export default defineConfig({
         // App shell 預先快取；英雄 / 裝備圖片改用 runtime CacheFirst
         globPatterns: ['**/*.{js,css,html,svg,ico,webmanifest}', 'pwa-*.png', 'apple-touch-icon.png'],
         globIgnores: ['assets/**'],
-        navigateFallback: '/index.html',
+        navigateFallback: `${base}index.html`,
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
-            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/assets/'),
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith(`${base}assets/`),
             handler: 'CacheFirst',
             options: {
               cacheName: 'tft-images',
