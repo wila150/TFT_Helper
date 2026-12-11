@@ -1,115 +1,15 @@
 {
-  "updatedAt": "2026-12-11T11:54:58.374Z",
+  "updatedAt": "2026-12-11T15:32:17.075Z",
   "source": "opgg",
   "patch": "19.1c",
   "comps": [
-    {
-      "id": "b0bce532c13642776f799050f2c61084",
-      "name": "殺五社 魔鬥凱薩",
-      "tier": "OP",
-      "avgPlacement": 3.59,
-      "top4Rate": 0.6747,
-      "winRate": 0.2037,
-      "level": 9,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_Mordekaiser19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_EdgeOfNight",
-            "DA_Bloodthirster"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Yorick19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 1,
-          "star": 2,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Mel19",
-          "items": [
-            "DA_VoidStaff",
-            "DA_Morellonomicon",
-            "DA_Pentakill19_Emblem"
-          ],
-          "row": 3,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Kayle19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_JeweledGauntlet",
-            "DA_StrikersFlail"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Viego19",
-          "items": [],
-          "row": 2,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Karthus19",
-          "items": [],
-          "row": 3,
-          "col": 6,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Olaf19",
-          "items": [],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Rell19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gnar19",
-          "items": [],
-          "row": 3,
-          "col": 5,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
     {
       "id": "c24e8c1a24b4d60060ebe6b568c87c3a",
       "name": "重裝戰士 艾希",
       "tier": "A",
       "avgPlacement": 4.14,
-      "top4Rate": 0.5867,
-      "winRate": 0.095,
+      "top4Rate": 0.5873,
+      "winRate": 0.0954,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -199,9 +99,9 @@
       "id": "6c1e36df25bbe645af06b1c4532b4e13",
       "name": "古典樂 燼",
       "tier": "S",
-      "avgPlacement": 4.25,
-      "top4Rate": 0.5449,
-      "winRate": 0.1487,
+      "avgPlacement": 4.23,
+      "top4Rate": 0.5481,
+      "winRate": 0.1496,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -302,8 +202,8 @@
       "name": "迅捷先鋒 凱爾",
       "tier": "A",
       "avgPlacement": 4.26,
-      "top4Rate": 0.5571,
-      "winRate": 0.0943,
+      "top4Rate": 0.5569,
+      "winRate": 0.0935,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -315,7 +215,7 @@
             "DA_StrikersFlail"
           ],
           "row": 3,
-          "col": 6,
+          "col": 0,
           "star": 2,
           "role": "carry"
         },
@@ -327,7 +227,7 @@
             "DA_WarmogsArmor"
           ],
           "row": 0,
-          "col": 4,
+          "col": 3,
           "star": 2,
           "role": "tank"
         },
@@ -339,19 +239,19 @@
             "DA_Morellonomicon"
           ],
           "row": 3,
-          "col": 4,
+          "col": 1,
           "star": 2,
           "role": null
         },
         {
           "id": "DA_Locke19",
           "items": [
-            "DA_EdgeOfNight",
             "DA_ThiefsGloves",
+            "DA_EdgeOfNight",
             "DA_JeweledGauntlet"
           ],
-          "row": 1,
-          "col": 3,
+          "row": 0,
+          "col": 4,
           "star": 2,
           "role": null
         },
@@ -359,7 +259,7 @@
           "id": "DA_Galio19",
           "items": [],
           "row": 0,
-          "col": 2,
+          "col": 1,
           "star": 2,
           "role": null
         },
@@ -367,7 +267,7 @@
           "id": "DA_Bard19",
           "items": [],
           "row": 3,
-          "col": 0,
+          "col": 6,
           "star": 2,
           "role": null
         },
@@ -375,7 +275,7 @@
           "id": "DA_Swain19",
           "items": [],
           "row": 0,
-          "col": 3,
+          "col": 2,
           "star": 2,
           "role": null
         },
@@ -383,7 +283,7 @@
           "id": "DA_Olaf19",
           "items": [],
           "row": 0,
-          "col": 1,
+          "col": 0,
           "star": 2,
           "role": null
         },
@@ -391,7 +291,7 @@
           "id": "DA_Smeech19",
           "items": [],
           "row": 1,
-          "col": 2,
+          "col": 3,
           "star": 1,
           "role": null
         }
@@ -403,7 +303,7 @@
       "tier": "C",
       "avgPlacement": 4.27,
       "top4Rate": 0.5586,
-      "winRate": 0.0615,
+      "winRate": 0.0614,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -494,8 +394,8 @@
       "name": "心鋼之聲 賽特",
       "tier": "B",
       "avgPlacement": 4.29,
-      "top4Rate": 0.5399,
-      "winRate": 0.0978,
+      "top4Rate": 0.542,
+      "winRate": 0.0974,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -585,9 +485,9 @@
       "id": "8d121934a09360c95373c810f3a0a663",
       "name": "超流行 希格斯",
       "tier": "S",
-      "avgPlacement": 4.3,
-      "top4Rate": 0.5268,
-      "winRate": 0.1867,
+      "avgPlacement": 4.31,
+      "top4Rate": 0.5259,
+      "winRate": 0.1861,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -678,8 +578,8 @@
       "name": "殺戮者 維爾戈",
       "tier": "A",
       "avgPlacement": 4.36,
-      "top4Rate": 0.5188,
-      "winRate": 0.1166,
+      "top4Rate": 0.5192,
+      "winRate": 0.1165,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -758,84 +658,84 @@
       ]
     },
     {
-      "id": "4852cfb894cbd33aa7a0de965c9e15fd",
-      "name": "叛徒 姬亞娜",
-      "tier": "A",
-      "avgPlacement": 4.37,
-      "top4Rate": 0.5276,
-      "winRate": 0.1198,
+      "id": "919aa1704ff1b1a4e5f057039815c0b0",
+      "name": "重裝戰士 達瑞文",
+      "tier": "B",
+      "avgPlacement": 4.38,
+      "top4Rate": 0.5183,
+      "winRate": 0.1376,
       "level": 7,
       "isReroll": true,
       "champions": [
         {
-          "id": "DA_Qiyana19",
+          "id": "DA_Draven19",
           "items": [
-            "DA_HandOfJustice",
-            "DA_EdgeOfNight",
-            "DA_Deathblade"
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin",
+            "DA_StrikersFlail"
           ],
-          "row": 0,
+          "row": 3,
           "col": 0,
           "star": 3,
           "role": "carry"
         },
         {
-          "id": "DA_Gragas19",
+          "id": "DA_Kaisa19",
           "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Evenshroud",
-            "DA_SpiritVisage"
+            "DA_GuinsoosRageblade",
+            "DA_KrakensFury",
+            "DA_LastWhisper"
           ],
-          "row": 0,
+          "row": 3,
           "col": 1,
           "star": 3,
-          "role": "tank"
+          "role": null
         },
         {
-          "id": "DA_Evelynn19",
+          "id": "DA_Braum19",
           "items": [
-            "DA_RabadonsDeathcap",
-            "DA_JeweledGauntlet",
-            "DA_HandOfJustice"
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
           ],
           "row": 0,
           "col": 3,
           "star": 3,
-          "role": null
+          "role": "tank"
         },
         {
-          "id": "DA_Graves19",
+          "id": "DA_Yorick19",
           "items": [
-            "DA_HandOfJustice",
-            "DA_SteraksGage",
-            "DA_LastWhisper"
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_SunfireCape"
           ],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Gragas19",
+          "items": [],
           "row": 1,
-          "col": 0,
+          "col": 3,
           "star": 2,
           "role": null
         },
         {
-          "id": "DA_Ekko19",
+          "id": "DA_Gnar19",
           "items": [],
-          "row": 0,
-          "col": 5,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 0,
+          "row": 3,
           "col": 2,
           "star": 2,
           "role": null
         },
         {
-          "id": "DA_Kennen19",
+          "id": "DA_Olaf19",
           "items": [],
           "row": 0,
-          "col": 4,
+          "col": 2,
           "star": 2,
           "role": null
         }
@@ -845,9 +745,9 @@
       "id": "4ea0a756d7064b0a170c76616bfa8c7c",
       "name": "Ionic Spark 伊莉絲",
       "tier": "C",
-      "avgPlacement": 4.37,
-      "top4Rate": 0.5252,
-      "winRate": 0.0768,
+      "avgPlacement": 4.38,
+      "top4Rate": 0.5231,
+      "winRate": 0.0729,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -934,12 +834,184 @@
       ]
     },
     {
+      "id": "c387c44930c6586cd02366c296a9a43c",
+      "name": "保鑣 賈克斯",
+      "tier": "S",
+      "avgPlacement": 4.39,
+      "top4Rate": 0.5096,
+      "winRate": 0.1747,
+      "level": 8,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Jax19",
+          "items": [
+            "DA_TitansResolve",
+            "DA_SpearOfShojin",
+            "DA_Bloodthirster"
+          ],
+          "row": 1,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Nasus19",
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage",
+            "DA_GargoyleStoneplate"
+          ],
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Kennen19",
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Lillia19",
+          "items": [],
+          "row": 0,
+          "col": 5,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Leona19",
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Vi19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "4852cfb894cbd33aa7a0de965c9e15fd",
+      "name": "叛徒 姬亞娜",
+      "tier": "A",
+      "avgPlacement": 4.39,
+      "top4Rate": 0.524,
+      "winRate": 0.1176,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Qiyana19",
+          "items": [
+            "DA_HandOfJustice",
+            "DA_EdgeOfNight",
+            "DA_Deathblade"
+          ],
+          "row": 0,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Gragas19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Evenshroud",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Evelynn19",
+          "items": [
+            "DA_RabadonsDeathcap",
+            "DA_JeweledGauntlet",
+            "DA_HandOfJustice"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Graves19",
+          "items": [
+            "DA_HandOfJustice",
+            "DA_SteraksGage",
+            "DA_LastWhisper"
+          ],
+          "row": 1,
+          "col": 0,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
+          "items": [],
+          "row": 0,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Kennen19",
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
       "id": "de78d5b5bc7bbd010fdfec4a11a9f7c5",
       "name": "重裝戰士 汎",
       "tier": "A",
-      "avgPlacement": 4.4,
-      "top4Rate": 0.5333,
-      "winRate": 0.0908,
+      "avgPlacement": 4.41,
+      "top4Rate": 0.531,
+      "winRate": 0.0904,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1034,21 +1106,120 @@
       ]
     },
     {
-      "id": "6a249206a0d2844ffc5fb40e1f578e0c",
-      "name": "海灘流行樂 葛雷夫",
+      "id": "caa0d016b68741b15d92b77c88430ec7",
+      "name": "殺五社 凱爾",
       "tier": "B",
-      "avgPlacement": 4.4,
-      "top4Rate": 0.5305,
-      "winRate": 0.1071,
+      "avgPlacement": 4.42,
+      "top4Rate": 0.5105,
+      "winRate": 0.1086,
       "level": 9,
       "isReroll": false,
       "champions": [
         {
-          "id": "DA_Graves19",
+          "id": "DA_Kayle19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_JeweledGauntlet",
+            "DA_VoidStaff"
+          ],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Yorick19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Mordekaiser19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_EdgeOfNight",
+            "DA_Bloodthirster"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Locke19",
           "items": [
             "DA_HandOfJustice",
-            "DA_SteraksGage",
-            "DA_LastWhisper"
+            "DA_JeweledGauntlet"
+          ],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Viego19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Swain19",
+          "items": [],
+          "row": 1,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Karthus19",
+          "items": [],
+          "row": 3,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Gnar19",
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Olaf19",
+          "items": [],
+          "row": 1,
+          "col": 1,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "1d68772c646265a111546b4f1b5f0b17",
+      "name": "編舞者 阿璃",
+      "tier": "A",
+      "avgPlacement": 4.46,
+      "top4Rate": 0.5092,
+      "winRate": 0.1186,
+      "level": 8,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_19_Ahri",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_StrikersFlail"
           ],
           "row": 3,
           "col": 0,
@@ -1056,10 +1227,10 @@
           "role": "carry"
         },
         {
-          "id": "DA_Zac19",
+          "id": "DA_Garen19",
           "items": [
+            "DA_SteraksGage",
             "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
             "DA_WarmogsArmor"
           ],
           "row": 0,
@@ -1068,23 +1239,23 @@
           "role": "tank"
         },
         {
-          "id": "DA_Taliyah19",
+          "id": "DA_Alune19",
           "items": [
-            "DA_JeweledGauntlet",
-            "DA_SpearOfShojin",
-            "DA_Morellonomicon"
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_SpearOfShojin"
           ],
           "row": 3,
-          "col": 6,
-          "star": 1,
+          "col": 4,
+          "star": 2,
           "role": null
         },
         {
-          "id": "DA_Nunu19",
+          "id": "DA_Leona19",
           "items": [
-            "DA_Oceansong19_Emblem",
-            "DA_Morellonomicon",
-            "DA_ThiefsGloves"
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage"
           ],
           "row": 1,
           "col": 3,
@@ -1092,25 +1263,7 @@
           "role": null
         },
         {
-          "id": "DA_Pyke19",
-          "items": [
-            "DA_Oceansong19_Emblem"
-          ],
-          "row": 1,
-          "col": 4,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Renekton19",
-          "items": [],
-          "row": 2,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Taric19",
+          "id": "DA_Yone19",
           "items": [],
           "row": 1,
           "col": 2,
@@ -1118,107 +1271,27 @@
           "role": null
         },
         {
-          "id": "DA_Ezreal19",
+          "id": "DA_Malzahar19",
           "items": [],
           "row": 3,
-          "col": 1,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Zoe19",
-          "items": [],
-          "row": 2,
-          "col": 0,
+          "col": 5,
           "star": 2,
           "role": null
-        }
-      ]
-    },
-    {
-      "id": "c387c44930c6586cd02366c296a9a43c",
-      "name": "保鑣 賈克斯",
-      "tier": "S",
-      "avgPlacement": 4.41,
-      "top4Rate": 0.5073,
-      "winRate": 0.1721,
-      "level": 8,
-      "isReroll": true,
-      "champions": [
+        },
         {
-          "id": "DA_Jax19",
-          "items": [
-            "DA_TitansResolve",
-            "DA_SpearOfShojin",
-            "DA_Bloodthirster"
-          ],
+          "id": "DA_Viego19",
+          "items": [],
           "row": 1,
-          "col": 0,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Seraphine19_Indie",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff",
-            "DA_SpearOfShojin"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Nasus19",
-          "items": [
-            "DA_WarmogsArmor",
-            "DA_SpiritVisage",
-            "DA_GargoyleStoneplate"
-          ],
-          "row": 0,
-          "col": 1,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Kennen19",
-          "items": [],
-          "row": 0,
-          "col": 6,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Lillia19",
-          "items": [],
-          "row": 0,
-          "col": 5,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [],
-          "row": 0,
           "col": 4,
-          "star": 1,
+          "star": 2,
           "role": null
         },
         {
           "id": "DA_KSante19",
           "items": [],
           "row": 0,
-          "col": 3,
+          "col": 4,
           "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Vi19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 1,
           "role": null
         }
       ]
@@ -1227,9 +1300,9 @@
       "id": "414a4880cd13089247dd214ccedafd71",
       "name": "爵士樂 吉茵珂絲",
       "tier": "B",
-      "avgPlacement": 4.43,
-      "top4Rate": 0.5165,
-      "winRate": 0.0908,
+      "avgPlacement": 4.46,
+      "top4Rate": 0.511,
+      "winRate": 0.0871,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1324,188 +1397,12 @@
       ]
     },
     {
-      "id": "919aa1704ff1b1a4e5f057039815c0b0",
-      "name": "重裝戰士 達瑞文",
-      "tier": "B",
-      "avgPlacement": 4.46,
-      "top4Rate": 0.502,
-      "winRate": 0.1315,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Draven19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin",
-            "DA_StrikersFlail"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Kaisa19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_KrakensFury",
-            "DA_LastWhisper"
-          ],
-          "row": 3,
-          "col": 1,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Braum19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_Crownguard"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Yorick19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_SunfireCape"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gragas19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gnar19",
-          "items": [],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Olaf19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
-      "id": "1d68772c646265a111546b4f1b5f0b17",
-      "name": "編舞者 阿璃",
-      "tier": "A",
-      "avgPlacement": 4.47,
-      "top4Rate": 0.5074,
-      "winRate": 0.1171,
-      "level": 8,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_19_Ahri",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_SpearOfShojin",
-            "DA_StrikersFlail"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Garen19",
-          "items": [
-            "DA_SteraksGage",
-            "DA_GargoyleStoneplate",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Alune19",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff",
-            "DA_SpearOfShojin"
-          ],
-          "row": 3,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_WarmogsArmor",
-            "DA_SpiritVisage"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Yone19",
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Malzahar19",
-          "items": [],
-          "row": 3,
-          "col": 5,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Viego19",
-          "items": [],
-          "row": 1,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "4a67b55fa08c4f3dadf8007cde02eb16",
       "name": "奧術大師 歐羅拉",
       "tier": "A",
       "avgPlacement": 4.47,
-      "top4Rate": 0.5199,
-      "winRate": 0.1093,
+      "top4Rate": 0.5198,
+      "winRate": 0.1091,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -1596,7 +1493,7 @@
       "name": "不世之才 馬爾札哈",
       "tier": "B",
       "avgPlacement": 4.47,
-      "top4Rate": 0.4986,
+      "top4Rate": 0.498,
       "winRate": 0.1234,
       "level": 7,
       "isReroll": true,
@@ -1675,12 +1572,104 @@
       ]
     },
     {
+      "id": "a45edb23b0f802f3dbbd3c61c49fd39f",
+      "name": "保鑣 凱能",
+      "tier": "B",
+      "avgPlacement": 4.49,
+      "top4Rate": 0.4951,
+      "winRate": 0.1348,
+      "level": 8,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Kennen19",
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_JeweledGauntlet",
+            "DA_HandOfJustice"
+          ],
+          "row": 0,
+          "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Jax19",
+          "items": [
+            "DA_TitansResolve",
+            "DA_SpearOfShojin",
+            "DA_Bloodthirster"
+          ],
+          "row": 1,
+          "col": 0,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Nasus19",
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Lillia19",
+          "items": [],
+          "row": 0,
+          "col": 5,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Leona19",
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Vi19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
+        }
+      ]
+    },
+    {
       "id": "b04f58e5cc4cf2ab45a96619e8348427",
       "name": "Ionic Spark 吉茵珂絲",
       "tier": "A",
       "avgPlacement": 4.5,
-      "top4Rate": 0.484,
-      "winRate": 0.1264,
+      "top4Rate": 0.4853,
+      "winRate": 0.1275,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1775,8 +1764,8 @@
       "name": "重裝戰士 歐拉夫",
       "tier": "D",
       "avgPlacement": 4.5,
-      "top4Rate": 0.5068,
-      "winRate": 0.0496,
+      "top4Rate": 0.5085,
+      "winRate": 0.0489,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -1863,203 +1852,12 @@
       ]
     },
     {
-      "id": "a45edb23b0f802f3dbbd3c61c49fd39f",
-      "name": "保鑣 凱能",
-      "tier": "B",
-      "avgPlacement": 4.52,
-      "top4Rate": 0.4879,
-      "winRate": 0.1311,
-      "level": 8,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Kennen19",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_ThiefsGloves",
-            "DA_HandOfJustice"
-          ],
-          "row": 0,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Seraphine19_Indie",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff",
-            "DA_SpearOfShojin"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Jax19",
-          "items": [
-            "DA_TitansResolve",
-            "DA_SpearOfShojin",
-            "DA_Bloodthirster"
-          ],
-          "row": 1,
-          "col": 0,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Nasus19",
-          "items": [
-            "DA_WarmogsArmor",
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage"
-          ],
-          "row": 0,
-          "col": 1,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Lillia19",
-          "items": [],
-          "row": 0,
-          "col": 5,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [],
-          "row": 0,
-          "col": 4,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Vi19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 1,
-          "role": null
-        }
-      ]
-    },
-    {
-      "id": "caa0d016b68741b15d92b77c88430ec7",
-      "name": "殺五社 凱爾",
-      "tier": "B",
-      "avgPlacement": 4.53,
-      "top4Rate": 0.4897,
-      "winRate": 0.0969,
-      "level": 9,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_Kayle19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_JeweledGauntlet",
-            "DA_VoidStaff"
-          ],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Yorick19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Mordekaiser19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_EdgeOfNight",
-            "DA_Bloodthirster"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Locke19",
-          "items": [
-            "DA_HandOfJustice",
-            "DA_JeweledGauntlet"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Viego19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Swain19",
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Karthus19",
-          "items": [],
-          "row": 3,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gnar19",
-          "items": [],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Olaf19",
-          "items": [],
-          "row": 1,
-          "col": 1,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
-      "id": "ad084c8786a4479cd1d61ef9aedf6161",
+      "id": "bf2b14780433d44b8db21d644caa57e5",
       "name": "K/DA 莉莉亞",
       "tier": "B",
-      "avgPlacement": 4.53,
-      "top4Rate": 0.4807,
-      "winRate": 0.1343,
+      "avgPlacement": 4.54,
+      "top4Rate": 0.479,
+      "winRate": 0.1339,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2112,17 +1910,9 @@
           "role": null
         },
         {
-          "id": "DA_AkaliKDA19",
-          "items": [],
-          "row": 0,
-          "col": 3,
-          "star": 1,
-          "role": null
-        },
-        {
           "id": "DA_Leona19",
           "items": [],
-          "row": 1,
+          "row": 0,
           "col": 3,
           "star": 1,
           "role": null
@@ -2142,6 +1932,14 @@
           "col": 0,
           "star": 2,
           "role": null
+        },
+        {
+          "id": "DA_AkaliKDA19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
         }
       ]
     },
@@ -2149,9 +1947,9 @@
       "id": "87233e6359a3ceeb8fc7b331f4bb05d9",
       "name": "Ionic Spark 安妮",
       "tier": "D",
-      "avgPlacement": 4.53,
-      "top4Rate": 0.5001,
-      "winRate": 0.0615,
+      "avgPlacement": 4.55,
+      "top4Rate": 0.4958,
+      "winRate": 0.0601,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2241,9 +2039,9 @@
       "id": "7f1a3845fb0c18a9f1623bc799261663",
       "name": "海灘流行樂 塔莉雅/葛雷夫",
       "tier": "B",
-      "avgPlacement": 4.56,
-      "top4Rate": 0.4933,
-      "winRate": 0.095,
+      "avgPlacement": 4.58,
+      "top4Rate": 0.49,
+      "winRate": 0.0939,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2341,9 +2139,9 @@
       "id": "ac2db870f8153ccee2c1a33328eb8a32",
       "name": "奧術大師 巴德",
       "tier": "C",
-      "avgPlacement": 4.57,
-      "top4Rate": 0.4868,
-      "winRate": 0.1016,
+      "avgPlacement": 4.58,
+      "top4Rate": 0.4872,
+      "winRate": 0.1004,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -2422,27 +2220,15 @@
       ]
     },
     {
-      "id": "880d8f2cd7c81558a1e7239a9fb5ba8b",
-      "name": "IllBeats 凱莎",
-      "tier": "B",
-      "avgPlacement": 4.63,
-      "top4Rate": 0.4712,
-      "winRate": 0.1401,
+      "id": "96e10abbc223612c79aa7a33cd83ad66",
+      "name": "IllBeats 達瑞文",
+      "tier": "A",
+      "avgPlacement": 4.61,
+      "top4Rate": 0.4749,
+      "winRate": 0.1427,
       "level": 7,
       "isReroll": true,
       "champions": [
-        {
-          "id": "DA_Kaisa19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_LastWhisper",
-            "DA_KrakensFury"
-          ],
-          "row": 3,
-          "col": 5,
-          "star": 3,
-          "role": "carry"
-        },
         {
           "id": "DA_Draven19",
           "items": [
@@ -2452,6 +2238,18 @@
           ],
           "row": 3,
           "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Kaisa19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_LastWhisper",
+            "DA_KrakensFury"
+          ],
+          "row": 3,
+          "col": 5,
           "star": 3,
           "role": null
         },
@@ -2505,9 +2303,9 @@
       "id": "63e57b432816076e5c2bba33e9ee0ddb",
       "name": "重裝戰士 葛雷夫/凱爾",
       "tier": "C",
-      "avgPlacement": 4.63,
-      "top4Rate": 0.4846,
-      "winRate": 0.0849,
+      "avgPlacement": 4.61,
+      "top4Rate": 0.4888,
+      "winRate": 0.0846,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -2594,96 +2392,12 @@
       ]
     },
     {
-      "id": "f90eca24a7a8ae53fda71cdecba619b7",
-      "name": "炫技射手 達瑞文",
-      "tier": "B",
-      "avgPlacement": 4.65,
-      "top4Rate": 0.4615,
-      "winRate": 0.1306,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Draven19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_LastWhisper",
-            "DA_BlueBuff"
-          ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Viego19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_EdgeOfNight",
-            "DA_SteraksGage"
-          ],
-          "row": 2,
-          "col": 5,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Braum19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Kaisa19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_RedBuff",
-            "DA_LastWhisper"
-          ],
-          "row": 3,
-          "col": 5,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Yone19",
-          "items": [],
-          "row": 2,
-          "col": 6,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Yorick19",
-          "items": [],
-          "row": 2,
-          "col": 4,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Gnar19",
-          "items": [],
-          "row": 3,
-          "col": 4,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "fd3b0b62ce66a8d2a314959cee941785",
       "name": "K/DA 妮可",
       "tier": "A",
       "avgPlacement": 4.66,
-      "top4Rate": 0.4675,
-      "winRate": 0.1594,
+      "top4Rate": 0.4673,
+      "winRate": 0.1591,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2770,12 +2484,96 @@
       ]
     },
     {
+      "id": "f90eca24a7a8ae53fda71cdecba619b7",
+      "name": "炫技射手 達瑞文",
+      "tier": "B",
+      "avgPlacement": 4.66,
+      "top4Rate": 0.4601,
+      "winRate": 0.1286,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Draven19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_LastWhisper",
+            "DA_BlueBuff"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Viego19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_EdgeOfNight",
+            "DA_SteraksGage"
+          ],
+          "row": 2,
+          "col": 5,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Braum19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Kaisa19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_RedBuff",
+            "DA_LastWhisper"
+          ],
+          "row": 3,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Yone19",
+          "items": [],
+          "row": 2,
+          "col": 6,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Yorick19",
+          "items": [],
+          "row": 2,
+          "col": 4,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Gnar19",
+          "items": [],
+          "row": 3,
+          "col": 4,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
       "id": "027d1e525e5459666bbec1fcb7659ee8",
       "name": "古風 剎雅",
       "tier": "A",
-      "avgPlacement": 4.68,
-      "top4Rate": 0.4506,
-      "winRate": 0.1445,
+      "avgPlacement": 4.69,
+      "top4Rate": 0.4493,
+      "winRate": 0.1443,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2870,287 +2668,12 @@
       ]
     },
     {
-      "id": "2c18250bd942c3d102d72eac6e853625",
-      "name": "心鋼之聲 犽宿",
-      "tier": "C",
-      "avgPlacement": 4.74,
-      "top4Rate": 0.4448,
-      "winRate": 0.1152,
-      "level": 8,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_Yasuo19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_HandOfJustice",
-            "DA_EdgeOfNight"
-          ],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Yone19",
-          "items": [
-            "DA_Bloodthirster",
-            "DA_TitansResolve",
-            "DA_SteraksGage"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Alune19",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_RedBuff",
-            "DA_SpearOfShojin"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Ekko19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [],
-          "row": 1,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 3,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Kennen19",
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Alistar19",
-          "items": [
-            "DA_ProtectorsVow",
-            "DA_Evenshroud",
-            "DA_SunfireCape"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": "tank"
-        }
-      ]
-    },
-    {
-      "id": "12b145c77e5276779899a34ff9e5a46a",
-      "name": "K/DA 達瑞文/凱莎",
-      "tier": "C",
-      "avgPlacement": 4.74,
-      "top4Rate": 0.4476,
-      "winRate": 0.1157,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Draven19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin",
-            "DA_BlueBuff"
-          ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Kaisa19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_LastWhisper",
-            "DA_KrakensFury"
-          ],
-          "row": 3,
-          "col": 5,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Braum19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gragas19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Samira19",
-          "items": [],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Lillia19",
-          "items": [],
-          "row": 0,
-          "col": 1,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
-      "id": "f188d3980e8d85e6295d2a02ddd524d3",
-      "name": "不世之才 馬爾札哈",
-      "tier": "C",
-      "avgPlacement": 4.78,
-      "top4Rate": 0.4473,
-      "winRate": 0.1187,
-      "level": 8,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Malzahar19",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_StrikersFlail",
-            "DA_HextechGunblade"
-          ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Malzahar19",
-          "items": [],
-          "row": 3,
-          "col": 1,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Amumu19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage"
-          ],
-          "row": 0,
-          "col": 2,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Amumu19",
-          "items": [],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Alune19",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_VoidStaff",
-            "DA_RedBuff"
-          ],
-          "row": 3,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Ekko19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Lux19",
-          "items": [],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Braum19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Neeko19",
-          "items": [],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "1b664ce3b420653083dfb1f172bb0ccf",
       "name": "重裝戰士 悠咪",
       "tier": "D",
-      "avgPlacement": 4.79,
-      "top4Rate": 0.4444,
-      "winRate": 0.0906,
+      "avgPlacement": 4.77,
+      "top4Rate": 0.4485,
+      "winRate": 0.0899,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3245,92 +2768,167 @@
       ]
     },
     {
-      "id": "1fc384a846adfbc1ac88954be19353e1",
-      "name": "奧術大師 汎",
+      "id": "f188d3980e8d85e6295d2a02ddd524d3",
+      "name": "不世之才 馬爾札哈",
       "tier": "C",
-      "avgPlacement": 4.79,
-      "top4Rate": 0.4328,
-      "winRate": 0.1079,
-      "level": 9,
-      "isReroll": false,
+      "avgPlacement": 4.78,
+      "top4Rate": 0.4437,
+      "winRate": 0.1189,
+      "level": 8,
+      "isReroll": true,
       "champions": [
         {
-          "id": "DA_Vayne19",
+          "id": "DA_Malzahar19",
           "items": [
-            "DA_GuinsoosRageblade",
-            "DA_InfinityEdge",
-            "DA_LastWhisper"
+            "DA_JeweledGauntlet",
+            "DA_StrikersFlail",
+            "DA_HextechGunblade"
           ],
           "row": 3,
           "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Malzahar19",
+          "items": [],
+          "row": 3,
+          "col": 1,
           "star": 2,
           "role": "carry"
         },
         {
-          "id": "DA_Rell19",
+          "id": "DA_Amumu19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 2,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Amumu19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Alune19",
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_RedBuff"
+          ],
+          "row": 3,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
           "items": [
             "DA_GargoyleStoneplate",
             "DA_SpiritVisage",
             "DA_WarmogsArmor"
           ],
           "row": 0,
-          "col": 2,
-          "star": 1,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Pyke19",
-          "items": [
-            "DA_EdgeOfNight",
-            "DA_SteraksGage",
-            "DA_ThiefsGloves"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Vladimir19",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_BlueBuff",
-            "DA_SpearOfShojin"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Smeech19",
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Yone19",
-          "items": [],
-          "row": 1,
           "col": 4,
           "star": 2,
           "role": null
         },
         {
-          "id": "DA_Galio19",
+          "id": "DA_Lux19",
           "items": [],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Braum19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Neeko19",
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "12b145c77e5276779899a34ff9e5a46a",
+      "name": "K/DA 達瑞文/凱莎",
+      "tier": "C",
+      "avgPlacement": 4.78,
+      "top4Rate": 0.4409,
+      "winRate": 0.1138,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Draven19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin",
+            "DA_BlueBuff"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Kaisa19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_LastWhisper",
+            "DA_KrakensFury"
+          ],
+          "row": 3,
+          "col": 5,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Braum19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Leona19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
           "row": 0,
           "col": 3,
           "star": 2,
           "role": null
         },
         {
-          "id": "DA_Swain19",
+          "id": "DA_Gragas19",
           "items": [],
           "row": 0,
-          "col": 5,
+          "col": 2,
           "star": 2,
           "role": null
         },
@@ -3338,107 +2936,15 @@
           "id": "DA_Samira19",
           "items": [],
           "row": 3,
-          "col": 5,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
-      "id": "d93a5257c6dc762414b349baeae2f815",
-      "name": "爵士樂 婕莉",
-      "tier": "C",
-      "avgPlacement": 4.86,
-      "top4Rate": 0.4154,
-      "winRate": 0.1341,
-      "level": 9,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_Zeri19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_InfinityEdge",
-            "DA_LastWhisper"
-          ],
-          "row": 3,
-          "col": 6,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Rell19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_WarmogsArmor",
-            "DA_Crownguard"
-          ],
-          "row": 0,
-          "col": 1,
-          "star": 2,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Vladimir19",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_JeweledGauntlet",
-            "DA_BlueBuff"
-          ],
-          "row": 3,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Smeech19",
-          "items": [
-            "DA_SteraksGage",
-            "DA_Bloodthirster",
-            "DA_TitansResolve"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Galio19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Bard19",
-          "items": [],
-          "row": 3,
           "col": 0,
           "star": 2,
           "role": null
         },
         {
-          "id": "DA_Swain19",
+          "id": "DA_Lillia19",
           "items": [],
           "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Nasus19",
-          "items": [],
-          "row": 1,
-          "col": 2,
+          "col": 1,
           "star": 2,
           "role": null
         }
@@ -3449,8 +2955,8 @@
       "name": "迅捷先鋒 婕莉",
       "tier": "A",
       "avgPlacement": 4.86,
-      "top4Rate": 0.415,
-      "winRate": 0.1545,
+      "top4Rate": 0.4159,
+      "winRate": 0.1541,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3545,112 +3051,12 @@
       ]
     },
     {
-      "id": "f50d961342179a49bea8783ef3421853",
-      "name": "叛徒 葛雷夫",
-      "tier": "D",
-      "avgPlacement": 4.89,
-      "top4Rate": 0.4269,
-      "winRate": 0.0921,
-      "level": 9,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_Graves19",
-          "items": [
-            "DA_HandOfJustice",
-            "DA_SteraksGage",
-            "DA_LastWhisper"
-          ],
-          "row": 1,
-          "col": 0,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Aurora19",
-          "items": [
-            "DA_SpearOfShojin",
-            "DA_Morellonomicon",
-            "DA_JeweledGauntlet"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Zac19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_SpiritVisage"
-          ],
-          "row": 1,
-          "col": 6,
-          "star": 2,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Pyke19",
-          "items": [
-            "DA_EdgeOfNight",
-            "DA_HandOfJustice",
-            "DA_Bloodthirster"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Yorick19",
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Evelynn19",
-          "items": [],
-          "row": 2,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Taric19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Vi19",
-          "items": [],
-          "row": 1,
-          "col": 4,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Samira19",
-          "items": [],
-          "row": 3,
-          "col": 6,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "a1fd8463973bc5111da36d8545e0c698",
       "name": "重裝戰士 卡爾瑟斯",
       "tier": "D",
-      "avgPlacement": 4.91,
-      "top4Rate": 0.4269,
-      "winRate": 0.069,
+      "avgPlacement": 4.9,
+      "top4Rate": 0.4286,
+      "winRate": 0.0701,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3737,12 +3143,304 @@
       ]
     },
     {
+      "id": "1fc384a846adfbc1ac88954be19353e1",
+      "name": "奧術大師 汎",
+      "tier": "D",
+      "avgPlacement": 4.92,
+      "top4Rate": 0.4041,
+      "winRate": 0.1059,
+      "level": 9,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_Vayne19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge",
+            "DA_LastWhisper"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Rell19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Vladimir19",
+          "items": [
+            "DA_Morellonomicon",
+            "DA_BlueBuff",
+            "DA_SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Pyke19",
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_SteraksGage",
+            "DA_ThiefsGloves"
+          ],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Smeech19",
+          "items": [],
+          "row": 1,
+          "col": 2,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Yone19",
+          "items": [],
+          "row": 1,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Galio19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Swain19",
+          "items": [],
+          "row": 0,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Samira19",
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "f50d961342179a49bea8783ef3421853",
+      "name": "叛徒 葛雷夫",
+      "tier": "D",
+      "avgPlacement": 4.93,
+      "top4Rate": 0.419,
+      "winRate": 0.0888,
+      "level": 9,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_Graves19",
+          "items": [
+            "DA_HandOfJustice",
+            "DA_SteraksGage",
+            "DA_LastWhisper"
+          ],
+          "row": 1,
+          "col": 0,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Aurora19",
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon",
+            "DA_JeweledGauntlet"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Zac19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Pyke19",
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_HandOfJustice",
+            "DA_Bloodthirster"
+          ],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Yorick19",
+          "items": [],
+          "row": 1,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Evelynn19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Taric19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Vi19",
+          "items": [],
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Samira19",
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "ad574cf568f28ab4445c3dec73ed0ebe",
+      "name": "要不要來首安可曲 伊澤瑞爾",
+      "tier": "D",
+      "avgPlacement": 4.93,
+      "top4Rate": 0.415,
+      "winRate": 0.0371,
+      "level": 8,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Ezreal19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_BlueBuff",
+            "DA_StrikersFlail"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Lucian19",
+          "items": [
+            "DA_LastWhisper",
+            "DA_RedBuff",
+            "DA_SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 1,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Nasus19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_WarmogsArmor"
+          ],
+          "row": 2,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Yuumi19",
+          "items": [],
+          "row": 3,
+          "col": 6,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Jhin19",
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Galio19",
+          "items": [],
+          "row": 2,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Sett19",
+          "items": [],
+          "row": 2,
+          "col": 3,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
       "id": "f32059dab456296879b636d6b4e65c11",
       "name": "True Damage 姍娜",
       "tier": "C",
-      "avgPlacement": 4.93,
-      "top4Rate": 0.4145,
-      "winRate": 0.1016,
+      "avgPlacement": 4.94,
+      "top4Rate": 0.4126,
+      "winRate": 0.1011,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3773,9 +3471,9 @@
         {
           "id": "DA_Akali_TrueDamage19",
           "items": [
-            "DA_Morellonomicon",
             "DA_JeweledGauntlet",
-            "DA_EdgeOfNight"
+            "DA_EdgeOfNight",
+            "DA_Morellonomicon"
           ],
           "row": 1,
           "col": 3,
@@ -3829,104 +3527,12 @@
       ]
     },
     {
-      "id": "ad574cf568f28ab4445c3dec73ed0ebe",
-      "name": "要不要來首安可曲 伊澤瑞爾",
-      "tier": "D",
-      "avgPlacement": 4.94,
-      "top4Rate": 0.414,
-      "winRate": 0.0364,
-      "level": 8,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Ezreal19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_BlueBuff",
-            "DA_StrikersFlail"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Lucian19",
-          "items": [
-            "DA_LastWhisper",
-            "DA_SpearOfShojin",
-            "DA_RedBuff"
-          ],
-          "row": 3,
-          "col": 1,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Nasus19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_WarmogsArmor"
-          ],
-          "row": 2,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Yuumi19",
-          "items": [],
-          "row": 3,
-          "col": 6,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Jhin19",
-          "items": [],
-          "row": 3,
-          "col": 2,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Galio19",
-          "items": [],
-          "row": 2,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Sett19",
-          "items": [],
-          "row": 2,
-          "col": 3,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "f34afcc3b9101e5768edc13b5e04694f",
       "name": "心鋼之聲 亞菲利歐/亞盧妮",
       "tier": "D",
       "avgPlacement": 5.04,
-      "top4Rate": 0.3913,
-      "winRate": 0.0653,
+      "top4Rate": 0.391,
+      "winRate": 0.0645,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -4021,120 +3627,12 @@
       ]
     },
     {
-      "id": "30b7ece89ab9895b071baa126f074764",
-      "name": "R&B 索娜",
-      "tier": "C",
-      "avgPlacement": 5.13,
-      "top4Rate": 0.3575,
-      "winRate": 0.1499,
-      "level": 10,
-      "isReroll": false,
-      "champions": [
-        {
-          "id": "DA_Sona19",
-          "items": [
-            "DA_AdaptiveHelm",
-            "DA_BlueBuff",
-            "DA_JeweledGauntlet"
-          ],
-          "row": 3,
-          "col": 6,
-          "star": 2,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Rell19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_WarmogsArmor",
-            "DA_SpiritVisage"
-          ],
-          "row": 0,
-          "col": 2,
-          "star": 1,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Mel19",
-          "items": [
-            "DA_VoidStaff",
-            "DA_JeweledGauntlet",
-            "DA_SpearOfShojin"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_DrMundo19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_WarmogsArmor",
-            "DA_SpiritVisage"
-          ],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Galio19",
-          "items": [],
-          "row": 1,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Swain19",
-          "items": [],
-          "row": 0,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 1,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Smeech19",
-          "items": [],
-          "row": 1,
-          "col": 5,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Garen19",
-          "items": [],
-          "row": 1,
-          "col": 0,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "78c9505013dbf509f02860a7d69f2e99",
       "name": "要不要來首安可曲 剎雅",
       "tier": "D",
-      "avgPlacement": 5.14,
-      "top4Rate": 0.3762,
-      "winRate": 0.084,
+      "avgPlacement": 5.07,
+      "top4Rate": 0.3876,
+      "winRate": 0.0853,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -4225,14 +3723,14 @@
       ]
     },
     {
-      "id": "94ad807aa0f2d21a4b8b18d72e0ceb82",
+      "id": "2dce11cdcb0d10d5abc53f4c674f60cd",
       "name": "炫技射手 煞蜜拉",
       "tier": "D",
-      "avgPlacement": 5.23,
-      "top4Rate": 0.3648,
-      "winRate": 0.0719,
-      "level": 7,
-      "isReroll": true,
+      "avgPlacement": 5.08,
+      "top4Rate": 0.3966,
+      "winRate": 0.0833,
+      "level": 9,
+      "isReroll": false,
       "champions": [
         {
           "id": "DA_Samira19",
@@ -4254,31 +3752,39 @@
             "DA_Crownguard"
           ],
           "row": 0,
-          "col": 3,
+          "col": 4,
           "star": 3,
           "role": "tank"
         },
         {
-          "id": "DA_Qiyana19",
+          "id": "DA_Pyke19",
           "items": [
-            "DA_HandOfJustice",
             "DA_EdgeOfNight",
+            "DA_HandOfJustice",
             "DA_Bloodthirster"
           ],
-          "row": 2,
-          "col": 6,
-          "star": 3,
+          "row": 1,
+          "col": 3,
+          "star": 1,
           "role": null
         },
         {
           "id": "DA_Thresh19",
           "items": [
-            "DA_SpiritVisage",
             "DA_GargoyleStoneplate",
-            "DA_SunfireCape"
+            "DA_SpiritVisage",
+            "DA_Crownguard"
           ],
           "row": 2,
-          "col": 5,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_TwistedFate19",
+          "items": [],
+          "row": 3,
+          "col": 0,
           "star": 1,
           "role": null
         },
@@ -4286,8 +3792,8 @@
           "id": "DA_Vayne19",
           "items": [],
           "row": 3,
-          "col": 0,
-          "star": 1,
+          "col": 4,
+          "star": 2,
           "role": null
         },
         {
@@ -4302,8 +3808,404 @@
           "id": "DA_Swain19",
           "items": [],
           "row": 1,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Nunu19",
+          "items": [],
+          "row": 1,
+          "col": 4,
+          "star": 1,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "30b7ece89ab9895b071baa126f074764",
+      "name": "R&B 索娜",
+      "tier": "C",
+      "avgPlacement": 5.14,
+      "top4Rate": 0.3543,
+      "winRate": 0.1566,
+      "level": 10,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_Sona19",
+          "items": [
+            "DA_AdaptiveHelm",
+            "DA_BlueBuff",
+            "DA_JeweledGauntlet"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Rell19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 2,
+          "star": 1,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Mel19",
+          "items": [
+            "DA_VoidStaff",
+            "DA_SpearOfShojin",
+            "DA_JeweledGauntlet"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_DrMundo19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage"
+          ],
+          "row": 1,
           "col": 3,
           "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Leona19",
+          "items": [],
+          "row": 1,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Galio19",
+          "items": [],
+          "row": 1,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Swain19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 1,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Smeech19",
+          "items": [],
+          "row": 1,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Garen19",
+          "items": [],
+          "row": 1,
+          "col": 0,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "5418b5759ea5a975f441f43eedce6984",
+      "name": "True Damage 犽宿",
+      "tier": "D",
+      "avgPlacement": 5.14,
+      "top4Rate": 0.3731,
+      "winRate": 0.0813,
+      "level": 8,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_Yasuo19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SteraksGage",
+            "DA_Bloodthirster"
+          ],
+          "row": 1,
+          "col": 4,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Yorick19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Evenshroud",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Akali_TrueDamage19",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_HandOfJustice",
+            "DA_EdgeOfNight"
+          ],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Yone19",
+          "items": [
+            "DA_Bloodthirster",
+            "DA_ThiefsGloves",
+            "DA_TitansResolve"
+          ],
+          "row": 1,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Pyke19",
+          "items": [],
+          "row": 1,
+          "col": 1,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Qiyana19",
+          "items": [],
+          "row": 0,
+          "col": 0,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Kennen19",
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "8a9f1aaff76866ada98afd5e7f764519",
+      "name": "心鋼之聲 犽宿",
+      "tier": "D",
+      "avgPlacement": 5.16,
+      "top4Rate": 0.3696,
+      "winRate": 0.0709,
+      "level": 8,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_Yasuo19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_HandOfJustice",
+            "DA_EdgeOfNight"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Yone19",
+          "items": [
+            "DA_Bloodthirster",
+            "DA_TitansResolve",
+            "DA_SteraksGage"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Alistar19",
+          "items": [
+            "DA_ProtectorsVow",
+            "DA_Evenshroud",
+            "DA_SunfireCape"
+          ],
+          "row": 0,
+          "col": 5,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Alune19",
+          "items": [
+            "DA_Morellonomicon",
+            "DA_RedBuff",
+            "DA_SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Leona19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Kennen19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "3a3289ab752d2ab51a104120a63df3cb",
+      "name": "爵士樂 婕莉",
+      "tier": "D",
+      "avgPlacement": 5.2,
+      "top4Rate": 0.3569,
+      "winRate": 0.102,
+      "level": 9,
+      "isReroll": false,
+      "champions": [
+        {
+          "id": "DA_Zeri19",
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_InfinityEdge",
+            "DA_LastWhisper"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Rell19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_Crownguard"
+          ],
+          "row": 0,
+          "col": 1,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Vladimir19",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_Morellonomicon",
+            "DA_BlueBuff"
+          ],
+          "row": 3,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Galio19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Bard19",
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Swain19",
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Nasus19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Smeech19",
+          "items": [],
+          "row": 1,
+          "col": 2,
+          "star": 1,
           "role": null
         }
       ]
@@ -4312,8 +4214,8 @@
       "id": "0f1a2ac5de7ce8a82a2b8cdbe22ac310",
       "name": "K/DA 阿璃",
       "tier": "D",
-      "avgPlacement": 5.58,
-      "top4Rate": 0.2811,
+      "avgPlacement": 5.56,
+      "top4Rate": 0.286,
       "winRate": 0.0423,
       "level": 8,
       "isReroll": true,
@@ -4401,12 +4303,12 @@
       ]
     },
     {
-      "id": "293c14c69f4c5ccfe473c55ae8ba7964",
+      "id": "69fc9b6011ccf4c5fc0b8358a1c7f5e8",
       "name": "爵士樂 好運姐",
       "tier": "D",
-      "avgPlacement": 5.85,
-      "top4Rate": 0.2458,
-      "winRate": 0.0891,
+      "avgPlacement": 5.6,
+      "top4Rate": 0.2845,
+      "winRate": 0.1045,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -4419,7 +4321,7 @@
           ],
           "row": 3,
           "col": 0,
-          "star": 1,
+          "star": 2,
           "role": "carry"
         },
         {
@@ -4430,20 +4332,20 @@
             "DA_SpiritVisage"
           ],
           "row": 0,
-          "col": 2,
-          "star": 1,
+          "col": 3,
+          "star": 2,
           "role": "tank"
         },
         {
           "id": "DA_Nunu19",
           "items": [
-            "DA_Morellonomicon",
             "DA_ThiefsGloves",
+            "DA_Morellonomicon",
             "DA_AdaptiveHelm"
           ],
           "row": 1,
           "col": 3,
-          "star": 1,
+          "star": 2,
           "role": null
         },
         {
@@ -4455,14 +4357,14 @@
           ],
           "row": 1,
           "col": 2,
-          "star": 1,
+          "star": 2,
           "role": null
         },
         {
           "id": "DA_Galio19",
           "items": [],
           "row": 0,
-          "col": 3,
+          "col": 5,
           "star": 2,
           "role": null
         },
@@ -4470,16 +4372,16 @@
           "id": "DA_Lucian19",
           "items": [],
           "row": 3,
-          "col": 1,
-          "star": 1,
+          "col": 5,
+          "star": 2,
           "role": null
         },
         {
-          "id": "DA_Jax19",
+          "id": "DA_Rell19",
           "items": [],
           "row": 1,
           "col": 4,
-          "star": 1,
+          "star": 2,
           "role": null
         },
         {
@@ -4487,15 +4389,15 @@
           "items": [],
           "row": 1,
           "col": 1,
-          "star": 1,
+          "star": 2,
           "role": null
         },
         {
-          "id": "DA_Bard19",
+          "id": "DA_Jax19",
           "items": [],
-          "row": 3,
-          "col": 6,
-          "star": 1,
+          "row": 0,
+          "col": 4,
+          "star": 2,
           "role": null
         }
       ]
