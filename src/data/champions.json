@@ -4,7 +4,7 @@
     "name": "版本 19.1c",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-11T10:37:03.577Z",
+  "updatedAt": "2026-12-11T10:42:41.014Z",
   "champions": [
     {
       "id": "DA_Yunara19",
@@ -13,7 +13,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Yunara19.jpg"
+      "icon": "/assets/champions/DA_Yunara19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Katarina19",
@@ -22,7 +25,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Katarina19.jpg"
+      "icon": "/assets/champions/DA_Katarina19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Elise19",
@@ -34,7 +40,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Elise19.jpg"
+      "icon": "/assets/champions/DA_Elise19.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 50,
+        "as": 0.6,
+        "armor": 40,
+        "mr": 40,
+        "mana": 120,
+        "initialMana": 60,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "盤纏蛛絲",
+        "desc": "變身為蜘蛛形態，獲得280/330/400 魔攻生命。然後，向本回合造成最多傷害的敵軍射出蛛網，使擊中的第一個敵軍暈眩1.5秒，並造成90/135/200 魔攻魔法傷害。\n\n後續施放會回復230/300/350 魔攻生命，然後發射蛛網。",
+        "damage": {
+          "values": [
+            280,
+            330,
+            400
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Gnar19",
@@ -46,7 +76,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Gnar19.jpg"
+      "icon": "/assets/champions/DA_Gnar19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 40,
+        "as": 0.7,
+        "armor": 25,
+        "mr": 25,
+        "mana": 3,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "努力工作",
+        "desc": "被動：每第3次普攻會變成岩石，造成120/180/270 攻擊力物理傷害，並賦予吶兒9% 魔攻攻速。",
+        "damage": {
+          "values": [
+            120,
+            180,
+            270
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Ziggs19",
@@ -59,7 +113,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Ziggs19.jpg"
+      "icon": "/assets/champions/DA_Ziggs19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 10,
+        "as": 0.7,
+        "armor": 25,
+        "mr": 25,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "亮片火乍3單",
+        "desc": "被動：普攻造成40/60/90 魔攻額外魔法傷害。\n\n主動：向目標投擲炸彈，對其造成155/235/355 魔攻魔法傷害，並對相鄰敵軍造成70/105/160 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            40,
+            60,
+            90
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Neeko19",
@@ -72,7 +150,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Neeko19.jpg"
+      "icon": "/assets/champions/DA_Neeko19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 30,
+        "as": 0.7,
+        "armor": 25,
+        "mr": 25,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "K/DA粉絲俱樂部",
+        "desc": "召集K/DA粉絲俱樂部，朝目標拋撒3條彩帶，每條彩帶造成70/105/155 魔攻魔法傷害。若造成擊殺，永久獲得1%魔攻。\n\n目前加成：?魔攻",
+        "damage": {
+          "values": [
+            70,
+            105,
+            155
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Varus19",
@@ -81,7 +183,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Varus19.jpg"
+      "icon": "/assets/champions/DA_Varus19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Zoe19",
@@ -93,7 +198,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Zoe19.jpg"
+      "icon": "/assets/champions/DA_Zoe19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 30,
+        "as": 0.7,
+        "armor": 25,
+        "mr": 25,
+        "mana": 90,
+        "initialMana": 15,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "彈力球",
+        "desc": "向後發射一顆彈力球，將其導向距離最遠的敵軍，對命中的第一個敵軍造成470/705/1200 魔攻魔法傷害。若目標死亡，彈力球會彈跳至下一名敵軍，將溢出的傷害轉移給該敵軍。",
+        "damage": {
+          "values": [
+            470,
+            705,
+            1200
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Kobuko19",
@@ -105,7 +234,26 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Kobuko19.jpg"
+      "icon": "/assets/champions/DA_Kobuko19.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 65,
+        "as": 0.6,
+        "armor": 40,
+        "mr": 40,
+        "mana": 90,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "嗨翻全場！",
+        "desc": "被動：我方最強大的柯布柯獲得相當於我方超流行熱潮75%的額外生命。(目前生命： ?)\n\n主動：進入嗨起來狀態，持續8秒，每秒恢復42/57.6/82.68 生命 魔攻生命。",
+        "damage": null
+      },
+      "unlock": [
+        "裝備1件道具的2星希格斯"
+      ]
     },
     {
       "id": "DA_Lillia19",
@@ -117,7 +265,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Lillia19.jpg"
+      "icon": "/assets/champions/DA_Lillia19.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 45,
+        "as": 0.6,
+        "armor": 40,
+        "mr": 40,
+        "mana": 100,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "K/DA我們愛你",
+        "desc": "回復280/350/550 魔攻生命並攻擊目標，對1格範圍內的敵軍造成120/180/270 魔攻魔法傷害，以及10%虛弱效果，持續5秒。\n\n虛弱：降低傷害增幅",
+        "damage": {
+          "values": [
+            280,
+            350,
+            550
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Kennen19",
@@ -129,7 +301,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Kennen19.jpg"
+      "icon": "/assets/champions/DA_Kennen19.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 45,
+        "as": 0.65,
+        "armor": 45,
+        "mr": 45,
+        "mana": 0,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "放電觀眾",
+        "desc": "被動：使接下來承受的所有傷害降低13/16/21 魔攻。每秒電擊相鄰敵軍，造成12/18/30 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            13,
+            16,
+            21
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Kayn19",
@@ -141,7 +337,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Kayn19.jpg"
+      "icon": "/assets/champions/DA_Kayn19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 42,
+        "as": 0.75,
+        "armor": 35,
+        "mr": 35,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "暗夜殘影",
+        "desc": "衝刺並揮擊，對2格直線上的敵軍造成120/185/285 攻擊力 魔攻物理傷害。\n\n? 雄心之鋼升級：? 當生命降至70%時，化身為詭影刺客，短暫進入無法指定狀態，並造成35%額外魔法傷害，持續到戰鬥結束。",
+        "damage": {
+          "values": [
+            120,
+            185,
+            285
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Taric19",
@@ -153,7 +373,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Taric19.jpg"
+      "icon": "/assets/champions/DA_Taric19.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 65,
+        "as": 0.65,
+        "armor": 40,
+        "mr": 40,
+        "mana": 90,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "旋律迴響",
+        "desc": "為塔里克和附近一名受傷友軍提供275/350/500 魔攻護盾，持續4秒。",
+        "damage": {
+          "values": [
+            275,
+            350,
+            500
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Olaf19",
@@ -166,7 +410,24 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Olaf19.jpg"
+      "icon": "/assets/champions/DA_Olaf19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 60,
+        "as": 0.6,
+        "armor": 40,
+        "mr": 40,
+        "mana": 0,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "諸神搖滾",
+        "desc": "被動：普攻時回復18.5/27.7/46.06 生命 魔攻生命。\n\n死亡時，改為回復至滿血並增加100%攻速，但每秒持續損失22%最大生命。",
+        "damage": null
+      },
+      "unlock": null
     },
     {
       "id": "DA_Sett19",
@@ -178,7 +439,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Sett19.jpg"
+      "icon": "/assets/champions/DA_Sett19.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 45,
+        "as": 0.6,
+        "armor": 30,
+        "mr": 30,
+        "mana": 90,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "活出自我",
+        "desc": "被動：從所有來源獲得的最大生命增加30%。\n\n主動：治療228/260/311 魔攻 生命。攻擊目標兩次，每次命中造成49/88/159 生命物理傷害。\n\n? 心鋼之聲升級：? 每4秒，治療4%最大生命，回復量根據已損失生命最多提高100%。",
+        "damage": {
+          "values": [
+            228,
+            260,
+            311
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Karthus19",
@@ -190,7 +475,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Karthus19.jpg"
+      "icon": "/assets/champions/DA_Karthus19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 50,
+        "initialMana": 10,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "安魂曲",
+        "desc": "短暫延遲後，對當前目標造成440/660/1000 魔攻魔法傷害。如果該目標死亡，會以70%的效果重新施放此技能。",
+        "damage": {
+          "values": [
+            440,
+            660,
+            1000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Camille19",
@@ -202,7 +511,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Camille19.jpg"
+      "icon": "/assets/champions/DA_Camille19.jpg",
+      "stats": {
+        "hp": 750,
+        "ad": 45,
+        "as": 0.8,
+        "armor": 45,
+        "mr": 45,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "穿心鋼鐵鉤射",
+        "desc": "被動：當目標死亡時，對下一個目標發動鋼鐵鉤射並造成90/135/210 攻擊力物理傷害。\n\n主動：使出掃踢，對扇形範圍內造成240/360/585 攻擊力 魔攻物理傷害。",
+        "damage": {
+          "values": [
+            90,
+            135,
+            210
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Gragas19",
@@ -214,7 +547,24 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Gragas19.jpg"
+      "icon": "/assets/champions/DA_Gragas19.jpg",
+      "stats": {
+        "hp": 950,
+        "ad": 50,
+        "as": 0.55,
+        "armor": 45,
+        "mr": 45,
+        "mana": 80,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "歡樂粉絲",
+        "desc": "變得喧鬧5秒，每秒回復75/95.2/129.56 生命 魔攻生命，且普攻時會造成117/182.6/284.68 生命 魔攻額外魔法傷害。\n\n每擁有1位3星K/DA友軍，這兩個效果就會提升15%。(總提升：?)",
+        "damage": null
+      },
+      "unlock": null
     },
     {
       "id": "DA_Ezreal19",
@@ -226,7 +576,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Ezreal19.jpg"
+      "icon": "/assets/champions/DA_Ezreal19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 40,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 35,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "咬緊牙關",
+        "desc": "發射一枚飛彈，為目標施加標記，再發射第二道衝擊波引爆標記。爆炸對目標造成220/330/510 攻擊力 魔攻物理傷害，並對1格內的敵人造成72.6/108.9/168.3 攻擊力 魔攻物理傷害。\n\n? 心鋼之聲升級：? 爆炸傷害提高25%。每施放3次技能，改為命中半徑2格內的敵人。",
+        "damage": {
+          "values": [
+            220,
+            330,
+            510
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Illaoi19",
@@ -238,7 +612,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Illaoi19.jpg"
+      "icon": "/assets/champions/DA_Illaoi19.jpg",
+      "stats": {
+        "hp": 950,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 45,
+        "mr": 45,
+        "mana": 90,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "爆紅曲版稅",
+        "desc": "主動：回復300/350/550 魔攻生命並在2格直線上造成120/180/270 魔攻魔法傷害。\n\n任務：在玩家戰鬥期間施放時，伊羅旖獲得3點聲望，且每擁有10金錢再加1點，最多採計70金錢。達175點聲望時，伊羅旖晉升為白金，獲得15%續戰力，且施放時改為掉落1金錢。\n\n? (目前聲望：?/175)? 伊羅旖已晉升至白金！? (產生金錢：?)",
+        "damage": {
+          "values": [
+            300,
+            350,
+            550
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Annie19",
@@ -251,7 +649,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Annie19.jpg"
+      "icon": "/assets/champions/DA_Annie19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 50,
+        "as": 0.6,
+        "armor": 45,
+        "mr": 45,
+        "mana": 80,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "引火者就是我",
+        "desc": "獲得350/400/550 魔攻護盾，持續4秒。朝扇形範圍噴射火焰，對敵軍造成80/120/180 魔攻魔法傷害、1%燃燒和重創，持續4秒。",
+        "damage": {
+          "values": [
+            350,
+            400,
+            550
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Ashe19",
@@ -263,7 +685,33 @@
       ],
       "role": "carry",
       "range": 5,
-      "icon": "/assets/champions/DA_Ashe19.jpg"
+      "icon": "/assets/champions/DA_Ashe19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 50,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 60,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "熱情咻咻咻",
+        "desc": "接下來6次普攻會提升50% 魔攻攻速，且每次都會連射3支箭。每支箭矢造成35/53/80 攻擊力物理傷害。",
+        "damage": {
+          "values": [
+            35,
+            53,
+            80
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "裝備2件道具的海灘流行樂英雄。"
+      ]
     },
     {
       "id": "DA_Lux19",
@@ -275,7 +723,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Lux19.jpg"
+      "icon": "/assets/champions/DA_Lux19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "拉克絲光束！",
+        "desc": "將稜鏡拋向空中，再以光束轟擊。光束會分裂，對目標造成300/450/675 魔攻魔法傷害，並對另一名鄰近敵軍造成160/240/360 魔攻魔法傷害。每有一名目標死亡，都可獲得8魔力。",
+        "damage": {
+          "values": [
+            300,
+            450,
+            675
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Qiyana19",
@@ -287,7 +759,31 @@
       ],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Qiyana19.jpg"
+      "icon": "/assets/champions/DA_Qiyana19.jpg",
+      "stats": {
+        "hp": 750,
+        "ad": 45,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "隨機播放清單",
+        "desc": "被動：姬亞娜的環刃會定期變色，賦予技能額外效果。\n\n主動：衝刺攻擊直線上的敵軍，對目標造成240/360/545 攻擊力 魔攻物理傷害，並對命中的其他敵軍造成120/180/272.5 攻擊力 魔攻物理傷害。\n\n紅色：造成20%額外傷害。\n綠色：回復相當於所造成傷害20%的生命。\n藍色：回復10魔力。\n金色：獲得1金錢，並隨機使用其他效果。(獲得金錢：?)",
+        "damage": {
+          "values": [
+            240,
+            360,
+            545
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Nasus19",
@@ -299,7 +795,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Nasus19.jpg"
+      "icon": "/assets/champions/DA_Nasus19.jpg",
+      "stats": {
+        "hp": 950,
+        "ad": 50,
+        "as": 0.6,
+        "armor": 45,
+        "mr": 45,
+        "mana": 75,
+        "initialMana": 25,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "藝術贊助人",
+        "desc": "創造一個壯麗的2格魔能領域，持續5秒。啟動時，每秒回復100/130/225 魔攻，範圍內的友軍也會回復20/30/50 魔攻。敵軍若擁有比納瑟斯更低的最大生命，會受到30/45/70 魔攻魔法傷害並被迷倒。\n\n被迷倒的敵人會為經典英雄帶來增益效果。",
+        "damage": {
+          "values": [
+            100,
+            130,
+            225
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Tristana19",
@@ -311,7 +831,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Tristana19.jpg"
+      "icon": "/assets/champions/DA_Tristana19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 45,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 55,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "甩頭高手",
+        "desc": "向3名鄰近敵軍投擲炸彈並引爆，每顆炸彈造成140/210/315 攻擊力 魔攻物理傷害。最後一擊會造成280/420/630 攻擊力 魔攻傷害。",
+        "damage": {
+          "values": [
+            140,
+            210,
+            315
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "啟動超流行特性並取得5次擊殺。"
+      ]
     },
     {
       "id": "DA_Samira19",
@@ -324,7 +870,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Samira19.jpg"
+      "icon": "/assets/champions/DA_Samira19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 42,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 55,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "子彈與玫瑰",
+        "desc": "被動：煞蜜拉暴擊敵軍時，使其進入迷倒狀態，持續7秒\n\n主動：對當前目標發射10顆子彈，每顆造成42/63/95 攻擊力 魔攻傷害。\n\n被迷倒的敵軍會賦予古典樂英雄加成效果。",
+        "damage": {
+          "values": [
+            42,
+            63,
+            95
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "為古典樂、叛徒或炫技射手英雄裝備2件道具。"
+      ]
     },
     {
       "id": "DA_Seraphine19_Indie",
@@ -335,7 +907,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Seraphine19_Indie.jpg"
+      "icon": "/assets/champions/DA_Seraphine19_Indie.jpg",
+      "stats": {
+        "hp": 700,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "值得關注的直播",
+        "desc": "硬地音樂：向目標釋放一連串音符，同時為粉絲擺出姿勢，在2.5秒內造成550/825/1160 魔攻魔法傷害。\n\n閃耀新星：向鄰近敵軍釋放額外音符。\n\n超級巨星：向所有敵軍投擲高音音符。",
+        "damage": {
+          "values": [
+            550,
+            825,
+            1160
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "在階段2聯合徵召前重抽4次。"
+      ]
     },
     {
       "id": "DA_Jax19",
@@ -348,7 +946,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Jax19.jpg"
+      "icon": "/assets/champions/DA_Jax19.jpg",
+      "stats": {
+        "hp": 750,
+        "ad": 15,
+        "as": 0.75,
+        "armor": 50,
+        "mr": 50,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "瞬間粉碎",
+        "desc": "盾擊當前目標，造成200/300/480 魔攻魔法傷害，並回復所造成傷害20%的生命。提升15%攻速，持續到戰鬥結束。\n\n? 電子舞曲升級：? 向2名最靠近的敵軍發射光束，造成? 50/75/115 魔攻? 50/75/115 魔攻魔法傷害，光束每穿透一名敵軍，傷害減少40%。",
+        "damage": {
+          "values": [
+            200,
+            300,
+            480
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Lucian19",
@@ -361,7 +983,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Lucian19.jpg"
+      "icon": "/assets/champions/DA_Lucian19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 20,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "冷酷進擊",
+        "desc": "衝刺到附近棋格，隨後朝目標發射2發子彈，每發造成93/142/218 攻擊力 魔攻物理傷害。",
+        "damage": {
+          "values": [
+            93,
+            142,
+            218
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Renekton19",
@@ -373,7 +1019,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Renekton19.jpg"
+      "icon": "/assets/champions/DA_Renekton19.jpg",
+      "stats": {
+        "hp": 950,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 40,
+        "mr": 40,
+        "mana": 110,
+        "initialMana": 60,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "鱷魚搖滾",
+        "desc": "體型變大，並獲得180/230/325 魔攻最大生命，持續到戰鬥結束。隨後旋轉，對相鄰敵軍造成176/281.8/486.24 生命 攻擊力物理傷害。",
+        "damage": {
+          "values": [
+            180,
+            230,
+            325
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_RenataGlasc19",
@@ -382,7 +1052,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_RenataGlasc19.jpg"
+      "icon": "/assets/champions/DA_RenataGlasc19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Lulu19",
@@ -394,7 +1067,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Lulu19.jpg"
+      "icon": "/assets/champions/DA_Lulu19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 35,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "亢奮女孩",
+        "desc": "在兩種效果間輪流切換：\n\n幻想曲！：賦予一名友軍不斷衰減80/90/100% 魔攻的攻速，並在普攻時造成 20/30/45 魔攻魔法傷害，持續5秒。\n\n究極鍊化：使一名友軍的生命提升175/260/395 魔攻，持續5秒。啟動期間，相鄰敵軍每秒受到20/30/45 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            80,
+            90,
+            100
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "讓你的超流行英雄在特性啟動時施放10次技能。"
+      ]
     },
     {
       "id": "DA_Bard19",
@@ -406,7 +1105,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Bard19.jpg"
+      "icon": "/assets/champions/DA_Bard19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 35,
+        "mr": 35,
+        "mana": 80,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "和我一起鈴鈴響",
+        "desc": "被動：獲得漂泊旅人號角。裝備時，施放技能會產生經驗值，普攻則會賦予額外魔力。\n\n主動：召喚米普浪潮，對命中的敵軍造成245/365/590 魔攻魔法傷害；每穿透一名敵軍，傷害降低30% (最低30%)。",
+        "damage": {
+          "values": [
+            245,
+            365,
+            590
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Galio19",
@@ -418,7 +1141,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Galio19.jpg"
+      "icon": "/assets/champions/DA_Galio19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 50,
+        "mr": 50,
+        "mana": 120,
+        "initialMana": 50,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "掀起風暴",
+        "desc": "獲得435/598/906.4 生命 魔攻護盾，持續4秒。使本場戰鬥造成最多傷害的敵軍暈眩1秒，並對其造成120/180/300 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            120,
+            180,
+            300
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_KSante19",
@@ -430,7 +1177,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_KSante19.jpg"
+      "icon": "/assets/champions/DA_KSante19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 50,
+        "mr": 50,
+        "mana": 140,
+        "initialMana": 70,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "在你的主場！",
+        "desc": "獲得550/650/800 魔攻護盾，持續4秒。向目標衝刺並對其推擊，對目標與其他命中的敵軍造成1.25秒暈眩效果。然後重擊目標，造成150/225/360 攻擊力物理傷害。蓄力後，嘲諷鄰近敵軍。\n\n? 心鋼之聲升級：? 獲得? 25? 25雙防，並在普攻時造成? 50/75/120 護甲 魔抗? 50/75/120 護甲 魔抗額外物理傷害。",
+        "damage": {
+          "values": [
+            550,
+            650,
+            800
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Braum19",
@@ -442,7 +1213,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Braum19.jpg"
+      "icon": "/assets/champions/DA_Braum19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 55,
+        "as": 0.6,
+        "armor": 50,
+        "mr": 50,
+        "mana": 135,
+        "initialMana": 75,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "重擊猛襲",
+        "desc": "獲得385/523/731 魔攻 生命護盾，持續4秒。然後猛擊地面，對相鄰敵軍造成120/180/300 魔攻魔法傷害並使其暈眩1.5秒。",
+        "damage": {
+          "values": [
+            385,
+            523,
+            731
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Briar19",
@@ -454,7 +1249,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Briar19.jpg"
+      "icon": "/assets/champions/DA_Briar19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 50,
+        "as": 0.8,
+        "armor": 50,
+        "mr": 50,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "進擊的點心",
+        "desc": "回復 100/150/200 魔攻 並向 3 格內最遠的敵人踢出一個點心。衝向目標，在 1 格範圍內造成 95/145/230 攻擊力 物理傷害。接著大快朵頤，獲得 200% 攻速，持續 3 次攻擊，並將這些攻擊替換為揮砍，造成 80/120/190 攻擊力 物理傷害。",
+        "damage": {
+          "values": [
+            100,
+            150,
+            200
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Evelynn19",
@@ -466,7 +1285,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Evelynn19.jpg"
+      "icon": "/assets/champions/DA_Evelynn19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 30,
+        "as": 0.8,
+        "armor": 50,
+        "mr": 50,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "邪惡",
+        "desc": "被動：戰鬥開始時，傳送到當前目標的背後，隨後進入迷霧籠罩狀態，持續15秒。迷霧籠罩期間，若至少有3名其他友軍存活，則無法被普攻指定，並可獲得50%續戰力。\n\n主動：對當前目標造成230/345/550 魔攻魔法傷害，並對半圓範圍內的其他敵軍造成90/135/215 魔攻魔法傷害。無視敵軍40%魔防。",
+        "damage": {
+          "values": [
+            230,
+            345,
+            550
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "3名不同的K/DA或叛徒英雄。"
+      ]
     },
     {
       "id": "DA_Ekko19",
@@ -479,7 +1324,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Ekko19.jpg"
+      "icon": "/assets/champions/DA_Ekko19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 50,
+        "mr": 50,
+        "mana": 120,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "倒轉時光",
+        "desc": "被動：倒轉4秒內所承受傷害的30%。\n\n主動：立即回復所有正在倒轉的傷害，並額外回復125/150/200 魔攻生命。然後攻擊目前目標，造成230/345/675 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            125,
+            150,
+            200
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Senna19",
@@ -491,7 +1360,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Senna19.jpg"
+      "icon": "/assets/champions/DA_Senna19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 55,
+        "as": 0.75,
+        "armor": 35,
+        "mr": 35,
+        "mana": 20,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "回響浩劫",
+        "desc": "轟擊目標，造成200/300/480 攻擊力 魔攻物理傷害並標記目標。若目標已有標記，則引爆標記，造成300/450/720 攻擊力 魔攻傷害。\n\n引爆或擊殺被標記的敵軍時，獲得8%傷害增幅，持續到戰鬥結束。",
+        "damage": {
+          "values": [
+            200,
+            300,
+            480
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Amumu19",
@@ -502,7 +1395,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Amumu19.jpg"
+      "icon": "/assets/champions/DA_Amumu19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 60,
+        "mr": 60,
+        "mana": 120,
+        "initialMana": 60,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "哭哭與孤寂",
+        "desc": "治療450/575/725 魔攻。對最靠近的4名敵軍扔出繃帶，造成100/150/240 魔攻魔法傷害，並使其暈眩1.25/1.5/1.75秒。",
+        "damage": {
+          "values": [
+            450,
+            575,
+            725
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Syndra19",
@@ -514,7 +1431,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Syndra19.jpg"
+      "icon": "/assets/champions/DA_Syndra19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 35,
+        "mr": 35,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "餵你吃球",
+        "desc": "向目標扣殺排球，造成330/495/790 魔攻魔法傷害。它會彈跳到身後道具最少的敵軍身上，造成110/165/265 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            330,
+            495,
+            790
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Tibbers19",
@@ -526,7 +1467,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Tibbers19.jpg"
+      "icon": "/assets/champions/DA_Tibbers19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 50,
+        "as": 0.65,
+        "armor": 50,
+        "mr": 50,
+        "mana": 100,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "女孩最好的朋友",
+        "desc": "被動：生命降至30%或我方最強大的安妮陣亡時，進入暴怒狀態，獲得300/500/800最大生命、100%物攻和200%攻速，攻速效果會在6秒內逐漸衰減。\n\n主動：獲得550/650/800 魔攻護盾，持續4秒。若進入暴怒狀態，會重置逐漸衰減的攻速。",
+        "damage": {
+          "values": [
+            550,
+            650,
+            800
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "持有1件道具的2星安妮"
+      ]
     },
     {
       "id": "DA_Malzahar19",
@@ -538,7 +1505,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Malzahar19.jpg"
+      "icon": "/assets/champions/DA_Malzahar19.jpg",
+      "stats": {
+        "hp": 800,
+        "ad": 35,
+        "as": 0.8,
+        "armor": 35,
+        "mr": 35,
+        "mana": 55,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "禁忌雜音",
+        "desc": "對目標發射一道光束，持續2秒，造成260/390/625 魔攻魔法傷害。能量會有規律地爆炸4次，對1格範圍內的敵軍造成30%削抗，持續4秒，且每次爆炸造成36/54/86 魔攻魔法傷害。\n\n削抗：降低魔防",
+        "damage": {
+          "values": [
+            260,
+            390,
+            625
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Kaisa19",
@@ -550,7 +1541,31 @@
       ],
       "role": "carry",
       "range": 5,
-      "icon": "/assets/champions/DA_Kaisa19.jpg"
+      "icon": "/assets/champions/DA_Kaisa19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 35,
+        "mr": 35,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "金錢魔雨",
+        "desc": "被動：每3次普攻，發射3枚飛彈，造成41/62/100 攻擊力 魔攻物理傷害。\n\n主動：增加15%攻速，持續到戰鬥結束。",
+        "damage": {
+          "values": [
+            41,
+            62,
+            100
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Swain19",
@@ -563,7 +1578,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Swain19.jpg"
+      "icon": "/assets/champions/DA_Swain19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 40,
+        "as": 0.6,
+        "armor": 50,
+        "mr": 50,
+        "mana": 120,
+        "initialMana": 70,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "殘酷惡魔的論文",
+        "desc": "進入惡魔形態，獲得220/275/400 魔攻最大生命，並每秒對相鄰敵軍造成20/30/48 魔攻魔法傷害。後續施放會回復275/350/475 魔攻生命並使傷害增加5/8/12 魔攻。",
+        "damage": {
+          "values": [
+            220,
+            275,
+            400
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Draven19",
@@ -575,7 +1614,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Draven19.jpg"
+      "icon": "/assets/champions/DA_Draven19.jpg",
+      "stats": {
+        "hp": 650,
+        "ad": 45,
+        "as": 0.75,
+        "armor": 35,
+        "mr": 35,
+        "mana": 60,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "你讓我團團轉(像把斧頭一樣)",
+        "desc": "朝目標投擲一張巨大的旋轉唱片，造成155/235/370 攻擊力物理傷害。唱片會留下持續3秒的漩渦，對1格範圍內的敵軍每秒造成130/200/310 攻擊力 魔攻物理傷害，傷害由敵軍均分",
+        "damage": {
+          "values": [
+            155,
+            235,
+            370
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Viego19",
@@ -588,7 +1651,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Viego19.jpg"
+      "icon": "/assets/champions/DA_Viego19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 55,
+        "as": 0.8,
+        "armor": 55,
+        "mr": 55,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "鎖定目標",
+        "desc": "在目標周圍召喚?把劍。短暫延遲後刺穿目標，每把劍造成31/47/74 攻擊力 魔攻物理傷害。\n\n每參與8次擊殺，永久獲得一把劍。（目前參與擊殺數：?）",
+        "damage": {
+          "values": [
+            31,
+            47,
+            74
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Zac19",
@@ -600,7 +1687,34 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Zac19.jpg"
+      "icon": "/assets/champions/DA_Zac19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 65,
+        "as": 0.6,
+        "armor": 60,
+        "mr": 60,
+        "mana": 110,
+        "initialMana": 60,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "天降鐵球",
+        "desc": "蓄力2/2/1秒，獲得15/15/50%續戰力並回復631/805.8/3005.44 魔攻 生命生命。隨後飛躍並撞擊目標，對相鄰敵軍造成250/375/3500 魔攻魔法傷害，並將其短暫擊飛。",
+        "damage": {
+          "values": [
+            631,
+            805.8,
+            3005.44
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "5名不同的海灘流行樂或重裝戰士英雄。"
+      ]
     },
     {
       "id": "DA_Jinx19",
@@ -612,7 +1726,34 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Jinx19.jpg"
+      "icon": "/assets/champions/DA_Jinx19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 55,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 90,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "砰砰碰碰",
+        "desc": "迅速向鄰近敵軍發射? 攻速飛彈，每枚造成49/74/380 攻擊力 魔攻物理傷害。",
+        "damage": {
+          "values": [
+            49,
+            74,
+            380
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "Ionic Spark或金曲製造機英雄裝備3件道具。"
+      ]
     },
     {
       "id": "DA_Vayne19",
@@ -624,7 +1765,34 @@
       ],
       "role": "carry",
       "range": 5,
-      "icon": "/assets/champions/DA_Vayne19.jpg"
+      "icon": "/assets/champions/DA_Vayne19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 62,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "通緝時刻",
+        "desc": "被動：施放技能或受到攻擊時翻滾，並獲得40% 魔攻續戰力，持續2秒。(冷卻時間4秒)\n\n主動：獲得惡魔力量，強化接下來3次普攻，造成175/265/2400 攻擊力物理傷害+1.5/2.5/20%目標最大生命的真實傷害。",
+        "damage": {
+          "values": [
+            175,
+            265,
+            2400
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "5個不重複星等的搖滾樂或炫技射手。"
+      ]
     },
     {
       "id": "DA_Shyvana19",
@@ -636,7 +1804,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Shyvana19.jpg"
+      "icon": "/assets/champions/DA_Shyvana19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 55,
+        "as": 0.65,
+        "armor": 60,
+        "mr": 60,
+        "mana": 100,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "飛龍之力",
+        "desc": "被動：生命降至70/70/95%時，變為巨龍型態。變身期間獲得250/450/3000最大生命與150/150/250%攻速，每第3次普攻在1格範圍內造成100/150/3000 魔攻額外魔法傷害。\n\n主動：獲得? 生命 魔攻護盾，持續4秒。",
+        "damage": {
+          "values": [
+            100,
+            150,
+            3000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Yasuo19",
@@ -648,7 +1840,34 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Yasuo19.jpg"
+      "icon": "/assets/champions/DA_Yasuo19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 60,
+        "as": 0.85,
+        "armor": 65,
+        "mr": 65,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "奪命氣息",
+        "desc": "衝刺並向前突刺，對一條直線上的敵人造成 180/270/1400 攻擊力 物理傷害。每第3次施放時，擊飛目標並造成 400/600/2500 攻擊力 物理傷害。\n\n然後將他們猛力摔下，對 1/1/2 格內的敵人造成 210/315/2200 攻擊力 魔攻 物理傷害。",
+        "damage": {
+          "values": [
+            180,
+            270,
+            1400
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "6位不重複星等的True Damage或殺戮者英雄。"
+      ]
     },
     {
       "id": "DA_Yone19",
@@ -660,7 +1879,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Yone19.jpg"
+      "icon": "/assets/champions/DA_Yone19.jpg",
+      "stats": {
+        "hp": 1150,
+        "ad": 58,
+        "as": 0.85,
+        "armor": 70,
+        "mr": 70,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "雙重面貌",
+        "desc": "被動：此技能會根據物攻或魔攻進行調整(取較高者)。普攻造成58/87/130.5 攻擊力物理傷害。\n\n主動：快速攻擊目標及最多2名鄰近敵軍共計10/10/30次，每次造成42/63/350 攻擊力物理傷害。突襲後，施放一次強力斬擊，對目標造成235/350/1500 攻擊力物理傷害。\n\n? 心鋼之聲升級：? 再施放2次斬擊，且無視? 30%? 30%的物防。",
+        "damage": {
+          "values": [
+            58,
+            87,
+            130.5
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Alistar19",
@@ -671,7 +1914,34 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Alistar19.jpg"
+      "icon": "/assets/champions/DA_Alistar19.jpg",
+      "stats": {
+        "hp": 1400,
+        "ad": 60,
+        "as": 0.65,
+        "armor": 60,
+        "mr": 60,
+        "mana": 155,
+        "initialMana": 70,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "雨中哭泣的藍色乳牛",
+        "desc": "治療285/320/2000 魔攻，並根據已損失生命最多提升100%。接著猛擊目標，將目標3格範圍內的敵軍擊飛1.5/1.75/8秒，並對所有命中的敵軍造成100/150/2500 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            285,
+            320,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "裝備鎖子甲給法師或射手。"
+      ]
     },
     {
       "id": "DA_Alune19",
@@ -684,7 +1954,34 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Alune19.jpg"
+      "icon": "/assets/champions/DA_Alune19.jpg",
+      "stats": {
+        "hp": 800,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 40,
+        "mr": 40,
+        "mana": 65,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "焦點商品",
+        "desc": "為目標打下聚光燈，造成315/475/2250 魔攻魔法傷害。目標2格內的所有敵人分攤340/510/2750 魔攻魔法傷害。若目標死亡，則將溢出傷害分攤給最近的2名敵人。\n\n? 心鋼之聲升級：? 向目標發射5道衝擊波，每道造成? 30/45/72 魔攻? 30/45/72 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            315,
+            475,
+            2250
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "4名不同的心鋼之聲或不世之才英雄。"
+      ]
     },
     {
       "id": "DA_19_Ahri",
@@ -696,7 +1993,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_19_Ahri.jpg"
+      "icon": "/assets/champions/DA_19_Ahri.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 30,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "燃盡一切",
+        "desc": "被動：戰鬥開始時持有6團狐火，施放技能後獲得2/2/4團，最多14團。隨後進入心流狀態，移動速度提升，後續技能獲得強化。\n\n主動：向目標發射所有狐火，每團造成27/40/400 魔攻魔法傷害。心流狀態下，改為向目標發射一顆愛心，造成235/350/2000 魔攻魔法傷害，並將狐火分散射向目標2格內的所有敵人。",
+        "damage": {
+          "values": [
+            27,
+            40,
+            400
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Xayah19",
@@ -708,7 +2029,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Xayah19.jpg"
+      "icon": "/assets/champions/DA_Xayah19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 55,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 60,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "羽毛如風中落葉般飛舞",
+        "desc": "召喚30/30/60根羽毛攻擊目標，每根羽毛造成25/38/166 攻擊力 魔攻物理傷害並使物防降低1。",
+        "damage": {
+          "values": [
+            25,
+            38,
+            166
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Locke19",
@@ -720,7 +2065,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Locke19.jpg"
+      "icon": "/assets/champions/DA_Locke19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 10,
+        "as": 0.9,
+        "armor": 65,
+        "mr": 65,
+        "mana": 25,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "追逐罪孽(靈魂咒釘之歌)",
+        "desc": "被動：普攻會造成45/68/500 魔攻額外魔法傷害。洛克對敵軍造成的所有傷害，會因他對其施加的每層標記而提高15%。\n\n主動：向4格範圍內最遠的敵軍投擲3根咒釘，每根造成15/22/400 魔攻魔法傷害，並標記所有被擊中的敵軍。然後，傳送到敵軍身邊並造成125/185/2500 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            45,
+            68,
+            500
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Yorick19",
@@ -732,7 +2101,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Yorick19.jpg"
+      "icon": "/assets/champions/DA_Yorick19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 65,
+        "as": 0.6,
+        "armor": 60,
+        "mr": 60,
+        "mana": 100,
+        "initialMana": 50,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "死亡之舞",
+        "desc": "演奏一段史詩獨奏，回復544/712/2337 生命 魔攻生命，並創造一個2格區域，每秒對敵軍造成25/40/1250 魔攻魔法傷害。最後一個音符對範圍內的敵軍造成100/150/2400 魔攻傷害，並使其緩速20%，持續4秒。\n\n緩速：降低攻速",
+        "damage": {
+          "values": [
+            25,
+            40,
+            1250
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Wukong19",
@@ -743,7 +2136,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Wukong19.jpg"
+      "icon": "/assets/champions/DA_Wukong19.jpg",
+      "stats": {
+        "hp": 1350,
+        "ad": 60,
+        "as": 0.65,
+        "armor": 65,
+        "mr": 65,
+        "mana": 100,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "眾多神話詭計者的詭計",
+        "desc": "回復508/694.4/2349.92 生命 魔攻生命並在2格範圍內派出6個分身，分身會迅速返回。分身穿透敵軍時會竊取5雙防，並造成30/45/2500 攻擊力物理傷害。分身返回時，悟空會獲得偷取來的雙防。",
+        "damage": {
+          "values": [
+            30,
+            45,
+            2500
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "友軍在場上有剎雅時會造成 25000 傷害。"
+      ]
     },
     {
       "id": "DA_Yuumi19",
@@ -755,7 +2174,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Yuumi19.jpg"
+      "icon": "/assets/champions/DA_Yuumi19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 30,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 20,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "女孩，埋頭聽歌吧",
+        "desc": "投擲一枚旋轉唱片，造成195/295/1500 魔攻魔法傷害，並在目標頭上堆疊，每秒降低目標1魔防。\n\n當目標頭上有5張唱片，唱片堆會倒下，對目標造成40%的堆疊唱片總傷害，並對4名鄰近敵軍造成合計40%的額外傷害。\n\n如果有敵軍死亡時頭上仍有唱片，唱片會轉移給另一名敵軍。",
+        "damage": {
+          "values": [
+            195,
+            295,
+            1500
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Mel19",
@@ -767,7 +2210,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Mel19.jpg"
+      "icon": "/assets/champions/DA_Mel19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 40,
+        "mr": 40,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "藍調之鏈",
+        "desc": "發射30/30/60枚射彈，分散攻擊最靠近的3名敵軍，各造成19/29/200 魔攻魔法傷害，並附加一層藍調。每有3層藍調，此技能額外對敵軍造成5%傷害。",
+        "damage": {
+          "values": [
+            19,
+            29,
+            200
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Kayle19",
@@ -779,7 +2246,34 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Kayle19.jpg"
+      "icon": "/assets/champions/DA_Kayle19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 10,
+        "as": 0.8,
+        "armor": 40,
+        "mr": 40,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "通往地獄的階梯",
+        "desc": "被動：普攻會造成40/60/500 魔攻額外魔法傷害。\n\n主動：在4秒內，獲得80%攻速、無限射程，且每次普攻都會召喚一把劍。接著，對目標降下劍雨，對2格內的所有敵軍造成180/270/2000 魔攻傷害，且每把劍會對目標額外造成45/68/480 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            40,
+            60,
+            500
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "4名不同的殺五社或迅捷先鋒英雄。"
+      ]
     },
     {
       "id": "DA_Thresh19",
@@ -791,7 +2285,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Thresh19.jpg"
+      "icon": "/assets/champions/DA_Thresh19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 50,
+        "as": 0.6,
+        "armor": 60,
+        "mr": 60,
+        "mana": 100,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "鬼影燈籠(重奏)",
+        "desc": "被動：每隔6秒，迷倒距離最遠且尚未被魅惑的敵軍，持續12秒。\n\n主動：回復300/400/2000 魔攻生命。接著，在3秒內從最多3位鄰近敵軍汲取80/100/1000 魔攻最大生命。汲取時，獲得15%續戰力。\n\n被迷倒的敵軍會賦予古典樂英雄加成效果。",
+        "damage": {
+          "values": [
+            300,
+            400,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "敵軍被古典樂迷倒275秒。"
+      ]
     },
     {
       "id": "DA_Graves19",
@@ -803,7 +2323,31 @@
       ],
       "role": "carry",
       "range": 2,
-      "icon": "/assets/champions/DA_Graves19.jpg"
+      "icon": "/assets/champions/DA_Graves19.jpg",
+      "stats": {
+        "hp": 1100,
+        "ad": 85,
+        "as": 0.6,
+        "armor": 60,
+        "mr": 60,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "左手空空",
+        "desc": "接下來2次普攻獲得125%攻速，衝刺至目標身邊，並將普攻替換為朝扇形範圍散射的5發子彈，每發造成47/70/360 攻擊力 魔攻物理傷害。擊殺單位時，額外強化1次普攻。",
+        "damage": {
+          "values": [
+            47,
+            70,
+            360
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Leona19",
@@ -816,7 +2360,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Leona19.jpg"
+      "icon": "/assets/champions/DA_Leona19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 60,
+        "as": 0.65,
+        "armor": 60,
+        "mr": 60,
+        "mana": 115,
+        "initialMana": 60,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "協調燈光秀",
+        "desc": "獲得600/750/2000 魔攻護盾，持續4秒。召喚 7/7/25 道輝芒光束轟擊附近敵人，每道造成 50/75/1500 魔攻 魔法傷害，並使目標的魔法防禦降低 4。",
+        "damage": {
+          "values": [
+            600,
+            750,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Garen19",
@@ -828,7 +2396,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Garen19.jpg"
+      "icon": "/assets/champions/DA_Garen19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 60,
+        "as": 0.65,
+        "armor": 70,
+        "mr": 70,
+        "mana": 100,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "真理之劍",
+        "desc": "治療456/630.8/2905.44 生命 魔攻，隨後向當前目標發射一道能量波，對命中的敵軍造成70/105/2800 攻擊力物理傷害和10%虛弱效果，持續4秒。\n\n虛弱：降低造成的傷害",
+        "damage": {
+          "values": [
+            70,
+            105,
+            2800
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Aurora19",
@@ -840,7 +2432,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Aurora19.jpg"
+      "icon": "/assets/champions/DA_Aurora19.jpg",
+      "stats": {
+        "hp": 850,
+        "ad": 35,
+        "as": 0.75,
+        "armor": 40,
+        "mr": 40,
+        "mana": 60,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "雙界相隔",
+        "desc": "閃現離開，並沿著最佳路線釋放一發蒼炎衝擊。爆炸會對生命最高的兩名敵人造成 320/480/2000 魔攻 魔法傷害，並對其餘敵人造成 95/145/1500 魔攻 魔法傷害。然後閃現回去。",
+        "damage": {
+          "values": [
+            320,
+            480,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Jhin19",
@@ -852,7 +2468,31 @@
       ],
       "role": "carry",
       "range": 5,
-      "icon": "/assets/champions/DA_Jhin19.jpg"
+      "icon": "/assets/champions/DA_Jhin19.jpg",
+      "stats": {
+        "hp": 804,
+        "ad": 30,
+        "as": 0.84,
+        "armor": 44,
+        "mr": 44,
+        "mana": 4,
+        "initialMana": 4,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "弦樂四重奏",
+        "desc": "被動：將1%額外攻速轉換為0.8%物攻。\n\n普攻會召喚小提琴同步攻擊，造成27/41/124 攻擊力物理傷害，並迷倒目標4秒。每第4下普攻會獲得強化，造成94/141/848 攻擊力 魔攻物理傷害並重置小提琴。\n\n從第4次連擊開始，所有小提琴都會留在場上，燼獲得無限射程，攻擊會穿透目標，每命中一個目標，傷害減少60%。",
+        "damage": {
+          "values": [
+            27,
+            41,
+            124
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Vladimir19",
@@ -864,7 +2504,34 @@
       ],
       "role": "carry",
       "range": 2,
-      "icon": "/assets/champions/DA_Vladimir19.jpg"
+      "icon": "/assets/champions/DA_Vladimir19.jpg",
+      "stats": {
+        "hp": 1150,
+        "ad": 40,
+        "as": 0.75,
+        "armor": 60,
+        "mr": 60,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "歌劇鬼魅",
+        "desc": "被動：敵軍進入削抗狀態時，會被迷倒，持續到戰鬥結束。\n\n主動：對3名最靠近的敵軍造成120/180/999 魔攻魔法傷害，附加20%削抗效果?秒，並為自己回復等同於?所造成傷害的生命。\n\n每第5/5/1次施放時，會在盤面中央掉落一盞吊燈。吊燈會對所有敵軍造成400/640/9999 魔攻魔法傷害，每遠離爆炸中心1格，傷害降低10%。\n\n削抗：降低魔防\n古典樂單位會迷倒敵軍，造成額外效果。",
+        "damage": {
+          "values": [
+            120,
+            180,
+            999
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：8",
+        "戰場前2排只部署1位英雄。"
+      ]
     },
     {
       "id": "DA_MissFortune19",
@@ -876,7 +2543,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_MissFortune19.jpg"
+      "icon": "/assets/champions/DA_MissFortune19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 85,
+        "as": 0.8,
+        "armor": 45,
+        "mr": 45,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "彈珠台巫師",
+        "desc": "對目標發射一顆彈珠，造成165/250/2245 攻擊力 魔攻物理傷害。命中敵軍後，彈珠會持續彈跳，直到對敵軍造成12次傷害，傷害逐次降低30%。(最低傷害：20%)",
+        "damage": {
+          "values": [
+            165,
+            250,
+            2245
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Nunu19",
@@ -888,7 +2579,24 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Nunu19.jpg"
+      "icon": "/assets/champions/DA_Nunu19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 15,
+        "as": 0.5,
+        "armor": 60,
+        "mr": 60,
+        "mana": 75,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "迪斯可時間到了！",
+        "desc": "被動：獲得10/10/40魔力回復。繞著迪斯可球緩慢滾動，對沿途穿過的所有敵軍造成? 魔攻魔法傷害。\n\n主動：跑速提升，並讓迪斯可球的大小和傷害提升30/30/200%，持續到戰鬥結束。",
+        "damage": null
+      },
+      "unlock": null
     },
     {
       "id": "DA_LeeSin19",
@@ -899,7 +2607,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_LeeSin19.jpg"
+      "icon": "/assets/champions/DA_LeeSin19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 60,
+        "as": 0.85,
+        "armor": 70,
+        "mr": 70,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "驚豔天界的星界連段",
+        "desc": "釋放毀滅性的2/2/99連招攻擊，從「神龍猛擊」開始，依序施展招式。後續施放會延長連招長度。\n\n神龍猛擊：對目標造成215/340/10560 攻擊力 魔攻物理傷害。2格範圍內的其他敵軍會受到40%傷害。\n\n狂風旋擊：對目標造成290.25/459/14256 攻擊力 魔攻物理傷害，並將其擊飛1/1/10秒。1格範圍內的其他敵軍會受到50%傷害。\n\n星界重拳：對目標造成483.75/765/23760 攻擊力 魔攻物理傷害並標記目標。若目標已被標記，這一拳會擊中其核心，造成400%額外真實傷害。",
+        "damage": {
+          "values": [
+            215,
+            340,
+            10560
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "在場上派出剎雅時，對玩家造成40傷害。"
+      ]
     },
     {
       "id": "DA_Aphelios19",
@@ -910,7 +2644,33 @@
       ],
       "role": "carry",
       "range": 5,
-      "icon": "/assets/champions/DA_Aphelios19.jpg"
+      "icon": "/assets/champions/DA_Aphelios19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 60,
+        "as": 0.8,
+        "armor": 45,
+        "mr": 45,
+        "mana": 180,
+        "initialMana": 50,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "砰砰神曲",
+        "desc": "被動：每4次普攻獲得1枚環型飛刃，最多獲得15個。每裝備1枚環型飛刃，普攻便會造成額外9/14/200 攻擊力物理傷害。收集15枚後會增加30/30/500%物攻和無限射程。\n\n主動：向3個最靠近的敵軍射出魔彈，造成375/565/3300 攻擊力 魔攻物理傷害，然後分裂成16發魔彈，對沿途穿透的敵軍造成56.25/84.75/3300 攻擊力 魔攻物理傷害。提升75%攻速，持續4秒。\n\n? 心鋼之聲升級：? 戰鬥開始時裝備5枚環型飛刃。",
+        "damage": {
+          "values": [
+            9,
+            14,
+            200
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "2星亞盧妮或犽凝。"
+      ]
     },
     {
       "id": "DA_Nidalee19",
@@ -919,7 +2679,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Nidalee19.jpg"
+      "icon": "/assets/champions/DA_Nidalee19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_AkaliKDA19",
@@ -930,7 +2693,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_AkaliKDA19.jpg"
+      "icon": "/assets/champions/DA_AkaliKDA19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 60,
+        "as": 0.85,
+        "armor": 60,
+        "mr": 60,
+        "mana": 45,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "滑板酷妹",
+        "desc": "踩著滑板穿越最長的一列未上色敵軍，對命中的敵軍造成80/120/5999 攻擊力 魔攻物理傷害，並將他們及路徑上的所有格子噴上油漆。身上有油漆或站在上色格子上的敵軍會被施加10%易傷。\n\n每第3次施放時會點燃油漆，對所有身上有油漆或站在上色格子上的敵軍造成260/390/19496.75 攻擊力 魔攻物理傷害。\n\n易傷：提升承受傷害",
+        "damage": {
+          "values": [
+            80,
+            120,
+            5999
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": [
+        "12個不重複星等的K/DA，且尚未解鎖True Damage 阿卡莉。"
+      ]
     },
     {
       "id": "DA_Akali_TrueDamage19",
@@ -942,7 +2731,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Akali_TrueDamage19.jpg"
+      "icon": "/assets/champions/DA_Akali_TrueDamage19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 50,
+        "as": 0.9,
+        "armor": 65,
+        "mr": 65,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "像骨牌連環倒",
+        "desc": "B面被動：每參與擊殺4次，獲得1/1/10玩家生命。(?/4)\n\n主動：迅速斬擊目前目標，造成550/835/9999 魔攻魔法傷害，對坦克額外造成50%傷害。施放技能時，獲得30%續戰力，且不會成為普攻的目標。\n\n接著，瞬移到目標上方，投擲一顆炸彈，造成560/875/9999 魔攻魔法傷害(由2/2/8格內所有敵軍分攤)。",
+        "damage": {
+          "values": [
+            550,
+            835,
+            9999
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "尚未解鎖 K/DA阿卡莉時，獲得320 True Damage閃光。"
+      ]
     },
     {
       "id": "DA_Pyke19",
@@ -954,7 +2769,34 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Pyke19.jpg"
+      "icon": "/assets/champions/DA_Pyke19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 70,
+        "as": 0.9,
+        "armor": 65,
+        "mr": 65,
+        "mana": 30,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "處決開始，看好囉",
+        "desc": "被動：每當敵軍生命低於最大生命的10/10/93% 魔攻，立即對其施放技能，然後衝刺回目前目標。\n\n主動：對目標造成320/515/4000 攻擊力物理傷害，並對X形範圍內所有其他敵軍造成100/150/800 攻擊力物理傷害。處決任何生命低於10/10/93% 魔攻的敵軍。",
+        "damage": {
+          "values": [
+            10,
+            10,
+            93
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：7",
+        "戰鬥結束時擁有85或更多金錢。"
+      ]
     },
     {
       "id": "DA_Janna19",
@@ -967,7 +2809,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Janna19.jpg"
+      "icon": "/assets/champions/DA_Janna19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 35,
+        "as": 0.85,
+        "armor": 45,
+        "mr": 45,
+        "mana": 45,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "天界疾風讚歌",
+        "desc": "向最多3名鄰近敵軍釋放天界龍族，各造成155/250/9999 魔攻魔法傷害。\n\n在4/4/1次施放後，競技場將被「天界疾風」籠罩，於45秒內對每名敵軍造成1800/2700/9000 魔攻魔法傷害。",
+        "damage": {
+          "values": [
+            155,
+            250,
+            9999
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "部署剎雅時獲得25利息。"
+      ]
     },
     {
       "id": "DA_TwistedFate19",
@@ -979,7 +2847,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_TwistedFate19.jpg"
+      "icon": "/assets/champions/DA_TwistedFate19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 30,
+        "as": 0.8,
+        "armor": 45,
+        "mr": 45,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "萬用牌柯塔多",
+        "desc": "被動：戰鬥開始時，每有一位商店中的英雄，便抽一張牌。如果你的商店在本回合已刷新，將根據抽到的卡牌獲得戰利品！\n\n? 1或2張相同：1/1/100金錢\n? 3張相同：隨機英雄\n? 4張相同：神祕禮盒\n? 5張相同：皇家神祕禮盒！\n\n主動：接下來5次普攻獲得100%攻速，並改為對目標造成100/150/2000 魔攻魔法傷害，以及對2名鄰近敵軍造成30/45/1000 魔攻魔法傷害的卡牌。",
+        "damage": {
+          "values": [
+            100,
+            150,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Zeri19",
@@ -991,7 +2883,31 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Zeri19.jpg"
+      "icon": "/assets/champions/DA_Zeri19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 60,
+        "as": 0.8,
+        "armor": 45,
+        "mr": 45,
+        "mana": 150,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "午夜雷射",
+        "desc": "在競技場中四處衝刺，瞄準目前目標發射6道雷射。雷射會快速連續發射，每道雷射對命中的敵軍造成155/235/1500 攻擊力 魔攻物理傷害，並無視其35%物防。",
+        "damage": {
+          "values": [
+            155,
+            235,
+            1500
+          ],
+          "kind": "ad"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Teemo19",
@@ -1003,7 +2919,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Teemo19.jpg"
+      "icon": "/assets/champions/DA_Teemo19.jpg",
+      "stats": {
+        "hp": 900,
+        "ad": 55,
+        "as": 0.8,
+        "armor": 45,
+        "mr": 45,
+        "mana": 100,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "人氣爆紅",
+        "desc": "被動：普攻會附加「病毒」效果，在15秒內造成85/130/1337 魔攻魔法傷害。受感染的敵軍死亡時會變成殭屍，追擊未受感染的敵軍並爆炸，對相鄰敵軍造成70/105/800 魔攻傷害並附加「病毒」效果。\n\n主動：射出1朵蘑菇，對3格範圍內的敵軍附加「病毒」效果並造成460/725/13337 魔攻魔法傷害，每遠離效果中心1格，傷害降低20%。",
+        "damage": {
+          "values": [
+            85,
+            130,
+            1337
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "收集900超流行熱度。"
+      ]
     },
     {
       "id": "DA_Vi19",
@@ -1015,7 +2957,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Vi19.jpg"
+      "icon": "/assets/champions/DA_Vi19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 80,
+        "as": 0.9,
+        "armor": 65,
+        "mr": 65,
+        "mana": 50,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "音樂請下",
+        "desc": "召喚2個巨型全像投影拳頭。獲得300/400/500 魔攻護盾，持續2秒，並賦予125/165/215 魔攻護盾給2/2/10名鄰近友軍。猛擊目標5/5/40次，每次造成130/200/1000 攻擊力物理傷害，並對2格內其他所有敵軍造成35/55/400 攻擊力傷害。\n\n? 電子舞曲升級：? 額外猛擊一次，並回復相當於此技能所造成傷害的15%生命。",
+        "damage": {
+          "values": [
+            300,
+            400,
+            500
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Taliyah19",
@@ -1027,7 +2993,33 @@
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_Taliyah19.jpg"
+      "icon": "/assets/champions/DA_Taliyah19.jpg",
+      "stats": {
+        "hp": 950,
+        "ad": 30,
+        "as": 0.8,
+        "armor": 50,
+        "mr": 50,
+        "mana": 40,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "衝浪人潮",
+        "desc": "向目標投擲3塊飛岩，每塊造成200/300/2000 魔攻魔法傷害。\n\n每第3/3/1次施放，改為迅速位移並沿直線滑行。遭命中的敵軍受到160/240/2000 魔攻 + 3/4/50% 魔攻最大生命的魔法傷害，且被短暫擊飛。",
+        "damage": {
+          "values": [
+            200,
+            300,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "開始時，海灘流行樂棋格會出現各費一個英雄。"
+      ]
     },
     {
       "id": "DA_DrMundo19",
@@ -1039,7 +3031,24 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_DrMundo19.jpg"
+      "icon": "/assets/champions/DA_DrMundo19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 80,
+        "as": 0.6,
+        "armor": 60,
+        "mr": 60,
+        "mana": 80,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "大筆生意",
+        "desc": "被動： 當蒙多醫生擁有 3000 上限生命或更多時，會進入嗨翻全場狀態，獲得 25/25/300% 上限生命，並使攻擊額外造成 89/145.2/5212 生命 魔法傷害。\n\n主動： 在 5/5/3.5 秒內回復 555/709/7212 生命 生命，並對 2/2/5 格內的所有敵人每秒造成 25/39.4/218.48 生命 魔攻 魔法傷害。",
+        "damage": null
+      },
+      "unlock": null
     },
     {
       "id": "DA_Rell19",
@@ -1051,7 +3060,31 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Rell19.jpg"
+      "icon": "/assets/champions/DA_Rell19.jpg",
+      "stats": {
+        "hp": 1400,
+        "ad": 50,
+        "as": 0.7,
+        "armor": 65,
+        "mr": 65,
+        "mana": 100,
+        "initialMana": 40,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "節奏轟炸槍手/金屬小馬俱樂部",
+        "desc": "節奏爆破者：在4秒內，獲得650/800/2000 魔攻護盾並召喚3個喇叭。喇叭每秒發出聲波，對命中的敵軍造成104/156/1950 護甲 魔抗魔法傷害。\n\n金屬小馬俱樂部：衝撞敵群，對中心敵軍造成124.8/187.2/39000 護甲 魔抗魔法傷害，並造成由2格內所有敵軍分攤的187.2/280.8/39000 護甲 魔抗傷害。\n\n未騎乘時施放節奏爆破者，騎乘時施放金屬小馬俱樂部。",
+        "damage": {
+          "values": [
+            650,
+            800,
+            2000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": null
     },
     {
       "id": "DA_Gwen19",
@@ -1063,7 +3096,33 @@
       ],
       "role": "carry",
       "range": 2,
-      "icon": "/assets/champions/DA_Gwen19.jpg"
+      "icon": "/assets/champions/DA_Gwen19.jpg",
+      "stats": {
+        "hp": 1200,
+        "ad": 10,
+        "as": 0.8,
+        "armor": 60,
+        "mr": 60,
+        "mana": 100,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "夜半微光",
+        "desc": "被動：普攻會對目標造成60/90/1000 魔攻額外魔法傷害，並對扇形範圍內的其他敵軍造成22/35/500 魔攻魔法傷害。衝向新目標。\n\n主動：在戰場上召喚一把巨大的剪刀。短暫延遲後，對目標進行橫向剪擊，對所有被命中的敵軍造成90/135/4000 魔攻魔法傷害，並外加870/1375/8000 魔攻點傷害由他們分攤。若命中1個或更少敵軍，則返還50/50/200點魔力。",
+        "damage": {
+          "values": [
+            60,
+            90,
+            1000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "Ionic Spark粉絲應援250次。"
+      ]
     },
     {
       "id": "DA_Mordekaiser19",
@@ -1074,7 +3133,33 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Mordekaiser19.jpg"
+      "icon": "/assets/champions/DA_Mordekaiser19.jpg",
+      "stats": {
+        "hp": 1250,
+        "ad": 75,
+        "as": 0.5,
+        "armor": 65,
+        "mr": 65,
+        "mana": 60,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "末日之手",
+        "desc": "短暫獲得40%續戰力。召喚一隻巨爪，在一條寬廣直線範圍內造成100/150/800 魔攻魔法傷害。距離最近的4位敵軍會受到額外25%傷害並被拉向魔鬥凱薩。\n\n獲得20%全能吸血、+1攻擊距離，並將普攻替換為猛擊，對目標造成315/500/3000 魔攻魔法傷害，並對2格內的其他敵軍造成70/105/1500 魔攻傷害，持續到戰鬥結束。",
+        "damage": {
+          "values": [
+            100,
+            150,
+            800
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "9個不重複星等的殺五社單位。"
+      ]
     },
     {
       "id": "DA_BaronNashor19",
@@ -1083,7 +3168,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_BaronNashor19.jpg"
+      "icon": "/assets/champions/DA_BaronNashor19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Sona19",
@@ -1095,7 +3183,34 @@
       ],
       "role": "carry",
       "range": 10,
-      "icon": "/assets/champions/DA_Sona19.jpg"
+      "icon": "/assets/champions/DA_Sona19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 40,
+        "as": 0.8,
+        "armor": 50,
+        "mr": 50,
+        "mana": 240,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "合作演出：索娜",
+        "desc": "被動：無法普攻。改為每3秒獲得?魔力，對最近的3/3/10名敵人造成120/180/1000 魔攻魔法傷害，並為2/2/5名友軍提供40/65/9999 魔攻護盾，持續3/3/10秒。索娜處於無人能擋狀態。\n\n主動：向戰場發出音波，對所有敵人造成總共1500/2400/9999999 魔攻的分攤魔法傷害，並使其暈眩2/2/30秒。友軍獲得總共250/450/99999 魔攻的分攤護盾，持續5/5/10秒。",
+        "damage": {
+          "values": [
+            120,
+            180,
+            1000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：10",
+        "合作英雄會在玩家戰鬥期間受到20次鼓舞。"
+      ]
     },
     {
       "id": "DA_Smeech19",
@@ -1107,7 +3222,34 @@
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Smeech19.jpg"
+      "icon": "/assets/champions/DA_Smeech19.jpg",
+      "stats": {
+        "hp": 1300,
+        "ad": 70,
+        "as": 0.9,
+        "armor": 65,
+        "mr": 65,
+        "mana": 4,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "上升趨勢",
+        "desc": "被動：每次普攻獲得1/1/4至4/4/10節奏。每4秒施放。\n\n主動：獲得200/300/40000 魔攻護盾，持續3/3/10秒，並對2格內所有敵軍造成225/350/6600 攻擊力物理傷害。然後攻擊當前目標4次，每次造成200/300/2600 攻擊力物理傷害 + 每層節奏額外造成10/15/350 攻擊力傷害。\n\n每當釋放15層節奏後，獲得一個你尚未啟動的特性徽章，並提高所需節奏層數。\n\n(已釋放節奏：?/15)",
+        "damage": {
+          "values": [
+            200,
+            300,
+            40000
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：9",
+        "啟動9項以上非唯一特性。"
+      ]
     },
     {
       "id": "DA_Rakan19",
@@ -1116,7 +3258,10 @@
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Rakan19.jpg"
+      "icon": "/assets/champions/DA_Rakan19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     }
   ]
 }
