@@ -67,8 +67,8 @@ export function useLaunchParams() {
     const tab = p.get('tab');
     if (!tab) return;
     const s = useTftStore.getState();
-    if (tab === 'odds') {
-      s.setPlanView('odds');
+    if (tab === 'odds' || tab === 'unlock') {
+      s.setPlanView(tab);
       s.setMobileTab('plan');
       s.setDesktopMode('plan');
     } else if (tab === 'plan' || tab === 'review') {

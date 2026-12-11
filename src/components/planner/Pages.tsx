@@ -1,15 +1,17 @@
-import { Calculator, History, LayoutGrid, ShieldCheck, Swords } from 'lucide-react';
+import { Calculator, History, KeyRound, LayoutGrid, ShieldCheck, Swords } from 'lucide-react';
 import { useTftStore, type PlanView } from '../../store/useTftStore';
 import { usePlannerStore } from '../../store/usePlannerStore';
 import { BoardEditor } from './BoardEditor';
 import { BattlePanel, Card, PredictionPanel, TraitsBar } from './Panels';
 import { OddsPanel } from './OddsPanel';
+import { UnlockPanel } from './UnlockPanel';
 import { AiPanel, AiSettings } from './AiPanel';
 
-const VIEWS: { key: PlanView; label: string; icon: typeof LayoutGrid }[] = [
-  { key: 'board', label: '排陣與預測', icon: LayoutGrid },
-  { key: 'battle', label: '戰鬥模擬', icon: Swords },
-  { key: 'odds', label: '機率計算', icon: Calculator },
+const VIEWS: { key: PlanView; label: string; short: string; icon: typeof LayoutGrid }[] = [
+  { key: 'board', label: '排陣與預測', short: '排陣', icon: LayoutGrid },
+  { key: 'battle', label: '戰鬥模擬', short: '戰鬥', icon: Swords },
+  { key: 'odds', label: '機率計算', short: '機率', icon: Calculator },
+  { key: 'unlock', label: '解鎖指南', short: '解鎖', icon: KeyRound },
 ];
 
 export function PlanTabs() {
@@ -17,7 +19,7 @@ export function PlanTabs() {
   const setView = useTftStore((s) => s.setPlanView);
   return (
     <div className="flex gap-1 rounded-2xl bg-ink-850 p-1 ring-1 ring-ink-700 short:rounded-xl" role="tablist">
-      {VIEWS.map(({ key, label, icon: Icon }) => (
+      {VIEWS.map(({ key, label, short, icon: Icon }) => (
         <button
           key={key}
           type="button"
@@ -28,8 +30,9 @@ export function PlanTabs() {
             view === key ? 'bg-ink-700 text-white shadow' : 'text-slate-400 hover:text-slate-200'
           }`}
         >
-          <Icon size={16} />
-          <span className="truncate">{label}</span>
+          <Icon size={16} className="shrink-0" />
+          <span className="truncate sm:hidden">{short}</span>
+          <span className="hidden truncate sm:inline">{label}</span>
         </button>
       ))}
     </div>
@@ -41,13 +44,11 @@ export function PlanPage({ twoCol }: { twoCol: boolean }) {
   const view = useTftStore((s) => s.planView);
   const hasBoard = usePlannerStore((s) => s.board.length > 0);
 
-  if (view === 'odds') {
+  if (view === 'odds' || view === 'unlock') {
     return (
-      <div className="space-y-3">
+      <div className="space-y-3 short:space-y-2">
         <PlanTabs />
-        <div className={twoCol ? 'mx-auto max-w-4xl' : ''}>
-          <OddsPanel />
-        </div>
+        <div className={twoCol && view === 'odds' ? 'mx-auto max-w-4xl' : ''}>{view === 'odds' ? <OddsPanel /> : <UnlockPanel />}</div>
       </div>
     );
   }

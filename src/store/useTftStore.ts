@@ -3,7 +3,7 @@ import { createJSONStorage, persist } from 'zustand/middleware';
 
 export type MobileTab = 'comps' | 'craft' | 'pinned' | 'plan' | 'review';
 export type DesktopMode = 'quick' | 'plan' | 'review';
-export type PlanView = 'board' | 'battle' | 'odds';
+export type PlanView = 'board' | 'battle' | 'odds' | 'unlock';
 
 interface TftState {
   /** 玩家目前擁有的散件 ID（可重複，例如 2 把大劍 = 兩筆） */
