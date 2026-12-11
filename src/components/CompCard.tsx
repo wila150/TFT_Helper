@@ -35,7 +35,7 @@ export function CompCard({ ranked, showFit }: { ranked: RankedComp; showFit: boo
     >
       <div role="button" tabIndex={0} onClick={() => setOpen(open ? null : comp.id)} onKeyDown={(e) => e.key === 'Enter' && setOpen(open ? null : comp.id)} className="cursor-pointer space-y-3 p-4">
         <div className="flex items-start gap-3">
-          <TierBadge tier={comp.tier} />
+          <TierBadge custom={comp.custom} tier={comp.tier} />
           <div className="min-w-0 flex-1">
             <h3 className="truncate font-bold text-white">{comp.name}</h3>
             <CompMeta comp={comp} />
@@ -88,7 +88,7 @@ export function CompCardMobile({ ranked, showFit }: { ranked: RankedComp; showFi
       {carry && <ChampionAvatar id={carry.id} size={56} highlight="carry" />}
       <div className="min-w-0 flex-1 space-y-1.5">
         <div className="flex items-center gap-2">
-          <TierBadge tier={comp.tier} size="sm" />
+          <TierBadge custom={comp.custom} tier={comp.tier} size="sm" />
           <h3 className="truncate font-bold text-white">{comp.name}</h3>
         </div>
         <div className="flex items-center gap-1">

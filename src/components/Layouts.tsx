@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Bot, ClipboardList, GraduationCap, Hammer, LayoutGrid, Pin, Swords, X, Zap } from 'lucide-react';
 import { useTourStore } from '../store/useTourStore';
-import { championsFile, compById, compsFile, withBase } from '../data';
+import { championsFile, compsFile, findComp, withBase } from '../data';
 import { usePinnedComp, useRankedComps } from '../hooks/useTft';
 import { useTftStore, type DesktopMode, type MobileTab } from '../store/useTftStore';
 import { carryOf } from '../utils/itemMatcher';
@@ -157,7 +157,7 @@ function useTabBadge() {
 function CompDrawer({ split }: { split: boolean }) {
   const openCompId = useTftStore((s) => s.openCompId);
   const setOpen = useTftStore((s) => s.setOpenCompId);
-  const comp = openCompId ? compById.get(openCompId) : undefined;
+  const comp = findComp(openCompId);
 
   useEffect(() => {
     if (!comp) return;
@@ -176,7 +176,7 @@ function CompDrawer({ split }: { split: boolean }) {
     <div className="fixed inset-0 z-50 flex flex-col bg-black/60" onClick={() => setOpen(null)}>
       <div className="animate-slide-up pt-safe mt-auto flex h-full flex-col bg-ink-900" onClick={(e) => e.stopPropagation()}>
         <div className="flex h-14 shrink-0 items-center gap-2 border-b border-ink-700 px-3">
-          <TierBadge tier={comp.tier} />
+          <TierBadge custom={comp.custom} tier={comp.tier} />
           <h2 className="min-w-0 flex-1 truncate font-bold text-white">{comp.name}</h2>
           <PinButton comp={comp} variant={split ? 'full' : 'icon'} />
           <button type="button" onClick={() => setOpen(null)} className="flex h-11 w-11 items-center justify-center rounded-xl bg-ink-700 active:bg-ink-600" aria-label="關閉">

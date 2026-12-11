@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTftStore } from '../store/useTftStore';
-import { comps, compById, itemById, items } from '../data';
+import { comps, findComp, itemById, items } from '../data';
+import { useCustomCompStore } from '../store/useCustomCompStore';
 import { getCraftableItems, rankComps } from '../utils/itemMatcher';
 
 export function useMediaQuery(query: string): boolean {
@@ -43,13 +44,24 @@ export function useCraftable() {
   return useMemo(() => getCraftableItems(selected, items), [selected]);
 }
 
+/** OP.GG 陣容 + 自訂陣容（自訂排前面） */
+export function useAllComps() {
+  const custom = useCustomCompStore((s) => s.comps);
+  return useMemo(() => [...custom, ...comps], [custom]);
+}
+
 export function useRankedComps() {
   const selected = useTftStore((s) => s.selectedComponents);
-  return useMemo(() => rankComps(comps, selected, itemById), [selected]);
+  const all = useAllComps();
+  return useMemo(() => {
+    const ranked = rankComps(all, selected, itemById);
+    // 沒有散件時自訂陣容固定在最前面
+    return selected.length ? ranked : [...ranked.filter((r) => r.comp.custom), ...ranked.filter((r) => !r.comp.custom)];
+  }, [selected, all]);
 }
 
 export function usePinnedComp() {
   const id = useTftStore((s) => s.pinnedCompId);
   const snap = useTftStore((s) => s.pinnedSnapshot);
-  return id ? compById.get(id) ?? snap ?? null : null;
+  return id ? findComp(id) ?? snap ?? null : null;
 }

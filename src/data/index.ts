@@ -34,3 +34,8 @@ export const boardChampions: Champion[] = champions.filter((c) => c.cost >= 1 &&
 
 /** 已完成的成裝（含紋章），供裝備選擇器使用 */
 export const completedItems: Item[] = items.filter((i) => !i.isComponent && i.composition.length === 2);
+
+/** 依 id 找陣容（OP.GG 或自訂）；自訂陣容由 store 註冊查詢函式，避免循環引用 */
+let customLookup: (id: string) => Comp | undefined = () => undefined;
+export const registerCustomLookup = (fn: (id: string) => Comp | undefined) => (customLookup = fn);
+export const findComp = (id: string | null | undefined): Comp | undefined => (id ? compById.get(id) ?? customLookup(id) : undefined);

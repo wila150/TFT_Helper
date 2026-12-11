@@ -6,6 +6,7 @@ import { usePinnedComp } from '../hooks/useTft';
 import { useTftStore } from '../store/useTftStore';
 import { usePlannerStore } from '../store/usePlannerStore';
 import { matchStats, useMatchStore, type MatchRecord } from '../store/useMatchStore';
+import { useCustomCompStore } from '../store/useCustomCompStore';
 import { callAi } from '../utils/ai';
 import { HexBoard } from './HexBoard';
 import { ChampionAvatar } from './icons';
@@ -331,8 +332,14 @@ export function MatchHistory() {
       <div className="mt-3 flex flex-wrap gap-2">
         <button
           type="button"
-          onClick={() => download(`tft-戰績備份-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(matches, null, 2), 'application/json')}
-          disabled={!matches.length}
+          onClick={() =>
+            download(
+              `tft-戰績備份-${new Date().toISOString().slice(0, 10)}.json`,
+              JSON.stringify({ version: 2, matches, customComps: useCustomCompStore.getState().comps }, null, 2),
+              'application/json',
+            )
+          }
+          disabled={!matches.length && !useCustomCompStore.getState().comps.length}
           className="inline-flex h-9 items-center gap-1 rounded-lg bg-ink-700 px-3 text-xs text-slate-200 disabled:opacity-40"
         >
           <Download size={14} /> 備份（JSON）
@@ -353,9 +360,11 @@ export function MatchHistory() {
             e.target.value = '';
             if (!f) return;
             try {
-              const list = JSON.parse(await f.text());
+              const data = JSON.parse(await f.text());
+              const list = Array.isArray(data) ? data : data?.matches ?? [];
               const n = Array.isArray(list) ? importAll(list) : 0;
-              setMsg(`已匯入 ${n} 場（重複的會略過）`);
+              const c = Array.isArray(data?.customComps) ? useCustomCompStore.getState().importAll(data.customComps) : 0;
+              setMsg(`已匯入 ${n} 場戰績${c ? `、${c} 套自訂陣容` : ''}（重複的會略過）`);
             } catch {
               setMsg('檔案格式不正確');
             }

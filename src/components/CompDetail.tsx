@@ -107,7 +107,7 @@ export function CompDetail({
     .sort((a, b) => (a.role === 'carry' ? 0 : a.role === 'tank' ? 1 : 2) - (b.role === 'carry' ? 0 : b.role === 'tank' ? 1 : 2));
   const header = showHeader && (
     <div className="flex items-center gap-3">
-      <TierBadge tier={comp.tier} size="lg" />
+      <TierBadge custom={comp.custom} tier={comp.tier} size="lg" />
       <div className="min-w-0 flex-1">
         <h2 className="truncate text-lg font-bold text-white">{comp.name}</h2>
         <CompMeta comp={comp} />

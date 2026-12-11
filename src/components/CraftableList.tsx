@@ -73,7 +73,7 @@ export function CraftableList({ onOpenComp }: { onOpenComp?: (compId: string) =>
                             onClick={() => openComp(comp.id)}
                             className="flex w-full items-center gap-2 rounded-lg bg-ink-900/60 p-1.5 text-left hover:bg-ink-700"
                           >
-                            <TierBadge tier={comp.tier} size="sm" />
+                            <TierBadge custom={comp.custom} tier={comp.tier} size="sm" />
                             <ChampionAvatar id={unit.id} size={26} highlight={unit.role} />
                             <span className="truncate text-xs text-slate-200">{comp.name}</span>
                           </button>

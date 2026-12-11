@@ -3,7 +3,7 @@ import { useTourStore } from '../../store/useTourStore';
 import { useTftStore, type PlanView } from '../../store/useTftStore';
 import { usePlannerStore } from '../../store/usePlannerStore';
 import { BoardEditor } from './BoardEditor';
-import { BattlePanel, Card, PredictionPanel, TraitsBar } from './Panels';
+import { BattlePanel, Card, MyCompsCard, PredictionPanel, TraitsBar } from './Panels';
 import { OddsPanel } from './OddsPanel';
 import { UnlockPanel } from './UnlockPanel';
 import { AiPanel, AiSettings } from './AiPanel';
@@ -64,6 +64,7 @@ export function PlanPage({ twoCol }: { twoCol: boolean }) {
   );
   const right = view === 'board' ? (
     <div className="space-y-3">
+      <MyCompsCard />
       <PredictionPanel />
       <AiPanel mode="plan" />
     </div>

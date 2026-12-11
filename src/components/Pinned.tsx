@@ -29,7 +29,7 @@ export function PinnedBanner({ comp }: { comp: Comp | null }) {
     <div className="rounded-2xl bg-linear-to-r from-amber-500/15 via-ink-800 to-ink-800 ring-1 ring-gold/50">
       <div className="flex items-center gap-3 p-3">
         <Pin size={18} className="shrink-0 text-gold" />
-        <TierBadge tier={comp.tier} />
+        <TierBadge custom={comp.custom} tier={comp.tier} />
         <div className="min-w-0 flex-1">
           <div className="truncate font-bold text-white">本局：{comp.name}</div>
           <CompMeta comp={comp} />
@@ -108,7 +108,7 @@ export function PinnedMini({ comp }: { comp: Comp | null }) {
   return (
     <div className="space-y-2 p-2">
       <div className="flex items-center gap-2">
-        <TierBadge tier={comp.tier} size="sm" />
+        <TierBadge custom={comp.custom} tier={comp.tier} size="sm" />
         <span className="truncate text-sm font-bold text-white">{comp.name}</span>
       </div>
       <HexBoard comp={comp} size="sm" />

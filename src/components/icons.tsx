@@ -77,7 +77,11 @@ const TIER_STYLE: Record<Tier, string> = {
   D: 'bg-slate-600 text-white',
 };
 
-export function TierBadge({ tier, size = 'md' }: { tier: Tier; size?: 'sm' | 'md' | 'lg' }) {
+export function TierBadge({ tier, size = 'md', custom }: { tier: Tier; size?: 'sm' | 'md' | 'lg'; custom?: boolean }) {
+  if (custom) {
+    const c = size === 'sm' ? 'h-5 px-1 text-[10px]' : size === 'lg' ? 'h-9 px-2 text-sm' : 'h-7 px-1.5 text-xs';
+    return <span className={`inline-flex shrink-0 items-center justify-center rounded-md bg-linear-to-br from-sky-400 to-indigo-500 font-black text-white ${c}`}>自訂</span>;
+  }
   const s = size === 'sm' ? 'h-5 min-w-5 px-0.5 text-xs' : size === 'lg' ? 'h-9 min-w-9 px-1 text-lg' : 'h-7 min-w-7 px-0.5 text-sm';
   return <span className={`inline-flex shrink-0 items-center justify-center rounded-md font-black tracking-tighter ${s} ${TIER_STYLE[tier]}`}>{tier}</span>;
 }

@@ -92,6 +92,8 @@ export interface Comp {
   level?: number | null;
   /** 是否為重抽（低費三星）陣容 */
   isReroll?: boolean;
+  /** 玩家自訂陣容 */
+  custom?: boolean;
   champions: CompUnit[];
 }
 

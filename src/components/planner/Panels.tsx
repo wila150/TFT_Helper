@@ -1,6 +1,10 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { Download, Info, Play, Swords, TrendingUp } from 'lucide-react';
-import { championById, compById, comps, itemById, traitByName } from '../../data';
+import { Bookmark, Download, Info, Play, Save, Swords, Trash2, TrendingUp } from 'lucide-react';
+import { boardToComp, useCustomCompStore } from '../../store/useCustomCompStore';
+import { useMatchStore } from '../../store/useMatchStore';
+import { PinButton } from '../CompDetail';
+import { useAllComps } from '../../hooks/useTft';
+import { championById, comps, findComp, itemById, traitByName } from '../../data';
 import { usePlannerStore } from '../../store/usePlannerStore';
 import { compToBoard, computeTraits, improveOptions, predict } from '../../utils/predict';
 import { simulateMany, type BattleSummary } from '../../utils/combat';
@@ -157,7 +161,8 @@ export function BattlePanel() {
   const [result, setResult] = useState<BattleSummary | null>(null);
   const [prev, setPrev] = useState<number | null>(null);
   const [busy, setBusy] = useState(false);
-  const opp = opponentId ? compById.get(opponentId) : comps[0];
+  const allComps = useAllComps();
+  const opp = findComp(opponentId) ?? comps[0];
   const maxDealt = Math.max(1, ...(result?.units.map((u) => u.dealt) ?? [1]));
 
   const run = () => {
@@ -184,9 +189,9 @@ export function BattlePanel() {
           }}
           className="h-11 w-full rounded-xl bg-ink-900 px-3 text-sm text-white ring-1 ring-ink-600 outline-none focus:ring-accent"
         >
-          {comps.map((c) => (
+          {allComps.map((c) => (
             <option key={c.id} value={c.id}>
-              [{c.tier}] {c.name}（均 {c.avgPlacement?.toFixed(2) ?? '—'}）
+              [{c.custom ? '自訂' : c.tier}] {c.name}（均 {c.avgPlacement?.toFixed(2) ?? '—'}）
             </option>
           ))}
         </select>
@@ -265,5 +270,92 @@ export function BattlePanel() {
         適合比較「同一套陣容換站位 / 換裝備」的差異，不適合判斷兩套不同陣容誰比較強。
       </p>
     </div>
+  );
+}
+
+// ───────────────────────── 我的陣容（自訂組合） ─────────────────────────
+export function MyCompsCard() {
+  const board = usePlannerStore((s) => s.board);
+  const level = usePlannerStore((s) => s.level);
+  const setBoard = usePlannerStore((s) => s.setBoard);
+  const setLevel = usePlannerStore((s) => s.setLevel);
+  const mine = useCustomCompStore((s) => s.comps);
+  const save = useCustomCompStore((s) => s.save);
+  const remove = useCustomCompStore((s) => s.remove);
+  const matches = useMatchStore((s) => s.matches);
+  const [name, setName] = useState('');
+  const [confirmId, setConfirmId] = useState<string | null>(null);
+  const [saved, setSaved] = useState('');
+
+  const onSave = () => {
+    if (!board.length) return;
+    const comp = boardToComp(name || `我的陣容 ${mine.length + 1}`, board, championById, itemById, level);
+    save(comp);
+    setSaved(`已儲存「${comp.name}」，可在陣容推薦中釘選`);
+    setName('');
+  };
+
+  return (
+    <Card title="我的陣容（自訂組合）" icon={<Bookmark size={18} className="text-sky-300" />}>
+      <div className="flex gap-2">
+        <input
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          onKeyDown={(e) => e.key === 'Enter' && onSave()}
+          placeholder={board.length ? '幫目前棋盤取個名字' : '先在棋盤排好陣容'}
+          className="h-11 min-w-0 flex-1 rounded-xl bg-ink-900 px-3 text-sm text-white ring-1 ring-ink-600 outline-none focus:ring-accent"
+        />
+        <button
+          type="button"
+          onClick={onSave}
+          disabled={!board.length}
+          className="inline-flex h-11 shrink-0 items-center gap-1 rounded-xl bg-sky-500 px-3 text-sm font-bold text-white disabled:opacity-40"
+        >
+          <Save size={16} /> 儲存
+        </button>
+      </div>
+      {saved && <p className="mt-1.5 text-xs text-emerald-300">{saved}</p>}
+      <p className="mt-1.5 text-[11px] text-slate-500">會自動判斷主C（裝備最多）與主坦（坦裝最多的近戰）。存好後會出現在陣容推薦最前面，可以釘選、用賽中面板，戰績也會分開統計。</p>
+      {mine.length > 0 && (
+        <ul className="mt-3 space-y-1.5">
+          {mine.map((c) => {
+            const games = matches.filter((m) => m.compId === c.id);
+            const avg = games.length ? games.reduce((s, m) => s + m.placement, 0) / games.length : null;
+            const carry = c.champions.find((u) => u.role === 'carry');
+            return (
+              <li key={c.id} className="flex items-center gap-2 rounded-xl bg-ink-900/60 p-2">
+                {carry ? <ChampionAvatar id={carry.id} size={32} highlight="carry" title={false} /> : <span className="h-8 w-8 rounded-lg bg-ink-700" />}
+                <div className="min-w-0 flex-1">
+                  <div className="truncate text-sm text-slate-100">{c.name}</div>
+                  <div className="text-[11px] text-slate-500">
+                    {c.champions.length} 隻 · {games.length ? `${games.length} 場、平均 ${avg!.toFixed(2)}` : '尚無戰績'}
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setBoard(c.champions.filter((u) => u.row != null).map((u) => ({ id: u.id, star: u.star ?? 1, items: [...u.items], row: u.row!, col: u.col! })));
+                    setLevel(Math.max(c.level ?? 0, c.champions.length));
+                  }}
+                  className="h-9 shrink-0 rounded-lg bg-ink-700 px-2.5 text-xs font-semibold hover:bg-accent hover:text-ink-900"
+                >
+                  載入
+                </button>
+                <PinButton comp={c} />
+                <button
+                  type="button"
+                  onClick={() => (confirmId === c.id ? remove(c.id) : setConfirmId(c.id))}
+                  onBlur={() => setConfirmId(null)}
+                  className={`flex h-10 shrink-0 items-center justify-center rounded-lg px-2 text-xs ${confirmId === c.id ? 'bg-rose-600 text-white' : 'bg-ink-700 text-slate-400'}`}
+                  aria-label={`刪除 ${c.name}`}
+                >
+                  {confirmId === c.id ? '確定刪除' : <Trash2 size={16} />}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </Card>
   );
 }

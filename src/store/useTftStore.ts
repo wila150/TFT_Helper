@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 import type { Comp } from '../types';
-import { compById } from '../data';
+import { findComp } from '../data';
 
 export type MobileTab = 'comps' | 'craft' | 'pinned' | 'plan' | 'review';
 export type DesktopMode = 'quick' | 'plan' | 'review';
@@ -73,7 +73,7 @@ export const useTftStore = create<TftState>()(
       clearComponents: () => set({ selectedComponents: [] }),
       togglePin: (compId) =>
         set((s) =>
-          s.pinnedCompId === compId ? { pinnedCompId: null, pinnedSnapshot: null } : { pinnedCompId: compId, pinnedSnapshot: compById.get(compId) ?? null },
+          s.pinnedCompId === compId ? { pinnedCompId: null, pinnedSnapshot: null } : { pinnedCompId: compId, pinnedSnapshot: findComp(compId) ?? null },
         ),
       unpin: () => set({ pinnedCompId: null, pinnedSnapshot: null }),
       setMobileTab: (mobileTab) => set({ mobileTab }),
