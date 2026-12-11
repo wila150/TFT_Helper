@@ -1,0 +1,93 @@
+/**
+ * 直接從瀏覽器呼叫 AI（使用玩家自己的 API Key，Key 只存在本機 localStorage）
+ */
+import type { AiProvider } from '../store/usePlannerStore';
+
+export interface AiImage {
+  mediaType: string;
+  base64: string;
+}
+
+export const SYSTEM_PROMPT = `你是聯盟戰棋（Teamfight Tactics）的教練，用繁體中文回答。
+規則：
+- 這是「賽前規劃」或「賽後檢討」用的分析，不是對戰中的即時指令。
+- 一律提供 2～3 個可行選項，每個說明優點、風險與適用情境，最後由玩家自己決定，不要只給單一命令。
+- 依據使用者提供的 OP.GG 當期數據與模擬結果推論；資料不足時明確說「不確定」，不要編造數值或英雄技能。
+- 回答精簡，使用條列，總長度約 300 字以內。`;
+
+export async function callAi(opts: {
+  provider: AiProvider;
+  apiKey: string;
+  model: string;
+  prompt: string;
+  image?: AiImage | null;
+  signal?: AbortSignal;
+}): Promise<string> {
+  const { provider, apiKey, model, prompt, image, signal } = opts;
+  if (!apiKey) throw new Error('請先在設定中填入 API Key');
+  if (!model) throw new Error('請填入模型名稱');
+
+  if (provider === 'anthropic') {
+    const content: unknown[] = [];
+    if (image) content.push({ type: 'image', source: { type: 'base64', media_type: image.mediaType, data: image.base64 } });
+    content.push({ type: 'text', text: prompt });
+    const res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      signal,
+      headers: {
+        'content-type': 'application/json',
+        'x-api-key': apiKey,
+        'anthropic-version': '2023-06-01',
+        'anthropic-dangerous-direct-browser-access': 'true',
+      },
+      body: JSON.stringify({ model, max_tokens: 1200, system: SYSTEM_PROMPT, messages: [{ role: 'user', content }] }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
+    return (data.content ?? [])
+      .filter((b: { type: string }) => b.type === 'text')
+      .map((b: { text: string }) => b.text)
+      .join('\n');
+  }
+
+  // OpenAI 相容（Chat Completions）
+  const userContent: unknown[] = [{ type: 'text', text: prompt }];
+  if (image) userContent.push({ type: 'image_url', image_url: { url: `data:${image.mediaType};base64,${image.base64}` } });
+  const res = await fetch('https://api.openai.com/v1/chat/completions', {
+    method: 'POST',
+    signal,
+    headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
+    body: JSON.stringify({
+      model,
+      messages: [
+        { role: 'system', content: SYSTEM_PROMPT },
+        { role: 'user', content: userContent },
+      ],
+    }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
+  return data.choices?.[0]?.message?.content ?? '';
+}
+
+/** 讀圖並壓縮成 ≤ 1600px 的 JPEG，降低 token 用量 */
+export async function fileToAiImage(file: File): Promise<AiImage> {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+      const i = new Image();
+      i.onload = () => resolve(i);
+      i.onerror = reject;
+      i.src = url;
+    });
+    const scale = Math.min(1, 1600 / Math.max(img.width, img.height));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(img.width * scale);
+    canvas.height = Math.round(img.height * scale);
+    canvas.getContext('2d')!.drawImage(img, 0, 0, canvas.width, canvas.height);
+    const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+    return { mediaType: 'image/jpeg', base64: dataUrl.split(',')[1] };
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}

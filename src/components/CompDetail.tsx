@@ -81,43 +81,73 @@ export function CompMeta({ comp }: { comp: Comp }) {
 }
 
 /** 完整陣容詳情：棋盤 + 持裝者的合成路線 */
-export function CompDetail({ comp, boardSize = 'md', showHeader = false }: { comp: Comp; boardSize?: 'sm' | 'md' | 'lg'; showHeader?: boolean }) {
+export function CompDetail({
+  comp,
+  boardSize = 'md',
+  showHeader = false,
+  split = false,
+}: {
+  comp: Comp;
+  boardSize?: 'sm' | 'md' | 'lg';
+  showHeader?: boolean;
+  /** 手機橫向：棋盤與合成路線左右並排 */
+  split?: boolean;
+}) {
   const carriers = [...comp.champions]
     .filter((u) => u.items.length)
     .sort((a, b) => (a.role === 'carry' ? 0 : a.role === 'tank' ? 1 : 2) - (b.role === 'carry' ? 0 : b.role === 'tank' ? 1 : 2));
+  const header = showHeader && (
+    <div className="flex items-center gap-3">
+      <TierBadge tier={comp.tier} size="lg" />
+      <div className="min-w-0 flex-1">
+        <h2 className="truncate text-lg font-bold text-white">{comp.name}</h2>
+        <CompMeta comp={comp} />
+      </div>
+      {split && <PinButton comp={comp} variant="full" />}
+    </div>
+  );
+  const board = (
+    <div className="rounded-xl bg-ink-850 p-2 ring-1 ring-ink-700">
+      <HexBoard comp={comp} size={boardSize} />
+    </div>
+  );
+  const recipes = (
+    <div>
+      <h3 className="mb-2 text-xs font-semibold tracking-wider text-slate-400">裝備合成路線</h3>
+      <div className={`grid gap-2 ${split ? '' : 'sm:grid-cols-2'}`}>
+        {carriers.map((u) => (
+          <div key={u.id} className="rounded-xl bg-ink-800 p-2.5 ring-1 ring-ink-700">
+            <div className="mb-2 flex items-center gap-2">
+              <ChampionAvatar id={u.id} size={32} highlight={u.role} star={u.star} />
+              <span className="font-semibold text-slate-100">{championById.get(u.id)?.name ?? u.id}</span>
+            </div>
+            <div className="space-y-1.5">
+              {u.items.map((id, i) => (
+                <ItemRecipe key={i} itemId={id} />
+              ))}
+            </div>
+          </div>
+        ))}
+        {!carriers.length && <p className="text-sm text-slate-500">此陣容沒有推薦裝備資料。</p>}
+      </div>
+    </div>
+  );
+  if (split) {
+    return (
+      <div className="space-y-3">
+        {header}
+        <div className="grid items-start gap-3 [grid-template-columns:minmax(0,1.15fr)_minmax(0,1fr)]">
+          {board}
+          <div className="scrollbar-thin max-h-[calc(100dvh-7rem)] overflow-y-auto">{recipes}</div>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="space-y-4">
-      {showHeader && (
-        <div className="flex items-center gap-3">
-          <TierBadge tier={comp.tier} size="lg" />
-          <div className="min-w-0 flex-1">
-            <h2 className="truncate text-lg font-bold text-white">{comp.name}</h2>
-            <CompMeta comp={comp} />
-          </div>
-        </div>
-      )}
-      <div className="rounded-xl bg-ink-850 p-2 ring-1 ring-ink-700">
-        <HexBoard comp={comp} size={boardSize} />
-      </div>
-      <div>
-        <h3 className="mb-2 text-xs font-semibold tracking-wider text-slate-400">裝備合成路線</h3>
-        <div className="grid gap-2 sm:grid-cols-2">
-          {carriers.map((u) => (
-            <div key={u.id} className="rounded-xl bg-ink-800 p-2.5 ring-1 ring-ink-700">
-              <div className="mb-2 flex items-center gap-2">
-                <ChampionAvatar id={u.id} size={32} highlight={u.role} star={u.star} />
-                <span className="font-semibold text-slate-100">{championById.get(u.id)?.name ?? u.id}</span>
-              </div>
-              <div className="space-y-1.5">
-                {u.items.map((id, i) => (
-                  <ItemRecipe key={i} itemId={id} />
-                ))}
-              </div>
-            </div>
-          ))}
-          {!carriers.length && <p className="text-sm text-slate-500">此陣容沒有推薦裝備資料。</p>}
-        </div>
-      </div>
+      {header}
+      {board}
+      {recipes}
     </div>
   );
 }

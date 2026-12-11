@@ -1,0 +1,258 @@
+import { useMemo, useState, type ReactNode } from 'react';
+import { Download, Info, Play, Swords, TrendingUp } from 'lucide-react';
+import { championById, compById, comps, itemById, traitByName } from '../../data';
+import { usePlannerStore } from '../../store/usePlannerStore';
+import { compToBoard, computeTraits, improveOptions, predict } from '../../utils/predict';
+import { simulateMany, type BattleSummary } from '../../utils/combat';
+import { ChampionAvatar, TierBadge } from '../icons';
+
+const STYLE_CLS = ['bg-ink-700 text-slate-400', 'bg-amber-800/70 text-amber-100', 'bg-amber-700/80 text-amber-50', 'bg-slate-300 text-ink-900', 'bg-gold text-ink-900', 'bg-linear-to-r from-fuchsia-400 to-cyan-300 text-ink-900'];
+
+export function Card({ title, icon, children, right }: { title: string; icon?: ReactNode; children: ReactNode; right?: ReactNode }) {
+  return (
+    <section className="rounded-2xl bg-ink-800 p-3 ring-1 ring-ink-700 sm:p-4">
+      <div className="mb-3 flex items-center gap-2">
+        {icon}
+        <h3 className="flex-1 text-sm font-bold text-white">{title}</h3>
+        {right}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+export function TraitsBar() {
+  const board = usePlannerStore((s) => s.board);
+  const list = useMemo(() => computeTraits(board, championById, traitByName, itemById), [board]);
+  if (!list.length) return null;
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {list.map((t) => (
+        <span
+          key={t.trait.id}
+          title={[t.trait.desc, ...t.trait.levels.map((l) => l.desc)].join('\n')}
+          className={`inline-flex h-8 items-center gap-1.5 rounded-lg px-2 text-xs font-semibold ${STYLE_CLS[Math.min(5, t.levelIndex >= 0 ? Math.max(1, t.style) : 0)]}`}
+        >
+          <img src={t.trait.icon} alt="" className="h-4 w-4 opacity-90 invert-[.1]" />
+          {t.trait.name}
+          <span className="tabular-nums opacity-80">
+            {t.count}
+            {t.next ? `/${t.next}` : ''}
+          </span>
+        </span>
+      ))}
+    </div>
+  );
+}
+
+// ───────────────────────── 名次預測 ─────────────────────────
+export function PredictionPanel() {
+  const board = usePlannerStore((s) => s.board);
+  const level = usePlannerStore((s) => s.level);
+  const setBoard = usePlannerStore((s) => s.setBoard);
+  const pred = useMemo(() => predict(board, comps), [board]);
+  const options = useMemo(() => improveOptions(board, comps, championById, itemById, level), [board, level]);
+  const similarList: { comp: (typeof comps)[number]; similarity: number; completeness: number }[] = board.length
+    ? pred.matches
+    : comps.slice(0, 6).map((comp) => ({ comp, similarity: 0, completeness: 0 }));
+  const color = pred.placement <= 3.5 ? 'text-emerald-300' : pred.placement <= 4.5 ? 'text-amber-300' : 'text-rose-300';
+
+  return (
+    <div className="space-y-3">
+      <Card title="名次預測" icon={<TrendingUp size={18} className="text-accent" />}>
+        {board.length ? (
+          <>
+            <div className="flex items-end gap-4">
+              <div>
+                <div className="text-[11px] text-slate-400">預估平均名次</div>
+                <div className={`text-4xl font-black tabular-nums ${color}`}>{pred.placement.toFixed(2)}</div>
+              </div>
+              <div>
+                <div className="text-[11px] text-slate-400">前四機率</div>
+                <div className="text-2xl font-bold text-white tabular-nums">{Math.round(pred.top4 * 100)}%</div>
+              </div>
+              <div className="ml-auto w-28">
+                <div className="text-[11px] text-slate-400">參考可信度</div>
+                <div className="mt-1 h-2 overflow-hidden rounded-full bg-ink-700">
+                  <div className="h-full rounded-full bg-accent" style={{ width: `${Math.round(pred.confidence * 100)}%` }} />
+                </div>
+                <div className="mt-0.5 text-right text-[11px] text-slate-500">{Math.round(pred.confidence * 100)}%</div>
+              </div>
+            </div>
+            <p className="mt-2 flex gap-1 text-[11px] leading-relaxed text-slate-500">
+              <Info size={12} className="mt-0.5 shrink-0" />
+              依 OP.GG 當期陣容數據做相似度加權的統計推估，不含海克斯、經濟與對手，僅供賽前 / 賽後參考。
+            </p>
+          </>
+        ) : (
+          <p className="text-sm text-slate-500">先在棋盤放上英雄，或從下方相似陣容載入。</p>
+        )}
+      </Card>
+
+      {options.length > 0 && (
+        <Card title="可考慮的調整（由你決定）">
+          <ul className="space-y-1.5">
+            {options.map((o) => (
+              <li key={o.label} className="flex items-center gap-2 rounded-xl bg-ink-900/60 p-2">
+                <div className="min-w-0 flex-1">
+                  <div className="truncate text-sm font-semibold text-slate-100">{o.label}</div>
+                  <div className="truncate text-[11px] text-slate-500">{o.detail}</div>
+                </div>
+                <span className="shrink-0 text-xs text-emerald-300 tabular-nums">
+                  {o.placement.toFixed(2)}（↑{o.delta.toFixed(2)}）
+                </span>
+                <button type="button" onClick={() => setBoard(o.board)} className="h-9 shrink-0 rounded-lg bg-ink-700 px-3 text-xs font-semibold hover:bg-accent hover:text-ink-900">
+                  試試看
+                </button>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
+
+      <Card title={board.length ? '最相似的 OP.GG 陣容' : '從 OP.GG 陣容開始'}>
+        <ul className="space-y-1.5">
+          {similarList.map((m) => (
+            <li key={m.comp.id} className="flex items-center gap-2 rounded-xl bg-ink-900/60 p-2">
+              <TierBadge tier={m.comp.tier} size="sm" />
+              <div className="min-w-0 flex-1">
+                <div className="truncate text-sm text-slate-100">{m.comp.name}</div>
+                <div className="text-[11px] text-slate-500">
+                  均 {m.comp.avgPlacement?.toFixed(2) ?? '—'}
+                  {board.length ? ` · 相似 ${Math.round(m.similarity * 100)}% · 完成 ${Math.round(m.completeness * 100)}%` : ''}
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setBoard(compToBoard(m.comp))}
+                className="inline-flex h-9 shrink-0 items-center gap-1 rounded-lg bg-ink-700 px-3 text-xs font-semibold hover:bg-accent hover:text-ink-900"
+              >
+                <Download size={14} /> 載入
+              </button>
+            </li>
+          ))}
+        </ul>
+      </Card>
+    </div>
+  );
+}
+
+// ───────────────────────── 戰鬥模擬 ─────────────────────────
+export function BattlePanel() {
+  const board = usePlannerStore((s) => s.board);
+  const opponentId = usePlannerStore((s) => s.opponentId);
+  const setOpponent = usePlannerStore((s) => s.setOpponent);
+  const [runs, setRuns] = useState(200);
+  const [result, setResult] = useState<BattleSummary | null>(null);
+  const [prev, setPrev] = useState<number | null>(null);
+  const [busy, setBusy] = useState(false);
+  const opp = opponentId ? compById.get(opponentId) : comps[0];
+  const maxDealt = Math.max(1, ...(result?.units.map((u) => u.dealt) ?? [1]));
+
+  const run = () => {
+    if (!opp || !board.length) return;
+    setBusy(true);
+    setTimeout(() => {
+      const r = simulateMany(board, compToBoard(opp), championById, itemById, runs, traitByName);
+      setPrev(result ? result.winRate : null);
+      setResult(r);
+      setBusy(false);
+    }, 20);
+  };
+
+  return (
+    <div className="space-y-3">
+      <Card title="戰鬥模擬（近似）" icon={<Swords size={18} className="text-accent" />}>
+        <label className="mb-1 block text-[11px] text-slate-400">對手（OP.GG 陣容，使用其站位與裝備）</label>
+        <select
+          value={opp?.id ?? ''}
+          onChange={(e) => {
+            setOpponent(e.target.value);
+            setResult(null);
+            setPrev(null);
+          }}
+          className="h-11 w-full rounded-xl bg-ink-900 px-3 text-sm text-white ring-1 ring-ink-600 outline-none focus:ring-accent"
+        >
+          {comps.map((c) => (
+            <option key={c.id} value={c.id}>
+              [{c.tier}] {c.name}（均 {c.avgPlacement?.toFixed(2) ?? '—'}）
+            </option>
+          ))}
+        </select>
+        <div className="mt-3 flex items-center gap-2">
+          <div className="flex overflow-hidden rounded-xl ring-1 ring-ink-600">
+            {[100, 200, 500].map((n) => (
+              <button key={n} type="button" onClick={() => setRuns(n)} className={`h-11 px-3 text-xs font-semibold ${runs === n ? 'bg-ink-600 text-white' : 'bg-ink-900 text-slate-400'}`}>
+                {n} 場
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            onClick={run}
+            disabled={!board.length || busy}
+            className="inline-flex h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-accent font-bold text-ink-900 disabled:opacity-40"
+          >
+            <Play size={18} fill="currentColor" /> {busy ? '模擬中…' : '開始模擬'}
+          </button>
+        </div>
+        {!board.length && <p className="mt-2 text-xs text-slate-500">請先在棋盤放上你的陣容。</p>}
+      </Card>
+
+      {result && (
+        <Card title="結果">
+          <div className="grid grid-cols-3 gap-2 text-center">
+            <div className="rounded-xl bg-ink-900/60 p-2">
+              <div className="text-[11px] text-slate-400">勝率</div>
+              <div className={`text-2xl font-black tabular-nums ${result.winRate >= 0.5 ? 'text-emerald-300' : 'text-rose-300'}`}>{Math.round(result.winRate * 100)}%</div>
+              {prev != null && (
+                <div className="text-[11px] text-slate-500">
+                  上次 {Math.round(prev * 100)}% {result.winRate > prev ? '↑' : result.winRate < prev ? '↓' : ''}
+                </div>
+              )}
+            </div>
+            <div className="rounded-xl bg-ink-900/60 p-2">
+              <div className="text-[11px] text-slate-400">平均時長</div>
+              <div className="text-2xl font-bold text-white tabular-nums">{result.avgTime.toFixed(1)}s</div>
+            </div>
+            <div className="rounded-xl bg-ink-900/60 p-2">
+              <div className="text-[11px] text-slate-400">勝場剩血</div>
+              <div className="text-2xl font-bold text-white tabular-nums">{Math.round(result.avgHpLeftWin * 100)}%</div>
+            </div>
+          </div>
+          <h4 className="mt-4 mb-2 text-xs font-semibold text-slate-400">我方平均輸出 / 存活率</h4>
+          <ul className="space-y-1.5">
+            {result.units.map((u, i) => (
+              <li key={i} className="flex items-center gap-2">
+                <ChampionAvatar id={u.id} size={28} />
+                <div className="min-w-0 flex-1">
+                  <div className="flex justify-between text-[11px] text-slate-300">
+                    <span className="truncate">{u.name}</span>
+                    <span className="tabular-nums text-slate-400">
+                      {Math.round(u.dealt)} · 存活 {Math.round(u.survive * 100)}%
+                    </span>
+                  </div>
+                  <div className="mt-0.5 h-2 overflow-hidden rounded-full bg-ink-700">
+                    <div className="h-full rounded-full bg-accent" style={{ width: `${(u.dealt / maxDealt) * 100}%` }} />
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <h4 className="mt-4 mb-1 text-xs font-semibold text-slate-400">對手主要輸出</h4>
+          <p className="text-xs text-slate-300">
+            {result.enemyUnits
+              .slice(0, 3)
+              .map((e) => `${e.name} ${Math.round(e.dealt)}`)
+              .join('、')}
+          </p>
+        </Card>
+      )}
+      <p className="flex gap-1 px-1 text-[11px] leading-relaxed text-slate-500">
+        <Info size={12} className="mt-0.5 shrink-0" />
+        有計算基礎數值、星級、裝備屬性、普攻暴擊、護甲魔抗、技能主要傷害與移動；羈絆只用通用加成估算，裝備特效、控場、護盾與海克斯都沒有計算。
+        適合比較「同一套陣容換站位 / 換裝備」的差異，不適合判斷兩套不同陣容誰比較強。
+      </p>
+    </div>
+  );
+}

@@ -1,7 +1,9 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
-export type MobileTab = 'comps' | 'craft' | 'pinned';
+export type MobileTab = 'comps' | 'craft' | 'pinned' | 'plan' | 'review';
+export type DesktopMode = 'quick' | 'plan' | 'review';
+export type PlanView = 'board' | 'battle' | 'odds';
 
 interface TftState {
   /** 玩家目前擁有的散件 ID（可重複，例如 2 把大劍 = 兩筆） */
@@ -10,6 +12,10 @@ interface TftState {
   pinnedCompId: string | null;
   /** 手機版目前分頁 */
   mobileTab: MobileTab;
+  /** 電腦版目前模式 */
+  desktopMode: DesktopMode;
+  /** 賽前規劃的子分頁 */
+  planView: PlanView;
   /** 手機版頂部迷你條是否收合 */
   topBarCollapsed: boolean;
   /** 目前展開/開啟詳細的陣容（不儲存） */
@@ -21,6 +27,8 @@ interface TftState {
   togglePin: (compId: string) => void;
   unpin: () => void;
   setMobileTab: (tab: MobileTab) => void;
+  setDesktopMode: (m: DesktopMode) => void;
+  setPlanView: (v: PlanView) => void;
   setTopBarCollapsed: (v: boolean) => void;
   setOpenCompId: (id: string | null) => void;
 }
@@ -33,6 +41,8 @@ export const useTftStore = create<TftState>()(
       selectedComponents: [],
       pinnedCompId: null,
       mobileTab: 'comps',
+      desktopMode: 'quick',
+      planView: 'board',
       topBarCollapsed: false,
       openCompId: null,
 
@@ -54,6 +64,8 @@ export const useTftStore = create<TftState>()(
       togglePin: (compId) => set((s) => ({ pinnedCompId: s.pinnedCompId === compId ? null : compId })),
       unpin: () => set({ pinnedCompId: null }),
       setMobileTab: (mobileTab) => set({ mobileTab }),
+      setDesktopMode: (desktopMode) => set({ desktopMode }),
+      setPlanView: (planView) => set({ planView }),
       setTopBarCollapsed: (topBarCollapsed) => set({ topBarCollapsed }),
       setOpenCompId: (openCompId) => set({ openCompId }),
     }),
@@ -64,6 +76,8 @@ export const useTftStore = create<TftState>()(
         selectedComponents: s.selectedComponents,
         pinnedCompId: s.pinnedCompId,
         mobileTab: s.mobileTab,
+        desktopMode: s.desktopMode,
+        planView: s.planView,
         topBarCollapsed: s.topBarCollapsed,
       }),
     },

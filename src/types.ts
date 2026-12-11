@@ -1,5 +1,24 @@
 export type ChampionRole = 'tank' | 'fighter' | 'carry';
 
+export interface ChampionStats {
+  hp: number;
+  ad: number;
+  as: number;
+  armor: number;
+  mr: number;
+  mana: number;
+  initialMana: number;
+  crit: number;
+  critMult: number;
+}
+
+export interface Ability {
+  name: string;
+  desc: string;
+  /** 各星級技能數值；kind: ap = 魔法傷害（乘魔攻）、ad = 物理傷害、adPct = 攻擊力百分比 */
+  damage: { values: number[]; kind: 'ap' | 'ad' | 'adPct' } | null;
+}
+
 export interface Champion {
   id: string;
   name: string;
@@ -8,7 +27,33 @@ export interface Champion {
   role: ChampionRole;
   range: number;
   icon: string;
+  stats?: ChampionStats | null;
+  ability?: Ability | null;
+  /** 解鎖條件；null 代表可直接在商店抽到 */
+  unlock?: string[] | null;
 }
+
+export interface TraitLevel {
+  count: number;
+  style: number;
+  desc: string;
+}
+
+export interface Trait {
+  id: string;
+  name: string;
+  desc: string;
+  icon: string;
+  levels: TraitLevel[];
+}
+
+export interface TraitsFile {
+  updatedAt: string | null;
+  traits: Trait[];
+}
+
+/** 裝備屬性：ad / as / crit / omnivamp / dmgAmp / durability 為百分比 */
+export type ItemStats = Partial<Record<'ad' | 'ap' | 'as' | 'hp' | 'armor' | 'mr' | 'crit' | 'mana' | 'omnivamp' | 'dmgAmp' | 'durability', number>>;
 
 export interface Item {
   id: string;
@@ -19,6 +64,7 @@ export interface Item {
   composition: string[];
   isComponent: boolean;
   isEmblem: boolean;
+  stats?: ItemStats;
 }
 
 export type CompRole = 'carry' | 'tank' | null;
@@ -67,4 +113,13 @@ export interface CompsFile {
   patch?: string;
   note?: string;
   comps: Comp[];
+}
+
+/** 排陣模擬器中的一個棋子 */
+export interface BoardUnit {
+  id: string;
+  star: number;
+  items: string[];
+  row: number;
+  col: number;
 }

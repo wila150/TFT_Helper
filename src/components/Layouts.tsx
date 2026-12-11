@@ -1,14 +1,16 @@
 import { useEffect } from 'react';
-import { Hammer, LayoutGrid, Pin, X } from 'lucide-react';
+import { Bot, ClipboardList, Hammer, LayoutGrid, Pin, Swords, X, Zap } from 'lucide-react';
 import { championsFile, compById, compsFile, withBase } from '../data';
 import { usePinnedComp, useRankedComps } from '../hooks/useTft';
-import { useTftStore, type MobileTab } from '../store/useTftStore';
+import { useTftStore, type DesktopMode, type MobileTab } from '../store/useTftStore';
+import { carryOf } from '../utils/itemMatcher';
 import { ComponentPicker } from './ComponentPicker';
 import { CraftableList } from './CraftableList';
 import { CompCard, CompCardMobile } from './CompCard';
 import { CompDetail, PinButton } from './CompDetail';
 import { MobileTopBar, PinnedBanner } from './Pinned';
-import { TierBadge } from './icons';
+import { ChampionAvatar, TierBadge } from './icons';
+import { PlanPage, ReviewPage } from './planner/Pages';
 
 function DataFooter() {
   const date = compsFile.updatedAt ? new Date(compsFile.updatedAt).toLocaleString('zh-TW', { hour12: false }) : '—';
@@ -17,14 +19,20 @@ function DataFooter() {
       Set {championsFile.set.number}
       {compsFile.patch ? `（${compsFile.patch}）` : ''} · 陣容來源 {compsFile.source === 'opgg' ? 'OP.GG' : compsFile.source === 'mock' ? '預設範例' : '—'} · 更新 {date}
       <br />
-      資料來源：CommunityDragon / OP.GG，非 Riot Games 官方產品。
+      資料來源：OP.GG / CommunityDragon，非 Riot Games 官方產品。
     </p>
   );
 }
 
-function CompGrid({ mobile }: { mobile: boolean }) {
+function CompGrid({ variant }: { variant: 'desktop' | 'portrait' | 'landscape' }) {
   const ranked = useRankedComps();
   const hasSel = useTftStore((s) => s.selectedComponents.length > 0);
+  const cls =
+    variant === 'desktop'
+      ? 'grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(320px,1fr))]'
+      : variant === 'landscape'
+        ? 'grid grid-cols-2 gap-2.5'
+        : 'space-y-2.5';
   return (
     <section>
       <div className="mb-3 flex items-baseline justify-between">
@@ -32,38 +40,34 @@ function CompGrid({ mobile }: { mobile: boolean }) {
         <span className="text-xs text-slate-400">{hasSel ? '依目前散件契合度排序' : '依強度排序'}</span>
       </div>
       {compsFile.source === 'mock' && (
-        <p className="mb-3 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-200 ring-1 ring-amber-500/30">
-          目前顯示的是預設範例陣容（OP.GG 資料暫時無法解析）。
-        </p>
+        <p className="mb-3 rounded-lg bg-amber-500/10 px-3 py-2 text-xs text-amber-200 ring-1 ring-amber-500/30">目前顯示的是預設範例陣容（OP.GG 資料暫時無法解析）。</p>
       )}
-      <div className={mobile ? 'space-y-2.5' : 'grid gap-4 [grid-template-columns:repeat(auto-fill,minmax(320px,1fr))]'}>
-        {ranked.map((r) => (mobile ? <CompCardMobile key={r.comp.id} ranked={r} showFit={hasSel} /> : <CompCard key={r.comp.id} ranked={r} showFit={hasSel} />))}
+      <div className={cls}>
+        {ranked.map((r) =>
+          variant === 'desktop' ? <CompCard key={r.comp.id} ranked={r} showFit={hasSel} /> : <CompCardMobile key={r.comp.id} ranked={r} showFit={hasSel} />,
+        )}
       </div>
     </section>
   );
 }
 
 // ───────────────────────────── Desktop ─────────────────────────────
-export function DesktopLayout() {
+const MODES: { key: DesktopMode; label: string; icon: typeof LayoutGrid; hint: string }[] = [
+  { key: 'quick', label: '對戰速查', icon: Zap, hint: '散件合成 · 陣容 · 本局釘選' },
+  { key: 'plan', label: '賽前規劃', icon: Swords, hint: '排陣 · 預測 · 戰鬥 · 機率' },
+  { key: 'review', label: '賽後檢討', icon: ClipboardList, hint: 'AI 檢討 · 設定' },
+];
+
+function DesktopQuick() {
   const pinned = usePinnedComp();
   const openCompId = useTftStore((s) => s.openCompId);
-
-  // 從成裝列表點陣容時，捲動到該卡片
   useEffect(() => {
     if (!openCompId) return;
     requestAnimationFrame(() => document.getElementById(`comp-${openCompId}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
   }, [openCompId]);
-
   return (
-    <div className="flex h-full">
+    <div className="flex h-full min-h-0">
       <aside className="scrollbar-thin flex h-full w-[380px] shrink-0 flex-col gap-5 overflow-y-auto border-r border-ink-700 bg-ink-950/60 p-5">
-        <header className="flex items-center gap-2">
-          <img src={withBase('/favicon.svg')} alt="" className="h-8 w-8" />
-          <div>
-            <h1 className="text-lg leading-tight font-black text-white">聯盟戰棋輔助</h1>
-            <p className="text-[11px] text-slate-500">散件合成 · 陣容推薦 · 本局釘選</p>
-          </div>
-        </header>
         <ComponentPicker />
         <CraftableList />
       </aside>
@@ -72,7 +76,7 @@ export function DesktopLayout() {
           <PinnedBanner comp={pinned} />
         </div>
         <div className="px-6 pb-6">
-          <CompGrid mobile={false} />
+          <CompGrid variant="desktop" />
           <DataFooter />
         </div>
       </main>
@@ -80,53 +84,65 @@ export function DesktopLayout() {
   );
 }
 
-// ───────────────────────────── Mobile ─────────────────────────────
-const TABS: { key: MobileTab; label: string; icon: typeof LayoutGrid }[] = [
-  { key: 'comps', label: '陣容推薦', icon: LayoutGrid },
-  { key: 'craft', label: '散件合成', icon: Hammer },
-  { key: 'pinned', label: '本局釘選', icon: Pin },
-];
-
-function BottomTabBar() {
-  const tab = useTftStore((s) => s.mobileTab);
-  const setTab = useTftStore((s) => s.setMobileTab);
-  const total = useTftStore((s) => s.selectedComponents.length);
-  const hasPin = useTftStore((s) => Boolean(s.pinnedCompId));
+export function DesktopLayout() {
+  const mode = useTftStore((s) => s.desktopMode);
+  const setMode = useTftStore((s) => s.setDesktopMode);
   return (
-    <nav className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-ink-700 bg-ink-950/95 backdrop-blur">
-      <div className="grid h-16 grid-cols-3">
-        {TABS.map(({ key, label, icon: Icon }) => {
-          const active = tab === key;
-          const badge = key === 'craft' && total ? total : key === 'pinned' && hasPin ? '●' : null;
-          return (
+    <div className="flex h-full flex-col">
+      <header className="flex h-14 shrink-0 items-center gap-4 border-b border-ink-700 bg-ink-950/80 px-5">
+        <div className="flex items-center gap-2">
+          <img src={withBase('/favicon.svg')} alt="" className="h-7 w-7" />
+          <h1 className="text-base font-black whitespace-nowrap text-white">聯盟戰棋輔助</h1>
+        </div>
+        <nav className="flex gap-1" role="tablist">
+          {MODES.map(({ key, label, icon: Icon, hint }) => (
             <button
               key={key}
               type="button"
-              onClick={() => {
-                setTab(key);
-                window.scrollTo({ top: 0 });
-              }}
-              className={`relative flex flex-col items-center justify-center gap-1 text-xs font-semibold transition ${active ? 'text-accent' : 'text-slate-400 active:text-slate-200'}`}
+              role="tab"
+              aria-selected={mode === key}
+              title={hint}
+              onClick={() => setMode(key)}
+              className={`inline-flex h-10 items-center gap-2 rounded-xl px-4 text-sm font-semibold transition ${
+                mode === key ? 'bg-ink-700 text-white ring-1 ring-ink-500' : 'text-slate-400 hover:bg-ink-800 hover:text-slate-200'
+              }`}
             >
-              {active && <span className="absolute top-0 h-0.5 w-12 rounded-full bg-accent" />}
-              <span className="relative">
-                <Icon size={24} strokeWidth={active ? 2.4 : 2} />
-                {badge != null && (
-                  <span className="absolute -top-1.5 -right-3 min-w-5 rounded-full bg-accent px-1 text-center text-[10px] leading-4 font-black text-ink-900">
-                    {badge}
-                  </span>
-                )}
-              </span>
+              <Icon size={16} className={mode === key ? 'text-accent' : ''} />
               {label}
             </button>
-          );
-        })}
+          ))}
+        </nav>
+        <span className="ml-auto hidden text-xs text-slate-500 xl:block">{MODES.find((m) => m.key === mode)?.hint}</span>
+      </header>
+      <div className="min-h-0 flex-1">
+        {mode === 'quick' ? (
+          <DesktopQuick />
+        ) : (
+          <div className="scrollbar-thin h-full overflow-y-auto">
+            <div className="mx-auto max-w-[1400px] p-5">{mode === 'plan' ? <PlanPage twoCol /> : <ReviewPage twoCol />}</div>
+          </div>
+        )}
       </div>
-    </nav>
+    </div>
   );
 }
 
-function CompDrawer() {
+// ───────────────────────────── 手機共用 ─────────────────────────────
+const TABS: { key: MobileTab; label: string; short: string; icon: typeof LayoutGrid }[] = [
+  { key: 'comps', label: '陣容推薦', short: '陣容', icon: LayoutGrid },
+  { key: 'craft', label: '散件合成', short: '散件', icon: Hammer },
+  { key: 'pinned', label: '本局釘選', short: '釘選', icon: Pin },
+  { key: 'plan', label: '賽前規劃', short: '規劃', icon: Swords },
+  { key: 'review', label: '賽後檢討', short: '檢討', icon: Bot },
+];
+
+function useTabBadge() {
+  const total = useTftStore((s) => s.selectedComponents.length);
+  const hasPin = useTftStore((s) => Boolean(s.pinnedCompId));
+  return (key: MobileTab) => (key === 'craft' && total ? total : key === 'pinned' && hasPin ? '●' : null);
+}
+
+function CompDrawer({ split }: { split: boolean }) {
   const openCompId = useTftStore((s) => s.openCompId);
   const setOpen = useTftStore((s) => s.setOpenCompId);
   const comp = openCompId ? compById.get(openCompId) : undefined;
@@ -150,32 +166,35 @@ function CompDrawer() {
         <div className="flex h-14 shrink-0 items-center gap-2 border-b border-ink-700 px-3">
           <TierBadge tier={comp.tier} />
           <h2 className="min-w-0 flex-1 truncate font-bold text-white">{comp.name}</h2>
+          <PinButton comp={comp} variant={split ? 'full' : 'icon'} />
           <button type="button" onClick={() => setOpen(null)} className="flex h-11 w-11 items-center justify-center rounded-xl bg-ink-700 active:bg-ink-600" aria-label="關閉">
             <X size={22} />
           </button>
         </div>
-        <div className="flex-1 overflow-y-auto p-3 pb-28">
-          <CompDetail comp={comp} boardSize="lg" />
+        <div className={`flex-1 overflow-y-auto p-3 ${split ? 'pb-4' : 'pb-28'}`}>
+          <CompDetail comp={comp} boardSize="lg" split={split} />
         </div>
-        <div className="pb-safe fixed inset-x-0 bottom-0 border-t border-ink-700 bg-ink-950/95 p-3 backdrop-blur">
-          <div className="flex gap-2">
-            <PinButton comp={comp} variant="full" />
-            <button type="button" onClick={() => setOpen(null)} className="h-11 flex-1 rounded-lg bg-ink-700 font-semibold active:bg-ink-600">
-              返回列表
-            </button>
+        {!split && (
+          <div className="pb-safe fixed inset-x-0 bottom-0 border-t border-ink-700 bg-ink-950/95 p-3 backdrop-blur">
+            <div className="flex gap-2">
+              <PinButton comp={comp} variant="full" />
+              <button type="button" onClick={() => setOpen(null)} className="h-11 flex-1 rounded-lg bg-ink-700 font-semibold active:bg-ink-600">
+                返回列表
+              </button>
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
 }
 
-function PinnedTab() {
+function PinnedTab({ split }: { split: boolean }) {
   const pinned = usePinnedComp();
   const setTab = useTftStore((s) => s.setMobileTab);
   if (!pinned) {
     return (
-      <div className="flex flex-col items-center gap-4 py-20 text-center text-slate-400">
+      <div className="flex flex-col items-center gap-4 py-16 text-center text-slate-400">
         <Pin size={40} className="text-slate-600" />
         <p>還沒有釘選本局陣容</p>
         <button type="button" onClick={() => setTab('comps')} className="h-12 rounded-xl bg-accent px-6 font-bold text-ink-900">
@@ -186,9 +205,78 @@ function PinnedTab() {
   }
   return (
     <div className="space-y-3">
-      <CompDetail comp={pinned} boardSize="lg" showHeader />
-      <PinButton comp={pinned} variant="full" />
+      <CompDetail comp={pinned} boardSize="lg" showHeader split={split} />
+      {!split && <PinButton comp={pinned} variant="full" />}
     </div>
+  );
+}
+
+function CraftTab({ split }: { split: boolean }) {
+  const setOpen = useTftStore((s) => s.setOpenCompId);
+  return split ? (
+    <div className="grid items-start gap-4 [grid-template-columns:minmax(0,0.9fr)_minmax(0,1fr)]">
+      <div className="sticky top-0">
+        <ComponentPicker big />
+      </div>
+      <CraftableList onOpenComp={(id) => setOpen(id)} />
+    </div>
+  ) : (
+    <div className="space-y-5">
+      <ComponentPicker big />
+      <CraftableList onOpenComp={(id) => setOpen(id)} />
+    </div>
+  );
+}
+
+function TabContent({ split }: { split: boolean }) {
+  const tab = useTftStore((s) => s.mobileTab);
+  return (
+    <>
+      {tab === 'comps' && <CompGrid variant={split ? 'landscape' : 'portrait'} />}
+      {tab === 'craft' && <CraftTab split={split} />}
+      {tab === 'pinned' && <PinnedTab split={split} />}
+      {tab === 'plan' && <PlanPage twoCol={split} />}
+      {tab === 'review' && <ReviewPage twoCol={split} />}
+      <DataFooter />
+    </>
+  );
+}
+
+// ───────────────────────────── 手機直向 ─────────────────────────────
+function BottomTabBar() {
+  const tab = useTftStore((s) => s.mobileTab);
+  const setTab = useTftStore((s) => s.setMobileTab);
+  const badge = useTabBadge();
+  return (
+    <nav className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-ink-700 bg-ink-950/95 backdrop-blur" aria-label="主要分頁">
+      <div className="grid h-16 grid-cols-5">
+        {TABS.map(({ key, short, icon: Icon }) => {
+          const active = tab === key;
+          const b = badge(key);
+          return (
+            <button
+              key={key}
+              type="button"
+              aria-current={active ? 'page' : undefined}
+              onClick={() => {
+                setTab(key);
+                window.scrollTo({ top: 0 });
+              }}
+              className={`relative flex flex-col items-center justify-center gap-1 text-[11px] font-semibold transition ${active ? 'text-accent' : 'text-slate-400 active:text-slate-200'}`}
+            >
+              {active && <span className="absolute top-0 h-0.5 w-10 rounded-full bg-accent" />}
+              <span className="relative">
+                <Icon size={22} strokeWidth={active ? 2.4 : 2} />
+                {b != null && (
+                  <span className="absolute -top-1.5 -right-3 min-w-5 rounded-full bg-accent px-1 text-center text-[10px] leading-4 font-black text-ink-900">{b}</span>
+                )}
+              </span>
+              {short}
+            </button>
+          );
+        })}
+      </div>
+    </nav>
   );
 }
 
@@ -196,26 +284,77 @@ export function MobileLayout() {
   const tab = useTftStore((s) => s.mobileTab);
   const pinned = usePinnedComp();
   const collapsed = useTftStore((s) => s.topBarCollapsed);
-  const setOpen = useTftStore((s) => s.setOpenCompId);
-  const showTop = pinned && tab !== 'pinned';
+  const showTop = Boolean(pinned) && (tab === 'comps' || tab === 'craft');
   const topPad = showTop && !collapsed ? 'pt-[calc(3.5rem+env(safe-area-inset-top)+0.75rem)]' : 'pt-[calc(env(safe-area-inset-top)+0.75rem)]';
-
   return (
     <div className="min-h-full">
       {pinned && showTop && <MobileTopBar comp={pinned} />}
       <main className={`px-3 pb-[calc(4rem+env(safe-area-inset-bottom)+1rem)] ${topPad}`}>
-        {tab === 'comps' && <CompGrid mobile />}
-        {tab === 'craft' && (
-          <div className="space-y-5">
-            <ComponentPicker big />
-            <CraftableList onOpenComp={(id) => setOpen(id)} />
-          </div>
-        )}
-        {tab === 'pinned' && <PinnedTab />}
-        <DataFooter />
+        <TabContent split={false} />
       </main>
       <BottomTabBar />
-      <CompDrawer />
+      <CompDrawer split={false} />
+    </div>
+  );
+}
+
+// ───────────────────────────── 手機橫向 ─────────────────────────────
+function SideRail() {
+  const tab = useTftStore((s) => s.mobileTab);
+  const setTab = useTftStore((s) => s.setMobileTab);
+  const pinned = usePinnedComp();
+  const badge = useTabBadge();
+  const carry = pinned ? carryOf(pinned) : undefined;
+  return (
+    <nav
+      className="fixed inset-y-0 left-0 z-40 flex w-[76px] flex-col items-stretch gap-1 border-r border-ink-700 bg-ink-950/95 py-2 pl-[env(safe-area-inset-left)]"
+      aria-label="主要分頁"
+    >
+      {carry && (
+        <button type="button" onClick={() => setTab('pinned')} className="mx-auto mb-1 rounded-xl p-1 ring-1 ring-gold/50" title={`本局：${pinned?.name}`}>
+          <ChampionAvatar id={carry.id} size={40} highlight="carry" title={false} />
+        </button>
+      )}
+      {TABS.map(({ key, short, icon: Icon }) => {
+        const active = tab === key;
+        const b = badge(key);
+        return (
+          <button
+            key={key}
+            type="button"
+            aria-current={active ? 'page' : undefined}
+            onClick={() => {
+              setTab(key);
+              document.getElementById('landscape-main')?.scrollTo({ top: 0 });
+            }}
+            className={`relative mx-1.5 flex min-h-0 flex-1 flex-col items-center justify-center gap-0.5 rounded-xl text-[11px] font-semibold transition ${
+              active ? 'bg-ink-800 text-accent' : 'text-slate-400 active:bg-ink-800'
+            }`}
+          >
+            {active && <span className="absolute top-1/2 left-0 h-8 w-0.5 -translate-y-1/2 rounded-full bg-accent" />}
+            <span className="relative">
+              <Icon size={22} strokeWidth={active ? 2.4 : 2} />
+              {b != null && <span className="absolute -top-1.5 -right-3 min-w-5 rounded-full bg-accent px-1 text-center text-[10px] leading-4 font-black text-ink-900">{b}</span>}
+            </span>
+            {short}
+          </button>
+        );
+      })}
+    </nav>
+  );
+}
+
+export function LandscapeLayout() {
+  return (
+    <div className="h-full">
+      <SideRail />
+      <main
+        id="landscape-main"
+        className="scrollbar-thin h-full overflow-y-auto pt-[calc(env(safe-area-inset-top)+0.5rem)] pr-[calc(env(safe-area-inset-right)+0.75rem)] pb-2 pl-[calc(76px+env(safe-area-inset-left)+0.75rem)]"
+      >
+        <TabContent split />
+      </main>
+      <CompDrawer split />
     </div>
   );
 }

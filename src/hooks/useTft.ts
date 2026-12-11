@@ -18,6 +18,16 @@ export function useMediaQuery(query: string): boolean {
 
 export const useIsDesktop = () => useMediaQuery('(min-width: 1024px)');
 
+export type LayoutMode = 'desktop' | 'landscape' | 'portrait';
+
+/** desktop：寬 ≥ 1024 且高 > 500；landscape：橫放且高 ≤ 500（手機橫向）；其餘為 portrait */
+export function useLayoutMode(): LayoutMode {
+  const wide = useMediaQuery('(min-width: 1024px)');
+  const shortLandscape = useMediaQuery('(orientation: landscape) and (max-height: 500px)');
+  if (shortLandscape) return 'landscape';
+  return wide ? 'desktop' : 'portrait';
+}
+
 /** 每個散件擁有數量 */
 export function useComponentCounts(): Record<string, number> {
   const selected = useTftStore((s) => s.selectedComponents);

@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
 import { DatabaseZap } from 'lucide-react';
 import { compById, hasData } from './data';
-import { useIsDesktop } from './hooks/useTft';
+import { useLayoutMode } from './hooks/useTft';
 import { useTftStore } from './store/useTftStore';
-import { DesktopLayout, MobileLayout } from './components/Layouts';
+import { DesktopLayout, LandscapeLayout, MobileLayout } from './components/Layouts';
 
 function NoData() {
   return (
@@ -19,7 +19,7 @@ function NoData() {
 }
 
 export default function App() {
-  const isDesktop = useIsDesktop();
+  const mode = useLayoutMode();
   const pinnedCompId = useTftStore((s) => s.pinnedCompId);
   const unpin = useTftStore((s) => s.unpin);
   const setOpen = useTftStore((s) => s.setOpenCompId);
@@ -30,8 +30,9 @@ export default function App() {
   }, [pinnedCompId, unpin]);
 
   // 切換雙端版面時收起展開中的卡片 / 抽屜
-  useEffect(() => setOpen(null), [isDesktop, setOpen]);
+  useEffect(() => setOpen(null), [mode, setOpen]);
 
   if (!hasData) return <NoData />;
-  return isDesktop ? <DesktopLayout /> : <MobileLayout />;
+  if (mode === 'desktop') return <DesktopLayout />;
+  return mode === 'landscape' ? <LandscapeLayout /> : <MobileLayout />;
 }

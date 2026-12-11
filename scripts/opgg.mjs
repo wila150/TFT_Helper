@@ -206,11 +206,18 @@ export function parseItemStats(statDescription = '') {
   return out;
 }
 
-/** 技能描述中第一組「a/b/c %i:scaleAP%」或「a/b/c% %i:scaleAD%」→ 各星級傷害 */
+/** 技能描述中「a/b/c %i:scaleAP%」或「a/b/c% %i:scaleAD%」各組裡，2 星數值最大的一組 → 各星級傷害 */
 export function parseAbilityDamage(desc = '') {
-  const m = String(desc).match(/(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\s*(%?)\s*%i:scale(AP|AD)%/);
-  if (!m) return null;
-  const vals = [Number(m[1]), Number(m[2]), Number(m[3])];
-  const kind = m[5] === 'AP' ? 'ap' : m[4] ? 'adPct' : 'ad';
-  return { values: vals, kind };
+  const re = /(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\s*(%?)\s*%i:scale(AP|AD)%/g;
+  let best = null;
+  let m;
+  while ((m = re.exec(String(desc)))) {
+    const vals = [Number(m[1]), Number(m[2]), Number(m[3])];
+    const kind = m[5] === 'AP' ? 'ap' : m[4] ? 'adPct' : 'ad';
+    // adPct 以 1.5 倍權重比較（百分比數值通常較小但乘上攻擊力）
+    const score = vals[1] * (kind === 'adPct' ? 1.5 : 1);
+    if (!best || score > best.score) best = { values: vals, kind, score };
+  }
+  if (!best) return null;
+  return { values: best.values, kind: best.kind };
 }
