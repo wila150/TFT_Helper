@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:59:47.953Z",
+  "updatedAt": "2026-12-11T11:08:41.504Z",
   "traits": [
     {
       "id": "DA_Pentakill19",
@@ -1073,13 +1073,6 @@
       "levels": []
     },
     {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Renegade19",
       "name": "叛徒",
       "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
@@ -1104,41 +1097,6 @@
           "count": 5,
           "style": 5,
           "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_IonicSpark19",
-      "name": "Ionic Spark",
-      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
-      "icon": "/assets/traits/DA_IonicSpark19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
-        },
-        {
-          "count": 10,
-          "style": 6,
-          "desc": "(10)粉絲衝上舞台！"
         }
       ]
     },
@@ -1232,6 +1190,48 @@
       ]
     },
     {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_IonicSpark19",
+      "name": "Ionic Spark",
+      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
+      "icon": "/assets/traits/DA_IonicSpark19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
+        },
+        {
+          "count": 10,
+          "style": 6,
+          "desc": "(10)粉絲衝上舞台！"
+        }
+      ]
+    },
+    {
       "id": "DA_TwistedFate19_UniqueTrait",
       "name": "探戈",
       "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
@@ -1269,20 +1269,6 @@
       "levels": []
     },
     {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_EDM19",
       "name": "電子舞曲",
       "desc": "",
@@ -1294,6 +1280,20 @@
           "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
         }
       ]
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
     },
     {
       "id": "DA_Illbeats19",
