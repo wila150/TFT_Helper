@@ -50,5 +50,6 @@ export function useRankedComps() {
 
 export function usePinnedComp() {
   const id = useTftStore((s) => s.pinnedCompId);
-  return id ? compById.get(id) ?? null : null;
+  const snap = useTftStore((s) => s.pinnedSnapshot);
+  return id ? compById.get(id) ?? snap ?? null : null;
 }

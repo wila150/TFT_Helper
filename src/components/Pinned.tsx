@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ChevronDown, ChevronUp, PictureInPicture2, Pin, Sun, X } from 'lucide-react';
 import type { Comp } from '../types';
-import { championById, compById, itemById } from '../data';
-import { useComponentCounts } from '../hooks/useTft';
+import { championById, itemById } from '../data';
+import { useComponentCounts, usePinnedComp } from '../hooks/useTft';
 import { closePip, openPip, pipSupported, usePipStore, wakeLockSupported } from '../hooks/useBattleHelpers';
 import { HexBoard } from './HexBoard';
 import { LivePanel } from './LivePanel';
@@ -129,9 +129,9 @@ export function PinnedMini({ comp }: { comp: Comp | null }) {
 /** 把 PinnedMini 渲染進置頂小視窗 */
 export function PipPortal() {
   const pip = usePipStore((s) => s.pip);
-  const pinnedId = useTftStore((s) => s.pinnedCompId);
+  const comp = usePinnedComp();
   if (!pip) return null;
-  return createPortal(<PinnedMini comp={pinnedId ? compById.get(pinnedId) ?? null : null} />, pip.document.body);
+  return createPortal(<PinnedMini comp={comp} />, pip.document.body);
 }
 
 export function PipButton({ className = '' }: { className?: string }) {

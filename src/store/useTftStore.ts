@@ -1,5 +1,7 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
+import type { Comp } from '../types';
+import { compById } from '../data';
 
 export type MobileTab = 'comps' | 'craft' | 'pinned' | 'plan' | 'review';
 export type DesktopMode = 'quick' | 'plan' | 'review';
@@ -10,6 +12,8 @@ interface TftState {
   selectedComponents: string[];
   /** 本局釘選陣容 */
   pinnedCompId: string | null;
+  /** 釘選當下的陣容快照（資料更新後找不到原陣容時使用） */
+  pinnedSnapshot: Comp | null;
   /** 手機版目前分頁 */
   mobileTab: MobileTab;
   /** 電腦版目前模式 */
@@ -43,6 +47,7 @@ export const useTftStore = create<TftState>()(
     (set) => ({
       selectedComponents: [],
       pinnedCompId: null,
+      pinnedSnapshot: null,
       mobileTab: 'comps',
       desktopMode: 'quick',
       planView: 'board',
@@ -66,8 +71,11 @@ export const useTftStore = create<TftState>()(
           return { selectedComponents: next };
         }),
       clearComponents: () => set({ selectedComponents: [] }),
-      togglePin: (compId) => set((s) => ({ pinnedCompId: s.pinnedCompId === compId ? null : compId })),
-      unpin: () => set({ pinnedCompId: null }),
+      togglePin: (compId) =>
+        set((s) =>
+          s.pinnedCompId === compId ? { pinnedCompId: null, pinnedSnapshot: null } : { pinnedCompId: compId, pinnedSnapshot: compById.get(compId) ?? null },
+        ),
+      unpin: () => set({ pinnedCompId: null, pinnedSnapshot: null }),
       setMobileTab: (mobileTab) => set({ mobileTab }),
       setDesktopMode: (desktopMode) => set({ desktopMode }),
       setPlanView: (planView) => set({ planView }),
@@ -80,6 +88,7 @@ export const useTftStore = create<TftState>()(
       partialize: (s) => ({
         selectedComponents: s.selectedComponents,
         pinnedCompId: s.pinnedCompId,
+        pinnedSnapshot: s.pinnedSnapshot,
         mobileTab: s.mobileTab,
         desktopMode: s.desktopMode,
         planView: s.planView,

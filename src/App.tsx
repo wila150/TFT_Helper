@@ -30,10 +30,11 @@ export default function App() {
   const unpin = useTftStore((s) => s.unpin);
   const setOpen = useTftStore((s) => s.setOpenCompId);
 
-  // 資料更新後若釘選的陣容已不存在，自動解除
+  // 資料更新後若釘選的陣容已不存在且沒有快照，才解除
+  const snap = useTftStore((s) => s.pinnedSnapshot);
   useEffect(() => {
-    if (pinnedCompId && !compById.has(pinnedCompId)) unpin();
-  }, [pinnedCompId, unpin]);
+    if (pinnedCompId && !compById.has(pinnedCompId) && !snap) unpin();
+  }, [pinnedCompId, snap, unpin]);
 
   // 切換雙端版面時收起展開中的卡片 / 抽屜
   useEffect(() => setOpen(null), [mode, setOpen]);
