@@ -48,7 +48,7 @@ export function BoardEditor({ compact = false }: { compact?: boolean }) {
   };
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-3 short:space-y-2">
       {/* 工具列 */}
       <div className="flex flex-wrap items-center gap-2">
         <div className="flex h-10 items-center rounded-xl bg-ink-800 ring-1 ring-ink-700">
@@ -62,7 +62,7 @@ export function BoardEditor({ compact = false }: { compact?: boolean }) {
             +
           </button>
         </div>
-        <span className="hidden text-xs text-slate-500 sm:inline">點空格放英雄 · 點棋子選取 · 選取後點其他格移動{compact ? '' : ' · 桌機可拖曳'}</span>
+        <span className="hidden text-xs text-slate-500 sm:inline short:hidden">點空格放英雄 · 點棋子選取 · 選取後點其他格移動{compact ? '' : ' · 桌機可拖曳'}</span>
         <button
           type="button"
           onClick={() => {
@@ -76,8 +76,8 @@ export function BoardEditor({ compact = false }: { compact?: boolean }) {
         </button>
       </div>
 
-      {/* 棋盤 */}
-      <div className="rounded-2xl bg-ink-850 p-2 ring-1 ring-ink-700">
+      {/* 棋盤（矮螢幕時依高度縮放，讓整個棋盤一次看完） */}
+      <div className="rounded-2xl bg-ink-850 p-2 ring-1 ring-ink-700 short:mx-auto short:max-w-[calc((100dvh-150px)*1.6)]">
         <div className="mb-1 px-1 text-[10px] tracking-widest text-slate-500">▲ 前排（敵方方向）</div>
         <div className="w-full pb-[2%]">
           {Array.from({ length: ROWS }, (_, r) => (

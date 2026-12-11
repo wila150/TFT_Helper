@@ -13,6 +13,10 @@ const DT = 0.1;
 const MAX_TIME = 45;
 const MOVE_TIME = 0.55;
 const HP_MULT = [1, 1.8, 3.24];
+/** 整體傷害校正（補償沒算到的羈絆、裝備特效、魔力回復），讓平均戰鬥時間接近實際的 20–30 秒 */
+export const DAMAGE_SCALE = 1.6;
+/** 延長賽：超過此秒數後，每秒傷害再 +20% */
+const OVERTIME_START = 22;
 const AD_MULT = [1, 1.5, 2.25];
 
 export interface Fighter {
@@ -120,9 +124,12 @@ function neighbors(x: number, y: number): [number, number][] {
   return d.map(([dx, dy]) => [x + dx, y + dy] as [number, number]).filter(([nx, ny]) => nx >= 0 && nx < COLS && ny >= 0 && ny < ROWS);
 }
 
+let clock = 0;
+
 function dealDamage(src: Fighter, dst: Fighter, raw: number, type: 'phys' | 'magic') {
   const resist = type === 'phys' ? dst.armor : dst.mr;
-  const mitigated = raw * (100 / (100 + Math.max(0, resist))) * (1 + src.dmgAmp) * (1 - dst.durability);
+  const overtime = 1 + Math.max(0, clock - OVERTIME_START) * 0.2;
+  const mitigated = raw * DAMAGE_SCALE * overtime * (100 / (100 + Math.max(0, resist))) * (1 + src.dmgAmp) * (1 - dst.durability);
   const dmg = Math.min(dst.hp, mitigated);
   dst.hp -= mitigated;
   dst.taken += dmg;
@@ -193,6 +200,7 @@ export function battle(
 
   let t = 0;
   for (; t < MAX_TIME; t += DT) {
+    clock = t;
     const alive0 = fs.some((f) => f.alive && f.side === 0);
     const alive1 = fs.some((f) => f.alive && f.side === 1);
     if (!alive0 || !alive1) break;

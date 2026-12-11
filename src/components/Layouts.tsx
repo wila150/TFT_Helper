@@ -101,7 +101,7 @@ export function DesktopLayout() {
               type="button"
               role="tab"
               aria-selected={mode === key}
-              title={hint}
+              aria-label={`${label}（${hint}）`}
               onClick={() => setMode(key)}
               className={`inline-flex h-10 items-center gap-2 rounded-xl px-4 text-sm font-semibold transition ${
                 mode === key ? 'bg-ink-700 text-white ring-1 ring-ink-500' : 'text-slate-400 hover:bg-ink-800 hover:text-slate-200'

@@ -16,7 +16,7 @@ export function PlanTabs() {
   const view = useTftStore((s) => s.planView);
   const setView = useTftStore((s) => s.setPlanView);
   return (
-    <div className="flex gap-1 rounded-2xl bg-ink-850 p-1 ring-1 ring-ink-700" role="tablist">
+    <div className="flex gap-1 rounded-2xl bg-ink-850 p-1 ring-1 ring-ink-700 short:rounded-xl" role="tablist">
       {VIEWS.map(({ key, label, icon: Icon }) => (
         <button
           key={key}
@@ -24,7 +24,7 @@ export function PlanTabs() {
           role="tab"
           aria-selected={view === key}
           onClick={() => setView(key)}
-          className={`inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-xl text-sm font-semibold transition ${
+          className={`inline-flex h-10 flex-1 items-center short:h-8 justify-center gap-1.5 rounded-xl text-sm font-semibold transition ${
             view === key ? 'bg-ink-700 text-white shadow' : 'text-slate-400 hover:text-slate-200'
           }`}
         >
@@ -68,11 +68,11 @@ export function PlanPage({ twoCol }: { twoCol: boolean }) {
   );
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-3 short:space-y-2">
       <PlanTabs />
       {twoCol ? (
         <div className="grid items-start gap-4 [grid-template-columns:minmax(0,1.05fr)_minmax(0,1fr)]">
-          <div className="sticky top-0">{left}</div>
+          <div className="sticky top-0 short:static">{left}</div>
           <div>{right}</div>
         </div>
       ) : (

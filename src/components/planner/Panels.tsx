@@ -50,6 +50,7 @@ export function PredictionPanel() {
   const board = usePlannerStore((s) => s.board);
   const level = usePlannerStore((s) => s.level);
   const setBoard = usePlannerStore((s) => s.setBoard);
+  const setLevel = usePlannerStore((s) => s.setLevel);
   const pred = useMemo(() => predict(board, comps), [board]);
   const options = useMemo(() => improveOptions(board, comps, championById, itemById, level), [board, level]);
   const similarList: { comp: (typeof comps)[number]; similarity: number; completeness: number }[] = board.length
@@ -101,7 +102,13 @@ export function PredictionPanel() {
                 <span className="shrink-0 text-xs text-emerald-300 tabular-nums">
                   {o.placement.toFixed(2)}（↑{o.delta.toFixed(2)}）
                 </span>
-                <button type="button" onClick={() => setBoard(o.board)} className="h-9 shrink-0 rounded-lg bg-ink-700 px-3 text-xs font-semibold hover:bg-accent hover:text-ink-900">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setBoard(o.board);
+                    if (o.board.length > level) setLevel(o.board.length);
+                  }}
+                  className="h-9 shrink-0 rounded-lg bg-ink-700 px-3 text-xs font-semibold hover:bg-accent hover:text-ink-900">
                   試試看
                 </button>
               </li>
@@ -124,7 +131,11 @@ export function PredictionPanel() {
               </div>
               <button
                 type="button"
-                onClick={() => setBoard(compToBoard(m.comp))}
+                onClick={() => {
+                  const b = compToBoard(m.comp);
+                  setBoard(b);
+                  setLevel(Math.max(m.comp.level ?? 0, b.length, level));
+                }}
                 className="inline-flex h-9 shrink-0 items-center gap-1 rounded-lg bg-ink-700 px-3 text-xs font-semibold hover:bg-accent hover:text-ink-900"
               >
                 <Download size={14} /> 載入

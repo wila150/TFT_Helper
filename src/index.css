@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* 手機橫向等「矮螢幕」 */
+@custom-variant short (@media (max-height: 500px));
+
 @theme {
   --color-ink-950: #070a12;
   --color-ink-900: #0b0f19;

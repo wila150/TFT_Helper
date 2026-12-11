@@ -45,7 +45,7 @@ function HitCurve({ results }: { results: SimResult[] }) {
   const colors = ['#22d3ee', '#f5c451', '#a855f7'];
   const maxGold = Math.max(10, ...results.map((r) => (r.cumulative.length - 1) * 2 + r.levelCost));
   return (
-    <svg viewBox={`0 0 ${W} ${H + 18}`} className="w-full" role="img" aria-label="花費金幣與命中機率曲線">
+    <svg viewBox={`0 0 ${W} ${H + 18}`} className="mx-auto block w-full max-w-md" role="img" aria-label="花費金幣與命中機率曲線">
       {[0, 0.25, 0.5, 0.75, 1].map((p) => (
         <g key={p}>
           <line x1={28} x2={W} y1={H - p * H + 2} y2={H - p * H + 2} stroke="#263049" strokeWidth={1} />
@@ -150,6 +150,13 @@ export function OddsPanel() {
         </div>
         <div className="mt-3">
           <HitCurve results={results} />
+          <div className="mt-1 flex justify-center gap-3 text-[11px]">
+            {results.map((r, i) => (
+              <span key={r.level} className={colors[i]}>
+                ━ {PLAN_LABEL(r, odds.level)}
+              </span>
+            ))}
+          </div>
         </div>
         <p className="mt-1 text-[11px] text-slate-500">
           目前等級每次商店至少出現 1 張的機率約 {Math.round(shop * 100)}%。曲線顯示花多少金幣時的累積命中機率。
