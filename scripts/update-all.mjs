@@ -12,7 +12,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { OPGG_BASE, cleanText, jsonAfter, normOpggTier, objectsWithKey, positionsFromDetail, rscText, ROLE_MAP, cellToRowCol } from './opgg.mjs';
+import { OPGG_BASE, cleanText, jsonAfter, normOpggTier, objectsWithKey, parseAbilityDamage, parseItemStats, positionsFromDetail, resolvePayloadRefs, rscText, ROLE_MAP, cellToRowCol } from './opgg.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -631,7 +631,8 @@ const extOf = (url, def) => (url?.match(/\.(png|jpe?g|webp|svg)(?:\?|$)/i)?.[1] 
 export async function syncFromOpgg() {
   log('抓取 OP.GG 陣容列表 …');
   const list = await opggPage(`${OPGG_BASE}/comps`);
-  const payload = jsonAfter(list.rsc, '"payload":');
+  const rawPayload = jsonAfter(list.rsc, '"payload":');
+  const payload = rawPayload ? resolvePayloadRefs(rawPayload, rawPayload) : null;
   const tables = payload?.tables;
   const value = payload?.value;
   if (!tables?.champions?.length || !Array.isArray(value?.comps) || !value.comps.length) {
@@ -674,6 +675,7 @@ export async function syncFromOpgg() {
       composition: isComponent ? [] : comp,
       isComponent,
       isEmblem: o.category === 'emblem' || /Emblem/i.test(o.key),
+      stats: parseItemStats(o.statDescription),
       _url: o.imageUrl,
     });
   }
@@ -697,6 +699,23 @@ export async function syncFromOpgg() {
       role: range > 1 ? 'carry' : Number(st.armor) >= 50 || Number(st.health) >= 800 ? 'tank' : 'fighter',
       range,
       icon: `/assets/champions/${safeFile(c.key)}.${extOf(c.imageUrl, 'jpg')}`,
+      stats: c.combatStats
+        ? {
+            hp: Number(st.health) || 500,
+            ad: Number(st.attackDamage) || 40,
+            as: Number(st.attackSpeed) || 0.7,
+            armor: Number(st.armor) || 20,
+            mr: Number(st.magicResistance) || 20,
+            mana: Number(st.mana) || 0,
+            initialMana: Number(st.initialMana) || 0,
+            crit: Number(st.critChance) || 0.25,
+            critMult: Number(st.critMultiplier) || 1.4,
+          }
+        : null,
+      ability: c.ability
+        ? { name: c.ability.name ?? '', desc: cleanText(c.ability.description), damage: parseAbilityDamage(c.ability.description) }
+        : null,
+      unlock: Array.isArray(c.unlock) && c.unlock.length ? c.unlock.map(String) : null,
       _url: c.imageUrl,
     });
   };
@@ -785,9 +804,29 @@ export async function syncFromOpgg() {
   log(`圖片：新下載 ${stat.downloaded}、已存在 ${stat.cached}、失敗 ${stat.failed}`);
   if (failed.length) warn('下載失敗：', failed.slice(0, 20).join(', '));
 
+  // ---- 羈絆 ----
+  const traits = (tables.traits || [])
+    .filter((t) => t?.key && t.name)
+    .map((t) => ({
+      id: t.key,
+      name: t.name,
+      desc: cleanText(t.description),
+      icon: `/assets/traits/${safeFile(t.key)}.${extOf(t.imageUrl, 'svg')}`,
+      levels: (Array.isArray(t.levels) ? t.levels : [])
+        .filter((l) => l && Number(l.count) > 0)
+        .map((l) => ({ count: Number(l.count), style: Number(l.style) || 0, desc: cleanText(l.description) })),
+      _url: t.imageUrl,
+    }));
+  const TRAIT_IMG_DIR = path.join(ROOT, 'public', 'assets', 'traits');
+  await fs.mkdir(TRAIT_IMG_DIR, { recursive: true });
+  await pool(traits, 8, async (t) => {
+    if (t._url) await downloadUrl(t._url, path.join(TRAIT_IMG_DIR, path.basename(t.icon)));
+  });
+
   const strip = ({ _url, ...rest }) => rest;
   const now = new Date().toISOString();
   return {
+    traits: { updatedAt: now, traits: traits.map(strip) },
     champions: { set: { number: season, name: patch ? `版本 ${patch}` : '', mutator: `TFTSet${season}` }, updatedAt: now, champions: champions.map(strip) },
     items: { updatedAt: now, components, items: items.map(strip) },
     comps: { updatedAt: now, source: 'opgg', patch, comps },
@@ -803,6 +842,7 @@ async function main() {
     await writeJson(path.join(DATA_DIR, 'champions.json'), out.champions);
     await writeJson(path.join(DATA_DIR, 'items.json'), out.items);
     await writeJson(path.join(DATA_DIR, 'comps.json'), out.comps);
+    await writeJson(path.join(DATA_DIR, 'traits.json'), out.traits);
     log(`✔ OP.GG：Set ${out.champions.set.number}（${out.comps.patch}）英雄 ${out.champions.champions.length}、裝備 ${out.items.items.length}、陣容 ${out.comps.comps.length}`);
     log(`完成，耗時 ${((Date.now() - t0) / 1000).toFixed(1)}s`);
     return;

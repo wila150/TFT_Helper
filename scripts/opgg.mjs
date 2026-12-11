@@ -160,3 +160,57 @@ export function positionsFromDetail(rsc) {
   }
   return pos;
 }
+
+/** 還原 RSC 去重引用："$f:1:2:props:children:props:payload:tables:traits:0:levels" → payload.tables.traits[0].levels */
+export function resolvePayloadRefs(node, payload, depth = 0) {
+  if (depth > 20) return node;
+  if (typeof node === 'string' && node.startsWith('$') && node.includes(':payload:')) {
+    const parts = node.split(':payload:')[1].split(':');
+    let cur = payload;
+    for (const p of parts) cur = cur?.[/^\d+$/.test(p) ? Number(p) : p];
+    return cur === undefined ? null : resolvePayloadRefs(cur, payload, depth + 1);
+  }
+  if (Array.isArray(node)) return node.map((x) => resolvePayloadRefs(x, payload, depth + 1));
+  if (node && typeof node === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(node)) out[k] = resolvePayloadRefs(v, payload, depth + 1);
+    return out;
+  }
+  return node;
+}
+
+const STAT_KEY = {
+  scaleAD: 'ad', // %
+  scaleAP: 'ap',
+  scaleAS: 'as', // %
+  scaleHealth: 'hp',
+  scaleArmor: 'armor',
+  scaleMR: 'mr',
+  scaleCrit: 'crit', // %
+  scaleMana: 'mana',
+  scaleSV: 'omnivamp',
+  scaleOmnivamp: 'omnivamp',
+  scaleDA: 'dmgAmp',
+  scaleDR: 'durability',
+};
+
+/** "300 %i:scaleHealth% 20% %i:scaleAS%" → { hp: 300, as: 20 } */
+export function parseItemStats(statDescription = '') {
+  const out = {};
+  const re = /(-?\d+(?:\.\d+)?)\s*%?\s*%i:([A-Za-z]+)%/g;
+  let m;
+  while ((m = re.exec(statDescription))) {
+    const k = STAT_KEY[m[2]];
+    if (k) out[k] = (out[k] ?? 0) + Number(m[1]);
+  }
+  return out;
+}
+
+/** 技能描述中第一組「a/b/c %i:scaleAP%」或「a/b/c% %i:scaleAD%」→ 各星級傷害 */
+export function parseAbilityDamage(desc = '') {
+  const m = String(desc).match(/(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)\s*(%?)\s*%i:scale(AP|AD)%/);
+  if (!m) return null;
+  const vals = [Number(m[1]), Number(m[2]), Number(m[3])];
+  const kind = m[5] === 'AP' ? 'ap' : m[4] ? 'adPct' : 'ad';
+  return { values: vals, kind };
+}
