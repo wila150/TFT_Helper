@@ -1,0 +1,72 @@
+import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+
+export type MobileTab = 'comps' | 'craft' | 'pinned';
+
+interface TftState {
+  /** 玩家目前擁有的散件 ID（可重複，例如 2 把大劍 = 兩筆） */
+  selectedComponents: string[];
+  /** 本局釘選陣容 */
+  pinnedCompId: string | null;
+  /** 手機版目前分頁 */
+  mobileTab: MobileTab;
+  /** 手機版頂部迷你條是否收合 */
+  topBarCollapsed: boolean;
+  /** 目前展開/開啟詳細的陣容（不儲存） */
+  openCompId: string | null;
+
+  addComponent: (id: string) => void;
+  removeComponent: (id: string) => void;
+  clearComponents: () => void;
+  togglePin: (compId: string) => void;
+  unpin: () => void;
+  setMobileTab: (tab: MobileTab) => void;
+  setTopBarCollapsed: (v: boolean) => void;
+  setOpenCompId: (id: string | null) => void;
+}
+
+export const MAX_PER_COMPONENT = 9;
+
+export const useTftStore = create<TftState>()(
+  persist(
+    (set) => ({
+      selectedComponents: [],
+      pinnedCompId: null,
+      mobileTab: 'comps',
+      topBarCollapsed: false,
+      openCompId: null,
+
+      addComponent: (id) =>
+        set((s) =>
+          s.selectedComponents.filter((x) => x === id).length >= MAX_PER_COMPONENT
+            ? s
+            : { selectedComponents: [...s.selectedComponents, id] },
+        ),
+      removeComponent: (id) =>
+        set((s) => {
+          const i = s.selectedComponents.lastIndexOf(id);
+          if (i < 0) return s;
+          const next = s.selectedComponents.slice();
+          next.splice(i, 1);
+          return { selectedComponents: next };
+        }),
+      clearComponents: () => set({ selectedComponents: [] }),
+      togglePin: (compId) => set((s) => ({ pinnedCompId: s.pinnedCompId === compId ? null : compId })),
+      unpin: () => set({ pinnedCompId: null }),
+      setMobileTab: (mobileTab) => set({ mobileTab }),
+      setTopBarCollapsed: (topBarCollapsed) => set({ topBarCollapsed }),
+      setOpenCompId: (openCompId) => set({ openCompId }),
+    }),
+    {
+      name: 'tft-helper-v1',
+      storage: createJSONStorage(() => localStorage),
+      partialize: (s) => ({
+        selectedComponents: s.selectedComponents,
+        pinnedCompId: s.pinnedCompId,
+        mobileTab: s.mobileTab,
+        topBarCollapsed: s.topBarCollapsed,
+      }),
+    },
+  ),
+);
+

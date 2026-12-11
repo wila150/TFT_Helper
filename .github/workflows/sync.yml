@@ -1,0 +1,66 @@
+name: Sync TFT data
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 每天台灣時間 04:17 同步一次
+    - cron: '17 20 * * *'
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'src/data/**'
+      - 'public/assets/**'
+      - '**.md'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Sync data (CommunityDragon + OP.GG)
+        run: npm run sync
+
+      - name: Typecheck & build
+        run: npm run build
+
+      - name: Upload OP.GG debug (if any)
+        if: always() && hashFiles('scripts/opgg_debug.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: opgg-debug
+          path: scripts/opgg_debug.json
+          retention-days: 7
+
+      - name: Upload dist
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 7
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data public/assets package-lock.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "chore(data): sync TFT data $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

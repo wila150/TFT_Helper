@@ -1,0 +1,121 @@
+import { Pin, PinOff } from 'lucide-react';
+import type { Comp } from '../types';
+import { championById, itemById } from '../data';
+import { useComponentCounts } from '../hooks/useTft';
+import { useTftStore } from '../store/useTftStore';
+import { ChampionAvatar, ItemIcon, TierBadge } from './icons';
+import { HexBoard } from './HexBoard';
+
+/** 成裝 = 散件 A + 散件 B；已擁有的散件亮起 */
+export function ItemRecipe({ itemId, size = 28 }: { itemId: string; size?: number }) {
+  const counts = useComponentCounts();
+  const it = itemById.get(itemId);
+  if (!it) return null;
+  const small = Math.round(size * 0.72);
+  return (
+    <div className="flex items-center gap-1.5">
+      <ItemIcon id={itemId} size={size} />
+      <span className="min-w-0 flex-1 truncate text-sm text-slate-200">{it.name}</span>
+      {it.composition.length === 2 && (
+        <span className="flex items-center gap-0.5 text-slate-500">
+          <ItemIcon id={it.composition[0]} size={small} dim={!counts[it.composition[0]]} />
+          <span className="text-xs">+</span>
+          <ItemIcon
+            id={it.composition[1]}
+            size={small}
+            dim={
+              it.composition[0] === it.composition[1] ? (counts[it.composition[1]] ?? 0) < 2 : !counts[it.composition[1]]
+            }
+          />
+        </span>
+      )}
+    </div>
+  );
+}
+
+export function PinButton({ comp, variant = 'icon' }: { comp: Comp; variant?: 'icon' | 'full' }) {
+  const pinned = useTftStore((s) => s.pinnedCompId === comp.id);
+  const togglePin = useTftStore((s) => s.togglePin);
+  const base = pinned ? 'bg-gold text-ink-900' : 'bg-ink-700 text-slate-200 hover:bg-ink-600';
+  return (
+    <button
+      type="button"
+      onClick={(e) => {
+        e.stopPropagation();
+        togglePin(comp.id);
+      }}
+      aria-pressed={pinned}
+      className={`animate-pop inline-flex shrink-0 items-center justify-center gap-1.5 rounded-lg font-semibold transition-colors ${base} ${
+        variant === 'full' ? 'h-11 px-4 text-sm' : 'h-10 w-10'
+      }`}
+      title={pinned ? '取消釘選' : '釘選為本局陣容'}
+    >
+      {pinned ? <PinOff size={18} /> : <Pin size={18} />}
+      {variant === 'full' && (pinned ? '取消釘選' : '釘選本局')}
+    </button>
+  );
+}
+
+export function CompMeta({ comp }: { comp: Comp }) {
+  return (
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400">
+      {comp.avgPlacement != null && (
+        <span>
+          平均名次 <b className="text-slate-100">{comp.avgPlacement.toFixed(2)}</b>
+        </span>
+      )}
+      {comp.top4Rate != null && (
+        <span>
+          前四 <b className="text-slate-100">{(comp.top4Rate * 100).toFixed(1)}%</b>
+        </span>
+      )}
+      {comp.winRate != null && (
+        <span>
+          吃雞 <b className="text-slate-100">{(comp.winRate * 100).toFixed(1)}%</b>
+        </span>
+      )}
+    </div>
+  );
+}
+
+/** 完整陣容詳情：棋盤 + 持裝者的合成路線 */
+export function CompDetail({ comp, boardSize = 'md', showHeader = false }: { comp: Comp; boardSize?: 'sm' | 'md' | 'lg'; showHeader?: boolean }) {
+  const carriers = [...comp.champions]
+    .filter((u) => u.items.length)
+    .sort((a, b) => (a.role === 'carry' ? 0 : a.role === 'tank' ? 1 : 2) - (b.role === 'carry' ? 0 : b.role === 'tank' ? 1 : 2));
+  return (
+    <div className="space-y-4">
+      {showHeader && (
+        <div className="flex items-center gap-3">
+          <TierBadge tier={comp.tier} size="lg" />
+          <div className="min-w-0 flex-1">
+            <h2 className="truncate text-lg font-bold text-white">{comp.name}</h2>
+            <CompMeta comp={comp} />
+          </div>
+        </div>
+      )}
+      <div className="rounded-xl bg-ink-850 p-2 ring-1 ring-ink-700">
+        <HexBoard comp={comp} size={boardSize} />
+      </div>
+      <div>
+        <h3 className="mb-2 text-xs font-semibold tracking-wider text-slate-400">裝備合成路線</h3>
+        <div className="grid gap-2 sm:grid-cols-2">
+          {carriers.map((u) => (
+            <div key={u.id} className="rounded-xl bg-ink-800 p-2.5 ring-1 ring-ink-700">
+              <div className="mb-2 flex items-center gap-2">
+                <ChampionAvatar id={u.id} size={32} highlight={u.role} star={u.star} />
+                <span className="font-semibold text-slate-100">{championById.get(u.id)?.name ?? u.id}</span>
+              </div>
+              <div className="space-y-1.5">
+                {u.items.map((id, i) => (
+                  <ItemRecipe key={i} itemId={id} />
+                ))}
+              </div>
+            </div>
+          ))}
+          {!carriers.length && <p className="text-sm text-slate-500">此陣容沒有推薦裝備資料。</p>}
+        </div>
+      </div>
+    </div>
+  );
+}

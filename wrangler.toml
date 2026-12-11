@@ -1,0 +1,4 @@
+# Cloudflare Pages 設定（亦可直接在 Dashboard 設定：Build command = npm run build，Output = dist）
+name = "tft-helper"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"

@@ -1,0 +1,37 @@
+import { useEffect } from 'react';
+import { DatabaseZap } from 'lucide-react';
+import { compById, hasData } from './data';
+import { useIsDesktop } from './hooks/useTft';
+import { useTftStore } from './store/useTftStore';
+import { DesktopLayout, MobileLayout } from './components/Layouts';
+
+function NoData() {
+  return (
+    <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center text-slate-400">
+      <DatabaseZap size={44} className="text-accent" />
+      <h1 className="text-xl font-bold text-white">尚未同步賽季資料</h1>
+      <p className="max-w-sm text-sm">
+        請先執行 <code className="rounded bg-ink-700 px-1.5 py-0.5 text-accent">npm run sync</code>
+        ，或在 GitHub Actions 手動觸發「Sync TFT data」工作流程。
+      </p>
+    </div>
+  );
+}
+
+export default function App() {
+  const isDesktop = useIsDesktop();
+  const pinnedCompId = useTftStore((s) => s.pinnedCompId);
+  const unpin = useTftStore((s) => s.unpin);
+  const setOpen = useTftStore((s) => s.setOpenCompId);
+
+  // 資料更新後若釘選的陣容已不存在，自動解除
+  useEffect(() => {
+    if (pinnedCompId && !compById.has(pinnedCompId)) unpin();
+  }, [pinnedCompId, unpin]);
+
+  // 切換雙端版面時收起展開中的卡片 / 抽屜
+  useEffect(() => setOpen(null), [isDesktop, setOpen]);
+
+  if (!hasData) return <NoData />;
+  return isDesktop ? <DesktopLayout /> : <MobileLayout />;
+}

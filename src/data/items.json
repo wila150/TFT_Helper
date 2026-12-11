@@ -1,0 +1,25 @@
+{
+  "updatedAt": null,
+  "components": [
+    "TFT_Item_BFSword",
+    "TFT_Item_RecurveBow",
+    "TFT_Item_NeedlesslyLargeRod",
+    "TFT_Item_TearOfTheGoddess",
+    "TFT_Item_ChainVest",
+    "TFT_Item_NegatronCloak",
+    "TFT_Item_GiantsBelt",
+    "TFT_Item_SparringGloves",
+    "TFT_Item_Spatula"
+  ],
+  "items": [
+    { "id": "TFT_Item_BFSword", "name": "暴風大劍", "desc": "", "icon": "/assets/items/TFT_Item_BFSword.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_RecurveBow", "name": "反曲之弓", "desc": "", "icon": "/assets/items/TFT_Item_RecurveBow.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_NeedlesslyLargeRod", "name": "無用大棒", "desc": "", "icon": "/assets/items/TFT_Item_NeedlesslyLargeRod.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_TearOfTheGoddess", "name": "女神之淚", "desc": "", "icon": "/assets/items/TFT_Item_TearOfTheGoddess.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_ChainVest", "name": "鎖子甲", "desc": "", "icon": "/assets/items/TFT_Item_ChainVest.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_NegatronCloak", "name": "負極斗篷", "desc": "", "icon": "/assets/items/TFT_Item_NegatronCloak.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_GiantsBelt", "name": "巨人腰帶", "desc": "", "icon": "/assets/items/TFT_Item_GiantsBelt.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_SparringGloves", "name": "拳擊手套", "desc": "", "icon": "/assets/items/TFT_Item_SparringGloves.png", "composition": [], "isComponent": true, "isEmblem": false },
+    { "id": "TFT_Item_Spatula", "name": "金鏟鏟", "desc": "", "icon": "/assets/items/TFT_Item_Spatula.png", "composition": [], "isComponent": true, "isEmblem": false }
+  ]
+}
