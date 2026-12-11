@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:42:41.014Z",
+  "updatedAt": "2026-12-11T10:52:36.301Z",
   "source": "opgg",
   "patch": "19.1c",
   "comps": [
@@ -8,8 +8,8 @@
       "name": "殺五社 魔鬥凱薩",
       "tier": "OP",
       "avgPlacement": 3.59,
-      "top4Rate": 0.674,
-      "winRate": 0.2041,
+      "top4Rate": 0.6741,
+      "winRate": 0.2038,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -107,8 +107,8 @@
       "id": "c24e8c1a24b4d60060ebe6b568c87c3a",
       "name": "重裝戰士 艾希",
       "tier": "A",
-      "avgPlacement": 4.14,
-      "top4Rate": 0.5865,
+      "avgPlacement": 4.15,
+      "top4Rate": 0.5864,
       "winRate": 0.0949,
       "level": 8,
       "isReroll": true,
@@ -200,8 +200,8 @@
       "name": "古典樂 燼",
       "tier": "S",
       "avgPlacement": 4.25,
-      "top4Rate": 0.545,
-      "winRate": 0.1488,
+      "top4Rate": 0.5449,
+      "winRate": 0.1487,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -302,8 +302,8 @@
       "name": "迅捷先鋒 凱爾",
       "tier": "A",
       "avgPlacement": 4.26,
-      "top4Rate": 0.5569,
-      "winRate": 0.0945,
+      "top4Rate": 0.557,
+      "winRate": 0.0944,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -402,8 +402,8 @@
       "name": "迅捷先鋒 雷尼克頓",
       "tier": "C",
       "avgPlacement": 4.27,
-      "top4Rate": 0.5583,
-      "winRate": 0.0618,
+      "top4Rate": 0.558,
+      "winRate": 0.0616,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -495,7 +495,7 @@
       "tier": "S",
       "avgPlacement": 4.3,
       "top4Rate": 0.527,
-      "winRate": 0.1865,
+      "winRate": 0.1866,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -586,8 +586,8 @@
       "name": "心鋼之聲 賽特",
       "tier": "B",
       "avgPlacement": 4.3,
-      "top4Rate": 0.5397,
-      "winRate": 0.0973,
+      "top4Rate": 0.5393,
+      "winRate": 0.0972,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -678,8 +678,8 @@
       "name": "殺戮者 維爾戈",
       "tier": "A",
       "avgPlacement": 4.36,
-      "top4Rate": 0.5195,
-      "winRate": 0.117,
+      "top4Rate": 0.5193,
+      "winRate": 0.1168,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -758,96 +758,12 @@
       ]
     },
     {
-      "id": "4852cfb894cbd33aa7a0de965c9e15fd",
-      "name": "叛徒 姬亞娜",
-      "tier": "A",
-      "avgPlacement": 4.37,
-      "top4Rate": 0.5278,
-      "winRate": 0.1198,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Qiyana19",
-          "items": [
-            "DA_HandOfJustice",
-            "DA_EdgeOfNight",
-            "DA_Deathblade"
-          ],
-          "row": 0,
-          "col": 0,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Gragas19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Evenshroud",
-            "DA_SpiritVisage"
-          ],
-          "row": 0,
-          "col": 1,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Evelynn19",
-          "items": [
-            "DA_RabadonsDeathcap",
-            "DA_JeweledGauntlet",
-            "DA_HandOfJustice"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Graves19",
-          "items": [
-            "DA_HandOfJustice",
-            "DA_SteraksGage",
-            "DA_LastWhisper"
-          ],
-          "row": 1,
-          "col": 0,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Ekko19",
-          "items": [],
-          "row": 0,
-          "col": 5,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Kennen19",
-          "items": [],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "4ea0a756d7064b0a170c76616bfa8c7c",
       "name": "Ionic Spark 伊莉絲",
       "tier": "C",
-      "avgPlacement": 4.37,
-      "top4Rate": 0.5265,
-      "winRate": 0.0764,
+      "avgPlacement": 4.36,
+      "top4Rate": 0.5271,
+      "winRate": 0.0767,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -925,6 +841,90 @@
         },
         {
           "id": "DA_Annie19",
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "4852cfb894cbd33aa7a0de965c9e15fd",
+      "name": "叛徒 姬亞娜",
+      "tier": "A",
+      "avgPlacement": 4.37,
+      "top4Rate": 0.5277,
+      "winRate": 0.1198,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Qiyana19",
+          "items": [
+            "DA_HandOfJustice",
+            "DA_EdgeOfNight",
+            "DA_Deathblade"
+          ],
+          "row": 0,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Gragas19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Evenshroud",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Evelynn19",
+          "items": [
+            "DA_RabadonsDeathcap",
+            "DA_JeweledGauntlet",
+            "DA_HandOfJustice"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Graves19",
+          "items": [
+            "DA_HandOfJustice",
+            "DA_SteraksGage",
+            "DA_LastWhisper"
+          ],
+          "row": 1,
+          "col": 0,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
+          "items": [],
+          "row": 0,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Kennen19",
           "items": [],
           "row": 0,
           "col": 4,
@@ -1038,8 +1038,8 @@
       "name": "海灘流行樂 葛雷夫",
       "tier": "B",
       "avgPlacement": 4.4,
-      "top4Rate": 0.5323,
-      "winRate": 0.106,
+      "top4Rate": 0.5325,
+      "winRate": 0.1064,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1140,8 +1140,8 @@
       "name": "保鑣 賈克斯",
       "tier": "S",
       "avgPlacement": 4.41,
-      "top4Rate": 0.5068,
-      "winRate": 0.172,
+      "top4Rate": 0.507,
+      "winRate": 0.1719,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -1328,8 +1328,8 @@
       "name": "重裝戰士 達瑞文",
       "tier": "B",
       "avgPlacement": 4.46,
-      "top4Rate": 0.5035,
-      "winRate": 0.1319,
+      "top4Rate": 0.5031,
+      "winRate": 0.1317,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -1412,7 +1412,7 @@
       "name": "編舞者 阿璃",
       "tier": "A",
       "avgPlacement": 4.47,
-      "top4Rate": 0.5077,
+      "top4Rate": 0.5076,
       "winRate": 0.1171,
       "level": 8,
       "isReroll": false,
@@ -1504,7 +1504,7 @@
       "name": "奧術大師 歐羅拉",
       "tier": "A",
       "avgPlacement": 4.47,
-      "top4Rate": 0.5198,
+      "top4Rate": 0.5199,
       "winRate": 0.1094,
       "level": 8,
       "isReroll": false,
@@ -1596,7 +1596,7 @@
       "name": "不世之才 馬爾札哈",
       "tier": "B",
       "avgPlacement": 4.47,
-      "top4Rate": 0.498,
+      "top4Rate": 0.4977,
       "winRate": 0.1235,
       "level": 7,
       "isReroll": true,
@@ -1679,8 +1679,8 @@
       "name": "Ionic Spark 吉茵珂絲",
       "tier": "A",
       "avgPlacement": 4.5,
-      "top4Rate": 0.4841,
-      "winRate": 0.1264,
+      "top4Rate": 0.4842,
+      "winRate": 0.1263,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1775,8 +1775,8 @@
       "name": "重裝戰士 歐拉夫",
       "tier": "D",
       "avgPlacement": 4.5,
-      "top4Rate": 0.5079,
-      "winRate": 0.0496,
+      "top4Rate": 0.5074,
+      "winRate": 0.0498,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -1867,8 +1867,8 @@
       "name": "保鑣 凱能",
       "tier": "B",
       "avgPlacement": 4.51,
-      "top4Rate": 0.4879,
-      "winRate": 0.1314,
+      "top4Rate": 0.4876,
+      "winRate": 0.131,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -1950,6 +1950,98 @@
           "row": 1,
           "col": 3,
           "star": 1,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "ad084c8786a4479cd1d61ef9aedf6161",
+      "name": "K/DA 莉莉亞",
+      "tier": "B",
+      "avgPlacement": 4.52,
+      "top4Rate": 0.4814,
+      "winRate": 0.1356,
+      "level": 8,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Lillia19",
+          "items": [
+            "DA_ArchangelsStaff",
+            "DA_Bloodthirster",
+            "DA_TitansResolve"
+          ],
+          "row": 0,
+          "col": 1,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Neeko19",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_StrikersFlail"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Gragas19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon",
+            "DA_KDA19_Emblem"
+          ],
+          "row": 3,
+          "col": 1,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_AkaliKDA19",
+          "items": [],
+          "row": 0,
+          "col": 3,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Leona19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Evelynn19",
+          "items": [],
+          "row": 0,
+          "col": 0,
+          "star": 2,
           "role": null
         }
       ]
@@ -2054,104 +2146,12 @@
       ]
     },
     {
-      "id": "ad084c8786a4479cd1d61ef9aedf6161",
-      "name": "K/DA 莉莉亞",
-      "tier": "B",
-      "avgPlacement": 4.53,
-      "top4Rate": 0.4816,
-      "winRate": 0.136,
-      "level": 8,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Lillia19",
-          "items": [
-            "DA_ArchangelsStaff",
-            "DA_Bloodthirster",
-            "DA_TitansResolve"
-          ],
-          "row": 0,
-          "col": 1,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Neeko19",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_SpearOfShojin",
-            "DA_StrikersFlail"
-          ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_Gragas19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_WarmogsArmor",
-            "DA_SpiritVisage"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Seraphine19_Indie",
-          "items": [
-            "DA_VoidStaff",
-            "DA_Morellonomicon",
-            "DA_KDA19_Emblem"
-          ],
-          "row": 3,
-          "col": 1,
-          "star": 3,
-          "role": null
-        },
-        {
-          "id": "DA_AkaliKDA19",
-          "items": [],
-          "row": 0,
-          "col": 3,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Leona19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Ekko19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Evelynn19",
-          "items": [],
-          "row": 0,
-          "col": 0,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
       "id": "87233e6359a3ceeb8fc7b331f4bb05d9",
       "name": "Ionic Spark 安妮",
       "tier": "D",
       "avgPlacement": 4.53,
-      "top4Rate": 0.5009,
-      "winRate": 0.0604,
+      "top4Rate": 0.5003,
+      "winRate": 0.0606,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2243,7 +2243,7 @@
       "tier": "B",
       "avgPlacement": 4.57,
       "top4Rate": 0.4934,
-      "winRate": 0.095,
+      "winRate": 0.0949,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2342,8 +2342,8 @@
       "name": "奧術大師 巴德",
       "tier": "C",
       "avgPlacement": 4.57,
-      "top4Rate": 0.4868,
-      "winRate": 0.1026,
+      "top4Rate": 0.4865,
+      "winRate": 0.1024,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -2426,8 +2426,8 @@
       "name": "IllBeats 凱莎",
       "tier": "B",
       "avgPlacement": 4.63,
-      "top4Rate": 0.4707,
-      "winRate": 0.1406,
+      "top4Rate": 0.4708,
+      "winRate": 0.1404,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -2506,8 +2506,8 @@
       "name": "重裝戰士 葛雷夫/凱爾",
       "tier": "C",
       "avgPlacement": 4.63,
-      "top4Rate": 0.4841,
-      "winRate": 0.0838,
+      "top4Rate": 0.4849,
+      "winRate": 0.0841,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -2598,8 +2598,8 @@
       "name": "炫技射手 達瑞文",
       "tier": "B",
       "avgPlacement": 4.64,
-      "top4Rate": 0.464,
-      "winRate": 0.131,
+      "top4Rate": 0.4635,
+      "winRate": 0.1307,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -2682,8 +2682,8 @@
       "name": "K/DA 妮可",
       "tier": "A",
       "avgPlacement": 4.66,
-      "top4Rate": 0.4676,
-      "winRate": 0.1595,
+      "top4Rate": 0.4675,
+      "winRate": 0.1596,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2774,8 +2774,8 @@
       "name": "古風 剎雅",
       "tier": "A",
       "avgPlacement": 4.68,
-      "top4Rate": 0.4503,
-      "winRate": 0.1442,
+      "top4Rate": 0.4504,
+      "winRate": 0.1444,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2874,8 +2874,8 @@
       "name": "心鋼之聲 犽宿",
       "tier": "C",
       "avgPlacement": 4.74,
-      "top4Rate": 0.4452,
-      "winRate": 0.1158,
+      "top4Rate": 0.445,
+      "winRate": 0.1157,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -2966,8 +2966,8 @@
       "name": "K/DA 達瑞文/凱莎",
       "tier": "C",
       "avgPlacement": 4.75,
-      "top4Rate": 0.445,
-      "winRate": 0.1153,
+      "top4Rate": 0.4455,
+      "winRate": 0.1158,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -3050,8 +3050,8 @@
       "name": "不世之才 馬爾札哈",
       "tier": "C",
       "avgPlacement": 4.78,
-      "top4Rate": 0.4464,
-      "winRate": 0.1179,
+      "top4Rate": 0.4469,
+      "winRate": 0.1191,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3149,8 +3149,8 @@
       "name": "重裝戰士 悠咪",
       "tier": "D",
       "avgPlacement": 4.79,
-      "top4Rate": 0.4419,
-      "winRate": 0.0912,
+      "top4Rate": 0.4425,
+      "winRate": 0.0913,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3249,8 +3249,8 @@
       "name": "奧術大師 汎",
       "tier": "C",
       "avgPlacement": 4.79,
-      "top4Rate": 0.4328,
-      "winRate": 0.1075,
+      "top4Rate": 0.433,
+      "winRate": 0.1078,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3349,7 +3349,7 @@
       "name": "爵士樂 婕莉",
       "tier": "C",
       "avgPlacement": 4.86,
-      "top4Rate": 0.4146,
+      "top4Rate": 0.4147,
       "winRate": 0.1342,
       "level": 9,
       "isReroll": false,
@@ -3549,8 +3549,8 @@
       "name": "叛徒 葛雷夫",
       "tier": "D",
       "avgPlacement": 4.89,
-      "top4Rate": 0.4264,
-      "winRate": 0.0919,
+      "top4Rate": 0.427,
+      "winRate": 0.0921,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3650,7 +3650,7 @@
       "tier": "D",
       "avgPlacement": 4.91,
       "top4Rate": 0.4282,
-      "winRate": 0.0695,
+      "winRate": 0.0693,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3741,8 +3741,8 @@
       "name": "True Damage 姍娜",
       "tier": "C",
       "avgPlacement": 4.93,
-      "top4Rate": 0.4154,
-      "winRate": 0.1019,
+      "top4Rate": 0.415,
+      "winRate": 0.1018,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3833,7 +3833,7 @@
       "name": "要不要來首安可曲 伊澤瑞爾",
       "tier": "D",
       "avgPlacement": 4.94,
-      "top4Rate": 0.4125,
+      "top4Rate": 0.4134,
       "winRate": 0.0365,
       "level": 8,
       "isReroll": true,
@@ -3925,8 +3925,8 @@
       "name": "心鋼之聲 亞菲利歐/亞盧妮",
       "tier": "D",
       "avgPlacement": 5.04,
-      "top4Rate": 0.3913,
-      "winRate": 0.0653,
+      "top4Rate": 0.3912,
+      "winRate": 0.0654,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -4025,8 +4025,8 @@
       "name": "R&B 索娜",
       "tier": "C",
       "avgPlacement": 5.12,
-      "top4Rate": 0.3593,
-      "winRate": 0.1512,
+      "top4Rate": 0.359,
+      "winRate": 0.1517,
       "level": 10,
       "isReroll": false,
       "champions": [
@@ -4133,8 +4133,8 @@
       "name": "要不要來首安可曲 剎雅",
       "tier": "D",
       "avgPlacement": 5.14,
-      "top4Rate": 0.3753,
-      "winRate": 0.0841,
+      "top4Rate": 0.3755,
+      "winRate": 0.0842,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -4313,8 +4313,8 @@
       "name": "K/DA 阿璃",
       "tier": "D",
       "avgPlacement": 5.58,
-      "top4Rate": 0.2809,
-      "winRate": 0.0424,
+      "top4Rate": 0.2807,
+      "winRate": 0.0422,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -4405,8 +4405,8 @@
       "name": "爵士樂 好運姐",
       "tier": "D",
       "avgPlacement": 5.84,
-      "top4Rate": 0.2477,
-      "winRate": 0.0893,
+      "top4Rate": 0.2476,
+      "winRate": 0.0895,
       "level": 9,
       "isReroll": false,
       "champions": [

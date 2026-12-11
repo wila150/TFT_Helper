@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:42:41.014Z",
+  "updatedAt": "2026-12-11T10:52:36.301Z",
   "traits": [
     {
       "id": "DA_Pentakill19",
@@ -1073,6 +1073,13 @@
       "levels": []
     },
     {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Renegade19",
       "name": "叛徒",
       "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
@@ -1097,6 +1104,41 @@
           "count": 5,
           "style": 5,
           "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_IonicSpark19",
+      "name": "Ionic Spark",
+      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
+      "icon": "/assets/traits/DA_IonicSpark19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
+        },
+        {
+          "count": 10,
+          "style": 6,
+          "desc": "(10)粉絲衝上舞台！"
         }
       ]
     },
@@ -1186,48 +1228,6 @@
           "count": 5,
           "style": 5,
           "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_IonicSpark19",
-      "name": "Ionic Spark",
-      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
-      "icon": "/assets/traits/DA_IonicSpark19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
-        },
-        {
-          "count": 10,
-          "style": 6,
-          "desc": "(10)粉絲衝上舞台！"
         }
       ]
     },
