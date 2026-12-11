@@ -26,7 +26,7 @@ export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolea
           <RotateCcw size={14} /> 一鍵清空
         </button>
       </div>
-      <div className={`grid grid-cols-3 ${big ? 'gap-3' : 'gap-2'}`} data-tour="comp-grid">
+      <div className={`grid grid-cols-3 ${big ? 'gap-3 short:gap-2' : 'gap-2'}`} data-tour="comp-grid">
         {componentItems.map((it, idx) => {
           const n = counts[it.id] ?? 0;
           return (
@@ -40,7 +40,7 @@ export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolea
                   remove(it.id);
                 }}
                 className={`animate-pop flex w-full flex-col items-center justify-center gap-1 rounded-xl ring-1 transition ${
-                  big ? 'aspect-square p-2' : 'p-2'
+                  big ? 'aspect-square p-2 short:p-1' : 'p-2'
                 } ${n ? 'bg-accent/10 ring-accent/70' : 'bg-ink-800 ring-ink-700 hover:bg-ink-700'}`}
                 title={`${it.name}（點擊 +1，右鍵 −1）`}
               >
@@ -50,7 +50,7 @@ export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolea
                   draggable={false}
                   className={`rounded-lg ${big ? 'h-[52%] w-[52%] min-h-12 min-w-12' : 'h-11 w-11'} ${n ? '' : 'opacity-80'}`}
                 />
-                <span className={`w-full truncate text-center ${big ? 'text-sm' : 'text-[11px]'} text-slate-300`}>
+                <span className={`w-full truncate text-center ${big ? 'text-sm short:text-xs' : 'text-[11px]'} text-slate-300`}>
                   {hotkeys && <kbd className="mr-1 rounded bg-ink-900 px-1 font-mono text-[10px] text-slate-500">{idx + 1}</kbd>}
                   {it.name}
                 </span>
@@ -59,7 +59,7 @@ export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolea
                 <>
                   <span
                     className={`pointer-events-none absolute -top-1.5 -right-1.5 flex items-center justify-center rounded-full bg-accent font-black text-ink-900 shadow ${
-                      big ? 'h-8 min-w-8 px-1 text-base' : 'h-6 min-w-6 px-1 text-sm'
+                      big ? 'h-8 min-w-8 px-1 text-base short:h-6 short:min-w-6 short:text-sm' : 'h-6 min-w-6 px-1 text-sm'
                     }`}
                   >
                     {n}
@@ -69,7 +69,7 @@ export function ComponentPicker({ big = false, hotkeys = false }: { big?: boolea
                     onClick={() => remove(it.id)}
                     aria-label={`減少 ${it.name}`}
                     className={`absolute top-1 left-1 flex items-center justify-center rounded-full bg-ink-900/85 text-slate-200 ring-1 ring-ink-500 hover:bg-rose-600 ${
-                      big ? 'h-9 w-9' : 'h-6 w-6'
+                      big ? 'h-9 w-9 short:h-7 short:w-7' : 'h-6 w-6'
                     }`}
                   >
                     <Minus size={big ? 18 : 14} />

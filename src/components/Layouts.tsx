@@ -252,8 +252,9 @@ function PinnedTab({ split }: { split: boolean }) {
 function CraftTab({ split }: { split: boolean }) {
   const setOpen = useTftStore((s) => s.setOpenCompId);
   return split ? (
-    <div className="grid items-start gap-4 [grid-template-columns:minmax(0,0.9fr)_minmax(0,1fr)]">
-      <div className="sticky top-0">
+    // 左欄寬度依螢幕高度計算，讓 3 排散件剛好放得下；其餘寬度給可合成成裝
+    <div className="grid items-start gap-4" style={{ gridTemplateColumns: 'min(calc((100dvh - 9rem) * 1.12), 46%) minmax(0, 1fr)' }}>
+      <div>
         <ComponentPicker big />
       </div>
       <CraftableList onOpenComp={(id) => setOpen(id)} />
@@ -347,7 +348,7 @@ function SideRail() {
   const carry = pinned ? carryOf(pinned) : undefined;
   return (
     <nav
-      className="fixed inset-y-0 left-0 z-40 flex w-[76px] flex-col items-stretch gap-1 border-r border-ink-700 bg-ink-950/95 py-2 pl-[env(safe-area-inset-left)]"
+      className="fixed inset-y-0 left-0 z-40 flex w-[calc(76px+env(safe-area-inset-left))] flex-col items-stretch gap-1 border-r border-ink-700 bg-ink-950/95 pt-[calc(env(safe-area-inset-top)+0.5rem)] pb-[calc(env(safe-area-inset-bottom)+0.5rem)] pl-[env(safe-area-inset-left)]"
       aria-label="主要分頁"
     >
       {carry && (
@@ -367,7 +368,7 @@ function SideRail() {
               setTab(key);
               document.getElementById('landscape-main')?.scrollTo({ top: 0 });
             }}
-            className={`relative mx-1.5 flex min-h-0 flex-1 flex-col items-center justify-center gap-0.5 rounded-xl text-[11px] font-semibold transition ${
+            className={`relative mx-1.5 flex min-h-0 max-h-20 flex-1 flex-col items-center justify-center gap-0.5 rounded-xl text-[11px] font-semibold whitespace-nowrap transition ${
               active ? 'bg-ink-800 text-accent' : 'text-slate-400 active:bg-ink-800'
             }`}
           >

@@ -148,7 +148,7 @@ export function CompDetail({
       <div className="space-y-3 short:space-y-2">
         {header}
         <div className="grid items-start gap-3 [grid-template-columns:minmax(0,1fr)_minmax(0,1fr)]">
-          <div className="sticky top-0">{board}</div>
+          <div>{board}</div>
           <div>
             {sidePanel && (
               <div className="mb-2 flex gap-1 rounded-xl bg-ink-850 p-1 ring-1 ring-ink-700">
