@@ -1,6 +1,253 @@
 {
-  "updatedAt": null,
-  "source": "empty",
-  "note": "尚未執行 npm run sync",
-  "comps": []
+  "updatedAt": "2026-12-11T10:28:28.421Z",
+  "source": "mock",
+  "note": "頁面中找不到 <script id=\"__NEXT_DATA__\">（可能已改為 App Router / 被擋）",
+  "comps": [
+    {
+      "id": "mock-1",
+      "name": "峽谷巨獸 遠古巨龍",
+      "tier": "S",
+      "avgPlacement": 3.82,
+      "top4Rate": null,
+      "winRate": null,
+      "champions": [
+        {
+          "id": "DA_18_ElderDragon",
+          "items": [
+            "TFT_Item_InfinityEdge",
+            "TFT_Item_Deathblade",
+            "TFT_Item_MadredsBloodrazor"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Sentinel18",
+          "items": [
+            "TFT_Item_WarmogsArmor",
+            "TFT_Item_BrambleVest",
+            "TFT_Item_DragonsClaw"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Brambleback18",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_CrimsonRaptor18",
+          "items": [],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Krug18",
+          "items": [],
+          "row": 1,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Scuttlecrab18",
+          "items": [],
+          "row": 1,
+          "col": 4,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_KogMaw18_AD",
+          "items": [],
+          "row": 3,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Diana",
+          "items": [],
+          "row": 1,
+          "col": 1,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "mock-2",
+      "name": "聖靈使 拉克絲",
+      "tier": "A",
+      "avgPlacement": 4.05,
+      "top4Rate": null,
+      "winRate": null,
+      "champions": [
+        {
+          "id": "DA_Lux18_Base",
+          "items": [
+            "TFT_Item_JeweledGauntlet",
+            "TFT_Item_BlueBuff",
+            "TFT_Item_RabadonsDeathcap"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_18_Lux_Coven",
+          "items": [
+            "TFT_Item_GargoyleStoneplate",
+            "TFT_Item_RedBuff",
+            "TFT_Item_SpectralGauntlet"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_18_Lux_Sunbeam",
+          "items": [],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Lux_Moonbeam",
+          "items": [],
+          "row": 3,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Lux_Inferno",
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Lux_Fae",
+          "items": [],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Xayah",
+          "items": [],
+          "row": 3,
+          "col": 4,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_18_Ashe",
+          "items": [],
+          "row": 3,
+          "col": 3,
+          "star": 2,
+          "role": null
+        }
+      ]
+    },
+    {
+      "id": "mock-3",
+      "name": "盛放繁花 艾希",
+      "tier": "A",
+      "avgPlacement": 4.21,
+      "top4Rate": null,
+      "winRate": null,
+      "champions": [
+        {
+          "id": "DA_18_Ashe",
+          "items": [
+            "TFT_Item_GuinsoosRageblade",
+            "TFT_Item_LastWhisper",
+            "TFT_Item_MadredsBloodrazor"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Lux18_Blossom",
+          "items": [],
+          "row": 3,
+          "col": 6,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Ahri",
+          "items": [],
+          "row": 3,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Sett",
+          "items": [
+            "TFT_Item_WarmogsArmor",
+            "TFT_Item_BrambleVest",
+            "TFT_Item_DragonsClaw"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 2,
+          "role": "tank"
+        },
+        {
+          "id": "DA_18_MasterYi_AD",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_Yunara",
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_18_Azir",
+          "items": [],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_18_GnarSmall",
+          "items": [],
+          "row": 3,
+          "col": 4,
+          "star": 2,
+          "role": null
+        }
+      ]
+    }
+  ]
 }
