@@ -195,15 +195,15 @@ export function LivePanel({ comp }: { comp: Comp }) {
   return (
     <section className="rounded-2xl bg-ink-800 p-3 ring-1 ring-accent/40">
       <div className="mb-2 flex flex-wrap items-center gap-2">
-        <h3 className="mr-auto text-sm font-bold text-white">賽中快速面板</h3>
+        <h3 className="mr-auto text-sm font-bold whitespace-nowrap text-white">賽中快速面板</h3>
         <MiniStepper label="等級" value={level} min={1} max={10} onChange={setLevel} />
         <MiniStepper label="金幣" value={gold} min={0} max={200} step={2} onChange={(g) => setOdds({ gold: g })} />
       </div>
 
       {/* 一鍵帶入：點頭像切換星級 */}
-      <div className="mb-1 flex items-center justify-between text-[11px] text-slate-400">
-        <span>點頭像：上場 → 1★ → 2★ → 3★ → 下場</span>
-        <span className="flex gap-1">
+      <div className="mb-1 flex items-center justify-between gap-2 text-[11px] text-slate-400">
+        <span className="min-w-0">點頭像切換：上場 → 2★ → 3★ → 下場</span>
+        <span className="flex shrink-0 gap-1 whitespace-nowrap">
           <button type="button" onClick={loadAll} className="inline-flex items-center gap-1 rounded-md bg-ink-700 px-2 py-1 text-slate-200">
             <Users size={12} /> 全部帶入
           </button>

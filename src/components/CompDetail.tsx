@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Pin, PinOff } from 'lucide-react';
 import type { Comp } from '../types';
 import { championById, itemById } from '../data';
@@ -86,12 +87,15 @@ export function CompDetail({
   boardSize = 'md',
   showHeader = false,
   split = false,
+  afterBoard,
 }: {
   comp: Comp;
   boardSize?: 'sm' | 'md' | 'lg';
   showHeader?: boolean;
   /** 手機橫向：棋盤與合成路線左右並排 */
   split?: boolean;
+  /** 插在棋盤與合成路線之間的內容（例如賽中快速面板） */
+  afterBoard?: ReactNode;
 }) {
   const carriers = [...comp.champions]
     .filter((u) => u.items.length)
@@ -147,6 +151,7 @@ export function CompDetail({
     <div className="space-y-4">
       {header}
       {board}
+      {afterBoard}
       {recipes}
     </div>
   );
