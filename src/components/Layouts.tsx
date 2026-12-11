@@ -208,8 +208,14 @@ function PinnedTab({ split }: { split: boolean }) {
   }
   return (
     <div className="space-y-3">
-      <CompDetail comp={pinned} boardSize="lg" showHeader split={split} afterBoard={split ? undefined : <LivePanel comp={pinned} />} />
-      {split && <LivePanel comp={pinned} />}
+      <CompDetail
+        comp={pinned}
+        boardSize="lg"
+        showHeader
+        split={split}
+        afterBoard={split ? undefined : <LivePanel comp={pinned} />}
+        sidePanel={split ? { label: '賽中面板', node: <LivePanel comp={pinned} /> } : undefined}
+      />
       <div className="flex flex-wrap gap-2">
         {!split && <PinButton comp={pinned} variant="full" />}
         <WakeLockButton />

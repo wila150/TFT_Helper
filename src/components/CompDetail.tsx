@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Pin, PinOff } from 'lucide-react';
 import type { Comp } from '../types';
 import { championById, itemById } from '../data';
@@ -88,6 +88,7 @@ export function CompDetail({
   showHeader = false,
   split = false,
   afterBoard,
+  sidePanel,
 }: {
   comp: Comp;
   boardSize?: 'sm' | 'md' | 'lg';
@@ -96,7 +97,10 @@ export function CompDetail({
   split?: boolean;
   /** 插在棋盤與合成路線之間的內容（例如賽中快速面板） */
   afterBoard?: ReactNode;
+  /** 橫向時右欄的額外分頁（例如賽中快速面板），會與「合成路線」切換 */
+  sidePanel?: { label: string; node: ReactNode };
 }) {
+  const [side, setSide] = useState<'panel' | 'recipes'>('panel');
   const carriers = [...comp.champions]
     .filter((u) => u.items.length)
     .sort((a, b) => (a.role === 'carry' ? 0 : a.role === 'tank' ? 1 : 2) - (b.role === 'carry' ? 0 : b.role === 'tank' ? 1 : 2));
@@ -137,12 +141,34 @@ export function CompDetail({
     </div>
   );
   if (split) {
+    const showPanel = sidePanel && side === 'panel';
     return (
-      <div className="space-y-3">
+      <div className="space-y-3 short:space-y-2">
         {header}
-        <div className="grid items-start gap-3 [grid-template-columns:minmax(0,1.15fr)_minmax(0,1fr)]">
-          {board}
-          <div className="scrollbar-thin max-h-[calc(100dvh-7rem)] overflow-y-auto">{recipes}</div>
+        <div className="grid items-start gap-3 [grid-template-columns:minmax(0,1fr)_minmax(0,1fr)]">
+          <div className="sticky top-0">{board}</div>
+          <div>
+            {sidePanel && (
+              <div className="mb-2 flex gap-1 rounded-xl bg-ink-850 p-1 ring-1 ring-ink-700">
+                {(
+                  [
+                    ['panel', sidePanel.label],
+                    ['recipes', '合成路線'],
+                  ] as const
+                ).map(([k, l]) => (
+                  <button
+                    key={k}
+                    type="button"
+                    onClick={() => setSide(k)}
+                    className={`h-9 flex-1 rounded-lg text-sm font-semibold ${side === k ? 'bg-ink-700 text-white' : 'text-slate-400'}`}
+                  >
+                    {l}
+                  </button>
+                ))}
+              </div>
+            )}
+            <div className="scrollbar-thin max-h-[calc(100dvh-7.5rem)] overflow-y-auto">{showPanel ? sidePanel.node : recipes}</div>
+          </div>
         </div>
       </div>
     );

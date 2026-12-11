@@ -193,9 +193,9 @@ export function LivePanel({ comp }: { comp: Comp }) {
   };
 
   return (
-    <section className="rounded-2xl bg-ink-800 p-3 ring-1 ring-accent/40">
+    <section className="rounded-2xl bg-ink-800 p-3 ring-1 ring-accent/40 short:p-2">
       <div className="mb-2 flex flex-wrap items-center gap-2">
-        <h3 className="mr-auto text-sm font-bold whitespace-nowrap text-white">賽中快速面板</h3>
+        <h3 className="mr-auto text-sm font-bold whitespace-nowrap text-white short:hidden">賽中快速面板</h3>
         <MiniStepper label="等級" value={level} min={1} max={10} onChange={setLevel} />
         <MiniStepper label="金幣" value={gold} min={0} max={200} step={2} onChange={(g) => setOdds({ gold: g })} />
       </div>
@@ -316,7 +316,7 @@ export function LivePanel({ comp }: { comp: Comp }) {
           }}
         />
       </div>
-      <p className="mt-1.5 flex items-center gap-1 text-[10px] text-slate-500">
+      <p className="mt-1.5 flex items-center gap-1 text-[10px] text-slate-500 short:hidden">
         <ClipboardPaste size={11} /> 電腦：Win+Shift+S 截圖後，回到這頁按 Ctrl+V 即可辨識。手機：先截圖，再按「截圖辨識」選圖。
       </p>
       {msg && <p className="mt-2 text-xs text-amber-200">{msg}</p>}
