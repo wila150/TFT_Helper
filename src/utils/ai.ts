@@ -22,8 +22,12 @@ export async function callAi(opts: {
   prompt: string;
   image?: AiImage | null;
   signal?: AbortSignal;
+  system?: string;
+  maxTokens?: number;
 }): Promise<string> {
   const { provider, apiKey, model, prompt, image, signal } = opts;
+  const system = opts.system ?? SYSTEM_PROMPT;
+  const maxTokens = opts.maxTokens ?? 1200;
   if (!apiKey) throw new Error('請先在設定中填入 API Key');
   if (!model) throw new Error('請填入模型名稱');
 
@@ -40,7 +44,7 @@ export async function callAi(opts: {
         'anthropic-version': '2023-06-01',
         'anthropic-dangerous-direct-browser-access': 'true',
       },
-      body: JSON.stringify({ model, max_tokens: 1200, system: SYSTEM_PROMPT, messages: [{ role: 'user', content }] }),
+      body: JSON.stringify({ model, max_tokens: maxTokens, system, messages: [{ role: 'user', content }] }),
     });
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
@@ -60,7 +64,7 @@ export async function callAi(opts: {
     body: JSON.stringify({
       model,
       messages: [
-        { role: 'system', content: SYSTEM_PROMPT },
+        { role: 'system', content: system },
         { role: 'user', content: userContent },
       ],
     }),
@@ -89,5 +93,26 @@ export async function fileToAiImage(file: File): Promise<AiImage> {
     return { mediaType: 'image/jpeg', base64: dataUrl.split(',')[1] };
   } finally {
     URL.revokeObjectURL(url);
+  }
+}
+
+export const LIVE_PROMPT = `你是聯盟戰棋教練，用繁體中文回答。玩家正在對局的準備階段，只有約 30 秒。
+- 回答 120 字以內，條列 2～3 個選項，每個一行，標出關鍵英雄 / 裝備。
+- 只根據提供的資料推論；不確定就說不確定。最後由玩家自己決定。`;
+
+export const VISION_PROMPT = `你負責辨識聯盟戰棋截圖中「玩家自己棋盤上」的單位（不含備戰席、不含對手）。
+只輸出 JSON，不要任何其他文字，格式：
+{"level": 數字或 null, "gold": 數字或 null, "units": [{"name": "英雄名", "star": 1到3, "items": ["裝備名"]}]}
+英雄名與裝備名必須從使用者提供的清單中挑選；看不清楚的就省略。`;
+
+/** 從 AI 回應中取出第一個 JSON 物件 */
+export function extractJson<T>(text: string): T | null {
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
+  if (start < 0 || end <= start) return null;
+  try {
+    return JSON.parse(text.slice(start, end + 1)) as T;
+  } catch {
+    return null;
   }
 }

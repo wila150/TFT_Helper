@@ -11,6 +11,7 @@ import { CompDetail, PinButton } from './CompDetail';
 import { MobileTopBar, PinnedBanner, PipButton, WakeLockButton } from './Pinned';
 import { ChampionAvatar, TierBadge } from './icons';
 import { PlanPage, ReviewPage } from './planner/Pages';
+import { LivePanel } from './LivePanel';
 
 function DataFooter() {
   const date = compsFile.updatedAt ? new Date(compsFile.updatedAt).toLocaleString('zh-TW', { hour12: false }) : '—';
@@ -208,6 +209,7 @@ function PinnedTab({ split }: { split: boolean }) {
   return (
     <div className="space-y-3">
       <CompDetail comp={pinned} boardSize="lg" showHeader split={split} />
+      <LivePanel comp={pinned} />
       <div className="flex flex-wrap gap-2">
         {!split && <PinButton comp={pinned} variant="full" />}
         <WakeLockButton />

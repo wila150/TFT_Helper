@@ -6,6 +6,7 @@ import { championById, compById, itemById } from '../data';
 import { useComponentCounts } from '../hooks/useTft';
 import { closePip, openPip, pipSupported, usePipStore, wakeLockSupported } from '../hooks/useBattleHelpers';
 import { HexBoard } from './HexBoard';
+import { LivePanel } from './LivePanel';
 import { carryOf } from '../utils/itemMatcher';
 import { useTftStore } from '../store/useTftStore';
 import { ChampionAvatar, ItemIcon, TierBadge } from './icons';
@@ -49,9 +50,10 @@ export function PinnedBanner({ comp }: { comp: Comp | null }) {
         </button>
       </div>
       {open && (
-        <div className="scrollbar-thin max-h-[62vh] overflow-y-auto border-t border-gold/20 p-4">
-          <div className="mx-auto max-w-3xl">
+        <div className="scrollbar-thin max-h-[70vh] overflow-y-auto border-t border-gold/20 p-4">
+          <div className="grid items-start gap-4 xl:[grid-template-columns:minmax(0,1.1fr)_minmax(0,1fr)]">
             <CompDetail comp={comp} boardSize="md" />
+            <LivePanel comp={comp} />
           </div>
         </div>
       )}
