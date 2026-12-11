@@ -1,907 +1,1122 @@
 {
   "set": {
-    "number": 18,
-    "name": "Set10",
-    "mutator": "TFTSet18"
+    "number": "19",
+    "name": "版本 19.1c",
+    "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-11T10:28:27.282Z",
+  "updatedAt": "2026-12-11T10:37:03.577Z",
   "champions": [
     {
-      "id": "DA_18_Sentry",
-      "name": "小石子",
+      "id": "DA_Yunara19",
+      "name": "尤娜拉",
       "cost": 1,
-      "traits": [
-        "峽谷巨獸",
-        "神諭者"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Sentry.png"
-    },
-    {
-      "id": "DA_Karma18",
-      "name": "卡瑪",
-      "cost": 1,
-      "traits": [
-        "盛放繁花",
-        "術士"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_Karma18.png"
-    },
-    {
-      "id": "DA_18_Camille",
-      "name": "卡蜜兒",
-      "cost": 1,
-      "traits": [
-        "女巫",
-        "劫肆者"
-      ],
-      "role": "tank",
+      "traits": [],
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Camille.png"
+      "icon": "/assets/champions/DA_Yunara19.jpg"
     },
     {
-      "id": "DA_18_Varus",
+      "id": "DA_Katarina19",
+      "name": "卡特蓮娜",
+      "cost": 1,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Katarina19.jpg"
+    },
+    {
+      "id": "DA_Elise19",
+      "name": "伊莉絲",
+      "cost": 1,
+      "traits": [
+        "Ionic Spark",
+        "主唱"
+      ],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Elise19.jpg"
+    },
+    {
+      "id": "DA_Gnar19",
+      "name": "吶兒",
+      "cost": 1,
+      "traits": [
+        "殺五社",
+        "炫技射手"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Gnar19.jpg"
+    },
+    {
+      "id": "DA_Ziggs19",
+      "name": "希格斯",
+      "cost": 1,
+      "traits": [
+        "超流行",
+        "奧術大師",
+        "迅捷先鋒"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Ziggs19.jpg"
+    },
+    {
+      "id": "DA_Neeko19",
+      "name": "妮可",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "要不要來首安可曲",
+        "不世之才"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Neeko19.jpg"
+    },
+    {
+      "id": "DA_Varus19",
       "name": "法洛士",
       "cost": 1,
-      "traits": [
-        "地獄火使者",
-        "速射"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Varus.png"
-    },
-    {
-      "id": "DA_18_Akali_AD",
-      "name": "阿卡莉",
-      "cost": 1,
-      "traits": [
-        "地獄火使者",
-        "幻化者",
-        "劫肆者"
-      ],
-      "role": "tank",
+      "traits": [],
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Akali_AD.png"
+      "icon": "/assets/champions/DA_Varus19.jpg"
     },
     {
-      "id": "DA_18_Xayah",
-      "name": "剎雅",
+      "id": "DA_Zoe19",
+      "name": "柔依",
       "cost": 1,
       "traits": [
-        "神木精靈",
-        "妖精",
-        "速射"
+        "海灘流行樂",
+        "奧術大師"
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_18_Xayah.png"
+      "icon": "/assets/champions/DA_Zoe19.jpg"
     },
     {
-      "id": "DA_18_Kobuko",
+      "id": "DA_Kobuko19",
       "name": "柯布柯",
       "cost": 1,
       "traits": [
-        "百戰老兵",
-        "武鬥家"
+        "超流行",
+        "主唱"
       ],
-      "role": "tank",
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Kobuko.png"
+      "icon": "/assets/champions/DA_Kobuko19.jpg"
     },
     {
-      "id": "DA_18_Yorick",
-      "name": "約瑞科",
+      "id": "DA_Lillia19",
+      "name": "莉莉亞",
       "cost": 1,
       "traits": [
-        "盛放繁花",
-        "重裝戰士",
-        "喚物大師"
+        "K/DA",
+        "保鑣"
       ],
-      "role": "tank",
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Yorick.png"
+      "icon": "/assets/champions/DA_Lillia19.jpg"
     },
     {
-      "id": "DA_18_Ornn",
-      "name": "鄂爾",
+      "id": "DA_Kennen19",
+      "name": "凱能",
       "cost": 1,
       "traits": [
-        "神木精靈",
-        "捍衛者"
+        "True Damage",
+        "保鑣"
       ],
-      "role": "tank",
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Ornn.png"
+      "icon": "/assets/champions/DA_Kennen19.jpg"
     },
     {
-      "id": "DA_18_RekSai",
-      "name": "雷珂煞",
+      "id": "DA_Kayn19",
+      "name": "慨影",
       "cost": 1,
       "traits": [
-        "黑荊棘",
-        "武鬥家"
+        "心鋼之聲",
+        "殺戮者"
       ],
-      "role": "tank",
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_RekSai.png"
+      "icon": "/assets/champions/DA_Kayn19.jpg"
     },
     {
-      "id": "DA_18_Leona",
-      "name": "雷歐娜",
+      "id": "DA_Taric19",
+      "name": "塔里克",
       "cost": 1,
       "traits": [
-        "日輝之光",
-        "捍衛者"
+        "海灘流行樂",
+        "重裝戰士"
       ],
-      "role": "tank",
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Leona.png"
+      "icon": "/assets/champions/DA_Taric19.jpg"
     },
     {
-      "id": "DA_18_Veigar",
-      "name": "維迦",
+      "id": "DA_Olaf19",
+      "name": "歐拉夫",
       "cost": 1,
       "traits": [
-        "黑荊棘",
-        "百戰老兵",
-        "術士"
+        "殺五社",
+        "搖滾樂",
+        "重裝戰士"
       ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Veigar.png"
-    },
-    {
-      "id": "DA_18_Rakan",
-      "name": "銳空",
-      "cost": 1,
-      "traits": [
-        "妖精",
-        "重裝戰士",
-        "先鋒戰士"
-      ],
-      "role": "tank",
+      "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Rakan.png"
+      "icon": "/assets/champions/DA_Olaf19.jpg"
     },
     {
-      "id": "DA_Cinderling18",
-      "name": "樹精",
+      "id": "DA_Sett19",
+      "name": "賽特",
       "cost": 1,
       "traits": [
-        "峽谷巨獸",
-        "獵手"
+        "心鋼之聲",
+        "主唱"
       ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_Cinderling18.png"
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Sett19.jpg"
     },
     {
-      "id": "DA_18_Yunara",
-      "name": "尤娜拉",
+      "id": "DA_Karthus19",
+      "name": "卡爾瑟斯",
       "cost": 2,
       "traits": [
-        "盛放繁花",
-        "處刑者"
+        "殺五社",
+        "奧術大師"
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_18_Yunara.png"
+      "icon": "/assets/champions/DA_Karthus19.jpg"
     },
     {
-      "id": "DA_18_Sejuani",
-      "name": "史瓦妮",
+      "id": "DA_Camille19",
+      "name": "卡蜜兒",
       "cost": 2,
       "traits": [
-        "日輝之光",
+        "搖滾樂",
+        "殺戮者"
+      ],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Camille19.jpg"
+    },
+    {
+      "id": "DA_Gragas19",
+      "name": "古拉格斯",
+      "cost": 2,
+      "traits": [
+        "K/DA",
         "重裝戰士"
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Sejuani.png"
+      "icon": "/assets/champions/DA_Gragas19.jpg"
     },
     {
-      "id": "DA_18_Elise",
-      "name": "伊莉絲",
-      "cost": 2,
-      "traits": [
-        "女巫",
-        "先鋒戰士"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Elise.png"
-    },
-    {
-      "id": "DA_18_Warwick",
-      "name": "沃維克",
-      "cost": 2,
-      "traits": [
-        "黑荊棘",
-        "劫肆者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Warwick.png"
-    },
-    {
-      "id": "DA_18_Alistar",
-      "name": "亞歷斯塔",
-      "cost": 2,
-      "traits": [
-        "神木精靈",
-        "武鬥家"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Alistar.png"
-    },
-    {
-      "id": "DA_Scuttlecrab18",
-      "name": "河蟹",
-      "cost": 2,
-      "traits": [
-        "峽谷巨獸",
-        "重裝戰士"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Scuttlecrab18.png"
-    },
-    {
-      "id": "DA_18_LeBlanc",
-      "name": "勒布朗",
-      "cost": 2,
-      "traits": [
-        "神木精靈",
-        "術士"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_LeBlanc.png"
-    },
-    {
-      "id": "DA_18_Caitlyn",
-      "name": "凱特琳",
-      "cost": 2,
-      "traits": [
-        "女巫",
-        "獵手"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Caitlyn.png"
-    },
-    {
-      "id": "DA_18_Kayle",
-      "name": "凱爾",
-      "cost": 2,
-      "traits": [
-        "日輝之光",
-        "速射"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Kayle.png"
-    },
-    {
-      "id": "DA_Gromp18_AP",
-      "name": "啾吉",
-      "cost": 2,
-      "traits": [
-        "峽谷巨獸",
-        "幻化者"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_Gromp18_AP.png"
-    },
-    {
-      "id": "DA_18_Teemo",
-      "name": "提摩",
-      "cost": 2,
-      "traits": [
-        "百戰老兵",
-        "神諭者"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Teemo.png"
-    },
-    {
-      "id": "DA_18_Shen",
-      "name": "慎",
-      "cost": 2,
-      "traits": [
-        "地獄火使者",
-        "捍衛者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Shen.png"
-    },
-    {
-      "id": "DA_Murkwolf18",
-      "name": "魔狼",
-      "cost": 2,
-      "traits": [
-        "峽谷巨獸",
-        "劫肆者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Murkwolf18.png"
-    },
-    {
-      "id": "DA_18_KhaZix",
-      "name": "卡力斯",
-      "cost": 3,
-      "traits": [
-        "仇敵"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_KhaZix.png"
-    },
-    {
-      "id": "DA_18_Cassiopeia",
-      "name": "卡莎碧雅",
-      "cost": 3,
-      "traits": [
-        "女巫",
-        "術士"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Cassiopeia.png"
-    },
-    {
-      "id": "DA_CrimsonRaptor18",
-      "name": "巨喙鳥媽媽",
-      "cost": 3,
-      "traits": [
-        "峽谷巨獸",
-        "喚物大師",
-        "速射"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_CrimsonRaptor18.png"
-    },
-    {
-      "id": "DA_Krug18",
-      "name": "石怪",
-      "cost": 3,
-      "traits": [
-        "峽谷巨獸",
-        "武鬥家"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Krug18.png"
-    },
-    {
-      "id": "DA_18_Rammus",
-      "name": "拉姆斯",
-      "cost": 3,
-      "traits": [
-        "百戰老兵",
-        "捍衛者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Rammus.png"
-    },
-    {
-      "id": "DA_18_MasterYi_AD",
-      "name": "易大師",
-      "cost": 3,
-      "traits": [
-        "盛放繁花",
-        "幻化者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_MasterYi_AD.png"
-    },
-    {
-      "id": "DA_18_Azir",
-      "name": "阿祈爾",
-      "cost": 3,
-      "traits": [
-        "黑荊棘",
-        "處刑者",
-        "喚物大師"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Azir.png"
-    },
-    {
-      "id": "DA_KogMaw18_AD",
-      "name": "寇格魔",
-      "cost": 3,
-      "traits": [
-        "腐蝕",
-        "幻化者",
-        "神諭者"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_KogMaw18_AD.png"
-    },
-    {
-      "id": "DA_18_Tristana",
-      "name": "崔絲塔娜",
-      "cost": 3,
-      "traits": [
-        "妖精",
-        "百戰老兵",
-        "獵手"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Tristana.png"
-    },
-    {
-      "id": "DA_Vi18",
-      "name": "菲艾",
-      "cost": 3,
-      "traits": [
-        "野性",
-        "重裝戰士"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Vi18.png"
-    },
-    {
-      "id": "DA_Fiddlesticks18",
-      "name": "費德提克",
-      "cost": 3,
-      "traits": [
-        "絕命花華",
-        "捍衛者",
-        "術士"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Fiddlesticks18.png"
-    },
-    {
-      "id": "DA_18_Rengar",
-      "name": "雷葛爾",
-      "cost": 3,
-      "traits": [
-        "仇敵"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Rengar.png"
-    },
-    {
-      "id": "DA_18_Hecarim",
-      "name": "赫克林",
-      "cost": 3,
-      "traits": [
-        "神木精靈",
-        "先鋒戰士"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Hecarim.png"
-    },
-    {
-      "id": "DA_18_Diana",
-      "name": "黛安娜",
-      "cost": 3,
-      "traits": [
-        "月光使者",
-        "劫肆者",
-        "先鋒戰士"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Diana.png"
-    },
-    {
-      "id": "DA_18_Ezreal",
+      "id": "DA_Ezreal19",
       "name": "伊澤瑞爾",
-      "cost": 4,
+      "cost": 2,
       "traits": [
-        "神木精靈",
-        "處刑者"
+        "心鋼之聲",
+        "要不要來首安可曲"
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_18_Ezreal.png"
+      "icon": "/assets/champions/DA_Ezreal19.jpg"
     },
     {
-      "id": "DA_Sentinel18",
-      "name": "守望者",
-      "cost": 4,
+      "id": "DA_Illaoi19",
+      "name": "伊羅旖",
+      "cost": 2,
       "traits": [
-        "峽谷巨獸",
-        "先鋒戰士",
-        "神諭者"
+        "IllBeats",
+        "主唱"
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Sentinel18.png"
+      "icon": "/assets/champions/DA_Illaoi19.jpg"
     },
     {
-      "id": "DA_18_Sivir",
-      "name": "希維爾",
-      "cost": 4,
+      "id": "DA_Annie19",
+      "name": "安妮",
+      "cost": 2,
       "traits": [
-        "野性",
-        "獵手"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Sivir.png"
-    },
-    {
-      "id": "DA_18_Aphelios",
-      "name": "亞菲利歐",
-      "cost": 4,
-      "traits": [
-        "月光使者",
-        "速射"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Aphelios.png"
-    },
-    {
-      "id": "DA_Nidalee18_AP",
-      "name": "奈德麗",
-      "cost": 4,
-      "traits": [
-        "野性",
-        "幻化者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Nidalee18_AP.png"
-    },
-    {
-      "id": "DA_Amumu18",
-      "name": "阿姆姆",
-      "cost": 4,
-      "traits": [
-        "地獄火使者",
+        "Ionic Spark",
+        "奧術大師",
         "重裝戰士"
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Amumu18.png"
+      "icon": "/assets/champions/DA_Annie19.jpg"
     },
     {
-      "id": "DA_18_Ahri",
+      "id": "DA_Ashe19",
+      "name": "艾希",
+      "cost": 2,
+      "traits": [
+        "海灘流行樂",
+        "迅捷先鋒"
+      ],
+      "role": "carry",
+      "range": 5,
+      "icon": "/assets/champions/DA_Ashe19.jpg"
+    },
+    {
+      "id": "DA_Lux19",
+      "name": "拉克絲",
+      "cost": 2,
+      "traits": [
+        "Ionic Spark",
+        "不世之才"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Lux19.jpg"
+    },
+    {
+      "id": "DA_Qiyana19",
+      "name": "姬亞娜",
+      "cost": 2,
+      "traits": [
+        "True Damage",
+        "叛徒"
+      ],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Qiyana19.jpg"
+    },
+    {
+      "id": "DA_Nasus19",
+      "name": "納瑟斯",
+      "cost": 2,
+      "traits": [
+        "古典樂",
+        "保鑣"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Nasus19.jpg"
+    },
+    {
+      "id": "DA_Tristana19",
+      "name": "崔絲塔娜",
+      "cost": 2,
+      "traits": [
+        "超流行",
+        "金曲製造機"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Tristana19.jpg"
+    },
+    {
+      "id": "DA_Samira19",
+      "name": "煞蜜拉",
+      "cost": 2,
+      "traits": [
+        "古典樂",
+        "叛徒",
+        "炫技射手"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Samira19.jpg"
+    },
+    {
+      "id": "DA_Seraphine19_Indie",
+      "name": "瑟菈紛",
+      "cost": 2,
+      "traits": [
+        "獨立音樂"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Seraphine19_Indie.jpg"
+    },
+    {
+      "id": "DA_Jax19",
+      "name": "賈克斯",
+      "cost": 2,
+      "traits": [
+        "電子舞曲",
+        "保鑣",
+        "迅捷先鋒"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Jax19.jpg"
+    },
+    {
+      "id": "DA_Lucian19",
+      "name": "路西恩",
+      "cost": 2,
+      "traits": [
+        "爵士樂",
+        "金曲製造機",
+        "要不要來首安可曲"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Lucian19.jpg"
+    },
+    {
+      "id": "DA_Renekton19",
+      "name": "雷尼克頓",
+      "cost": 2,
+      "traits": [
+        "海灘流行樂",
+        "主唱"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Renekton19.jpg"
+    },
+    {
+      "id": "DA_RenataGlasc19",
+      "name": "睿娜妲．格萊斯克",
+      "cost": 2,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_RenataGlasc19.jpg"
+    },
+    {
+      "id": "DA_Lulu19",
+      "name": "露璐",
+      "cost": 2,
+      "traits": [
+        "超流行",
+        "編舞者"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Lulu19.jpg"
+    },
+    {
+      "id": "DA_Bard19",
+      "name": "巴德",
+      "cost": 3,
+      "traits": [
+        "爵士樂",
+        "迅捷先鋒"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Bard19.jpg"
+    },
+    {
+      "id": "DA_Galio19",
+      "name": "加里歐",
+      "cost": 3,
+      "traits": [
+        "爵士樂",
+        "主唱"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Galio19.jpg"
+    },
+    {
+      "id": "DA_KSante19",
+      "name": "卡桑帝",
+      "cost": 3,
+      "traits": [
+        "心鋼之聲",
+        "保鑣"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_KSante19.jpg"
+    },
+    {
+      "id": "DA_Braum19",
+      "name": "布郎姆",
+      "cost": 3,
+      "traits": [
+        "IllBeats",
+        "重裝戰士"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Braum19.jpg"
+    },
+    {
+      "id": "DA_Briar19",
+      "name": "布蕾爾",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark",
+        "殺戮者"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Briar19.jpg"
+    },
+    {
+      "id": "DA_Evelynn19",
+      "name": "伊芙琳",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "叛徒"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Evelynn19.jpg"
+    },
+    {
+      "id": "DA_Ekko19",
+      "name": "艾克",
+      "cost": 3,
+      "traits": [
+        "True Damage",
+        "重裝戰士",
+        "不世之才"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Ekko19.jpg"
+    },
+    {
+      "id": "DA_Senna19",
+      "name": "姍娜",
+      "cost": 3,
+      "traits": [
+        "True Damage",
+        "金曲製造機"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Senna19.jpg"
+    },
+    {
+      "id": "DA_Amumu19",
+      "name": "阿姆姆",
+      "cost": 3,
+      "traits": [
+        "情緒搖滾"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Amumu19.jpg"
+    },
+    {
+      "id": "DA_Syndra19",
+      "name": "星朵拉",
+      "cost": 3,
+      "traits": [
+        "海灘流行樂",
+        "編舞者"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Syndra19.jpg"
+    },
+    {
+      "id": "DA_Tibbers19",
+      "name": "泰貝爾",
+      "cost": 3,
+      "traits": [
+        "Ionic Spark",
+        "保鑣"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Tibbers19.jpg"
+    },
+    {
+      "id": "DA_Malzahar19",
+      "name": "馬爾札哈",
+      "cost": 3,
+      "traits": [
+        "作曲",
+        "不世之才"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Malzahar19.jpg"
+    },
+    {
+      "id": "DA_Kaisa19",
+      "name": "凱莎",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "炫技射手"
+      ],
+      "role": "carry",
+      "range": 5,
+      "icon": "/assets/champions/DA_Kaisa19.jpg"
+    },
+    {
+      "id": "DA_Swain19",
+      "name": "斯溫",
+      "cost": 3,
+      "traits": [
+        "搖滾樂",
+        "奧術大師",
+        "主唱"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Swain19.jpg"
+    },
+    {
+      "id": "DA_Draven19",
+      "name": "達瑞文",
+      "cost": 3,
+      "traits": [
+        "IllBeats",
+        "炫技射手"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Draven19.jpg"
+    },
+    {
+      "id": "DA_Viego19",
+      "name": "維爾戈",
+      "cost": 3,
+      "traits": [
+        "殺五社",
+        "編舞者",
+        "殺戮者"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Viego19.jpg"
+    },
+    {
+      "id": "DA_Zac19",
+      "name": "札克",
+      "cost": 4,
+      "traits": [
+        "海灘流行樂",
+        "重裝戰士"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Zac19.jpg"
+    },
+    {
+      "id": "DA_Jinx19",
+      "name": "吉茵珂絲",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "金曲製造機"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Jinx19.jpg"
+    },
+    {
+      "id": "DA_Vayne19",
+      "name": "汎",
+      "cost": 4,
+      "traits": [
+        "搖滾樂",
+        "炫技射手"
+      ],
+      "role": "carry",
+      "range": 5,
+      "icon": "/assets/champions/DA_Vayne19.jpg"
+    },
+    {
+      "id": "DA_Shyvana19",
+      "name": "希瓦娜",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "主唱"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Shyvana19.jpg"
+    },
+    {
+      "id": "DA_Yasuo19",
+      "name": "犽宿",
+      "cost": 4,
+      "traits": [
+        "True Damage",
+        "殺戮者"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Yasuo19.jpg"
+    },
+    {
+      "id": "DA_Yone19",
+      "name": "犽凝",
+      "cost": 4,
+      "traits": [
+        "心鋼之聲",
+        "殺戮者"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Yone19.jpg"
+    },
+    {
+      "id": "DA_Alistar19",
+      "name": "亞歷斯塔",
+      "cost": 4,
+      "traits": [
+        "鄉村音樂"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Alistar19.jpg"
+    },
+    {
+      "id": "DA_Alune19",
+      "name": "亞盧妮",
+      "cost": 4,
+      "traits": [
+        "心鋼之聲",
+        "經紀人",
+        "不世之才"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Alune19.jpg"
+    },
+    {
+      "id": "DA_19_Ahri",
       "name": "阿璃",
       "cost": 4,
       "traits": [
-        "盛放繁花",
-        "術士"
+        "K/DA",
+        "編舞者"
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_18_Ahri.png"
+      "icon": "/assets/champions/DA_19_Ahri.jpg"
     },
     {
-      "id": "DA_18_Zyra",
-      "name": "枷蘿",
+      "id": "DA_Xayah19",
+      "name": "剎雅",
       "cost": 4,
       "traits": [
-        "荊棘少女",
-        "喚物大師"
+        "古風",
+        "金曲製造機"
       ],
       "role": "carry",
       "range": 4,
-      "icon": "/assets/champions/DA_18_Zyra.png"
+      "icon": "/assets/champions/DA_Xayah19.jpg"
     },
     {
-      "id": "DA_18_Soraka",
-      "name": "索拉卡",
+      "id": "DA_Locke19",
+      "name": "洛克",
       "cost": 4,
       "traits": [
-        "絕命花華",
-        "處刑者"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Soraka.png"
-    },
-    {
-      "id": "DA_18_Lillia",
-      "name": "莉莉亞",
-      "cost": 4,
-      "traits": [
-        "妖精",
-        "捍衛者"
+        "搖滾樂",
+        "迅捷先鋒"
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Lillia.png"
+      "icon": "/assets/champions/DA_Locke19.jpg"
     },
     {
-      "id": "DA_18_Malphite",
-      "name": "墨菲特",
+      "id": "DA_Yorick19",
+      "name": "約瑞科",
       "cost": 4,
       "traits": [
-        "黑荊棘",
-        "巨岩壁壘"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Malphite.png"
-    },
-    {
-      "id": "DA_Brambleback18",
-      "name": "樹精長老",
-      "cost": 4,
-      "traits": [
-        "峽谷巨獸",
-        "劫肆者"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_Brambleback18.png"
-    },
-    {
-      "id": "DA_18_Sett",
-      "name": "賽特",
-      "cost": 4,
-      "traits": [
-        "盛放繁花",
-        "武鬥家"
-      ],
-      "role": "tank",
-      "range": 1,
-      "icon": "/assets/champions/DA_18_Sett.png"
-    },
-    {
-      "id": "DA_18_Morgana",
-      "name": "魔甘娜",
-      "cost": 4,
-      "traits": [
-        "女巫",
-        "神諭者"
-      ],
-      "role": "carry",
-      "range": 2,
-      "icon": "/assets/champions/DA_18_Morgana.png"
-    },
-    {
-      "id": "DA_18_Ashe",
-      "name": "艾希",
-      "cost": 5,
-      "traits": [
-        "盛放繁花",
-        "獵手"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Ashe.png"
-    },
-    {
-      "id": "DA_18_GnarSmall",
-      "name": "吶兒",
-      "cost": 5,
-      "traits": [
-        "神木精靈",
-        "百戰老兵",
-        "武鬥家"
-      ],
-      "role": "carry",
-      "range": 2,
-      "icon": "/assets/champions/DA_18_GnarSmall.png"
-    },
-    {
-      "id": "DA_18_Alune",
-      "name": "亞盧妮",
-      "cost": 5,
-      "traits": [
-        "調節",
-        "月光使者",
-        "術士"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_18_Alune.png"
-    },
-    {
-      "id": "DA_Lux18_Base",
-      "name": "拉克絲",
-      "cost": 5,
-      "traits": [
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_Lux18_Base.png"
-    },
-    {
-      "id": "DA_18_Lux_Coven",
-      "name": "拉克絲(女巫)",
-      "cost": 5,
-      "traits": [
-        "女巫",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Coven.png"
-    },
-    {
-      "id": "DA_18_Lux_Sunbeam",
-      "name": "拉克絲(日輝)",
-      "cost": 5,
-      "traits": [
-        "日輝之光",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Sunbeam.png"
-    },
-    {
-      "id": "DA_18_Lux_Moonbeam",
-      "name": "拉克絲(月華)",
-      "cost": 5,
-      "traits": [
-        "月光使者",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Moonbeam.png"
-    },
-    {
-      "id": "DA_18_Lux_Inferno",
-      "name": "拉克絲(地獄火使者)",
-      "cost": 5,
-      "traits": [
-        "地獄火使者",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Inferno.png"
-    },
-    {
-      "id": "DA_18_Lux_Fae",
-      "name": "拉克絲(妖精)",
-      "cost": 5,
-      "traits": [
-        "妖精",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Fae.png"
-    },
-    {
-      "id": "DA_18_Lux_Elderwood",
-      "name": "拉克絲(神木精靈)",
-      "cost": 5,
-      "traits": [
-        "神木精靈",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Elderwood.png"
-    },
-    {
-      "id": "DA_Lux18_Blossom",
-      "name": "拉克絲(盛放繁花)",
-      "cost": 5,
-      "traits": [
-        "盛放繁花",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_Lux18_Blossom.png"
-    },
-    {
-      "id": "DA_18_Lux_Primal",
-      "name": "拉克絲(野性)",
-      "cost": 5,
-      "traits": [
-        "野性",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_18_Lux_Primal.png"
-    },
-    {
-      "id": "DA_Lux18_Blackthorn",
-      "name": "拉克絲(黑荊棘)",
-      "cost": 5,
-      "traits": [
-        "黑荊棘",
-        "聖靈使"
-      ],
-      "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_Lux18_Blackthorn.png"
-    },
-    {
-      "id": "DA_18_Maokai",
-      "name": "茂凱",
-      "cost": 5,
-      "traits": [
-        "原始林",
+        "殺五社",
         "重裝戰士"
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_18_Maokai.png"
+      "icon": "/assets/champions/DA_Yorick19.jpg"
     },
     {
-      "id": "DA_18_Ivern",
-      "name": "埃爾文",
-      "cost": 5,
+      "id": "DA_Wukong19",
+      "name": "悟空",
+      "cost": 4,
       "traits": [
-        "綠林"
-      ],
-      "role": "carry",
-      "range": 3,
-      "icon": "/assets/champions/DA_18_Ivern.png"
-    },
-    {
-      "id": "DA_18_Kennen",
-      "name": "凱能",
-      "cost": 5,
-      "traits": [
-        "地獄火使者",
-        "處刑者"
-      ],
-      "role": "carry",
-      "range": 2,
-      "icon": "/assets/champions/DA_18_Kennen.png"
-    },
-    {
-      "id": "DA_Taric18",
-      "name": "塔里克",
-      "cost": 5,
-      "traits": [
-        "翡翠化身",
-        "先鋒戰士"
+        "古風"
       ],
       "role": "tank",
       "range": 1,
-      "icon": "/assets/champions/DA_Taric18.png"
+      "icon": "/assets/champions/DA_Wukong19.jpg"
     },
     {
-      "id": "DA_Draven18",
-      "name": "達瑞文",
-      "cost": 5,
+      "id": "DA_Yuumi19",
+      "name": "悠咪",
+      "cost": 4,
       "traits": [
-        "賞金獵手"
+        "IllBeats",
+        "要不要來首安可曲"
       ],
       "role": "carry",
-      "range": 6,
-      "icon": "/assets/champions/DA_Draven18.png"
+      "range": 4,
+      "icon": "/assets/champions/DA_Yuumi19.jpg"
     },
     {
-      "id": "DA_18_ElderDragon",
-      "name": "遠古巨龍",
-      "cost": 5,
+      "id": "DA_Mel19",
+      "name": "梅爾",
+      "cost": 4,
       "traits": [
-        "頂尖掠食者",
-        "峽谷巨獸"
+        "R&B",
+        "奧術大師"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Mel19.jpg"
+    },
+    {
+      "id": "DA_Kayle19",
+      "name": "凱爾",
+      "cost": 4,
+      "traits": [
+        "殺五社",
+        "迅捷先鋒"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Kayle19.jpg"
+    },
+    {
+      "id": "DA_Thresh19",
+      "name": "瑟雷西",
+      "cost": 4,
+      "traits": [
+        "古典樂",
+        "主唱"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Thresh19.jpg"
+    },
+    {
+      "id": "DA_Graves19",
+      "name": "葛雷夫",
+      "cost": 4,
+      "traits": [
+        "海灘流行樂",
+        "叛徒"
       ],
       "role": "carry",
       "range": 2,
-      "icon": "/assets/champions/DA_18_ElderDragon.png"
+      "icon": "/assets/champions/DA_Graves19.jpg"
+    },
+    {
+      "id": "DA_Leona19",
+      "name": "雷歐娜",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "保鑣",
+        "經紀人"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Leona19.jpg"
+    },
+    {
+      "id": "DA_Garen19",
+      "name": "蓋倫",
+      "cost": 4,
+      "traits": [
+        "合成波",
+        "編舞者"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Garen19.jpg"
+    },
+    {
+      "id": "DA_Aurora19",
+      "name": "歐羅拉",
+      "cost": 4,
+      "traits": [
+        "Ionic Spark",
+        "叛徒"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Aurora19.jpg"
+    },
+    {
+      "id": "DA_Jhin19",
+      "name": "燼",
+      "cost": 4,
+      "traits": [
+        "古典樂",
+        "要不要來首安可曲"
+      ],
+      "role": "carry",
+      "range": 5,
+      "icon": "/assets/champions/DA_Jhin19.jpg"
+    },
+    {
+      "id": "DA_Vladimir19",
+      "name": "弗拉迪米爾",
+      "cost": 5,
+      "traits": [
+        "古典樂",
+        "奧術大師"
+      ],
+      "role": "carry",
+      "range": 2,
+      "icon": "/assets/champions/DA_Vladimir19.jpg"
+    },
+    {
+      "id": "DA_MissFortune19",
+      "name": "好運姐",
+      "cost": 5,
+      "traits": [
+        "8位元",
+        "金曲製造機"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_MissFortune19.jpg"
+    },
+    {
+      "id": "DA_Nunu19",
+      "name": "努努和威朗普",
+      "cost": 5,
+      "traits": [
+        "迪斯可",
+        "主唱"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Nunu19.jpg"
+    },
+    {
+      "id": "DA_LeeSin19",
+      "name": "李星",
+      "cost": 5,
+      "traits": [
+        "古風"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_LeeSin19.jpg"
+    },
+    {
+      "id": "DA_Aphelios19",
+      "name": "亞菲利歐",
+      "cost": 5,
+      "traits": [
+        "心鋼之聲"
+      ],
+      "role": "carry",
+      "range": 5,
+      "icon": "/assets/champions/DA_Aphelios19.jpg"
+    },
+    {
+      "id": "DA_Nidalee19",
+      "name": "奈德麗",
+      "cost": 5,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Nidalee19.jpg"
+    },
+    {
+      "id": "DA_AkaliKDA19",
+      "name": "阿卡莉",
+      "cost": 5,
+      "traits": [
+        "K/DA"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_AkaliKDA19.jpg"
+    },
+    {
+      "id": "DA_Akali_TrueDamage19",
+      "name": "阿卡莉",
+      "cost": 5,
+      "traits": [
+        "True Damage",
+        "自由發揮"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Akali_TrueDamage19.jpg"
+    },
+    {
+      "id": "DA_Pyke19",
+      "name": "派克",
+      "cost": 5,
+      "traits": [
+        "搖滾樂",
+        "叛徒"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Pyke19.jpg"
+    },
+    {
+      "id": "DA_Janna19",
+      "name": "珍娜",
+      "cost": 5,
+      "traits": [
+        "風之女神",
+        "古風",
+        "不世之才"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Janna19.jpg"
+    },
+    {
+      "id": "DA_TwistedFate19",
+      "name": "逆命",
+      "cost": 5,
+      "traits": [
+        "探戈",
+        "炫技射手"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_TwistedFate19.jpg"
+    },
+    {
+      "id": "DA_Zeri19",
+      "name": "婕莉",
+      "cost": 5,
+      "traits": [
+        "哥特",
+        "迅捷先鋒"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Zeri19.jpg"
+    },
+    {
+      "id": "DA_Teemo19",
+      "name": "提摩",
+      "cost": 5,
+      "traits": [
+        "超流行",
+        "熱潮製造者"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Teemo19.jpg"
+    },
+    {
+      "id": "DA_Vi19",
+      "name": "菲艾",
+      "cost": 5,
+      "traits": [
+        "電子舞曲",
+        "重裝戰士"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Vi19.jpg"
+    },
+    {
+      "id": "DA_Taliyah19",
+      "name": "塔莉雅",
+      "cost": 5,
+      "traits": [
+        "海灘流行樂",
+        "要不要來首安可曲"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Taliyah19.jpg"
+    },
+    {
+      "id": "DA_DrMundo19",
+      "name": "蒙多醫生",
+      "cost": 5,
+      "traits": [
+        "音樂界巨頭",
+        "經紀人"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_DrMundo19.jpg"
+    },
+    {
+      "id": "DA_Rell19",
+      "name": "銳兒",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "節奏大師"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Rell19.jpg"
+    },
+    {
+      "id": "DA_Gwen19",
+      "name": "關",
+      "cost": 5,
+      "traits": [
+        "Ionic Spark",
+        "旋律之心"
+      ],
+      "role": "carry",
+      "range": 2,
+      "icon": "/assets/champions/DA_Gwen19.jpg"
+    },
+    {
+      "id": "DA_Mordekaiser19",
+      "name": "魔鬥凱薩",
+      "cost": 5,
+      "traits": [
+        "殺五社"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Mordekaiser19.jpg"
+    },
+    {
+      "id": "DA_BaronNashor19",
+      "name": "巴龍納什",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_BaronNashor19.jpg"
+    },
+    {
+      "id": "DA_Sona19",
+      "name": "索娜",
+      "cost": 7,
+      "traits": [
+        "製作人",
+        "合作"
+      ],
+      "role": "carry",
+      "range": 10,
+      "icon": "/assets/champions/DA_Sona19.jpg"
+    },
+    {
+      "id": "DA_Smeech19",
+      "name": "斯米奇",
+      "cost": 7,
+      "traits": [
+        "爵士樂",
+        "殺戮者"
+      ],
+      "role": "tank",
+      "range": 1,
+      "icon": "/assets/champions/DA_Smeech19.jpg"
+    },
+    {
+      "id": "DA_Rakan19",
+      "name": "銳空",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Rakan19.jpg"
     }
   ]
 }

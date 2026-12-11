@@ -1,538 +1,751 @@
 {
-  "updatedAt": "2026-12-11T10:28:27.282Z",
+  "updatedAt": "2026-12-11T10:37:03.577Z",
   "components": [
-    "TFT_Item_BFSword",
-    "TFT_Item_RecurveBow",
-    "TFT_Item_NeedlesslyLargeRod",
-    "TFT_Item_TearOfTheGoddess",
-    "TFT_Item_ChainVest",
-    "TFT_Item_NegatronCloak",
-    "TFT_Item_GiantsBelt",
-    "TFT_Item_SparringGloves",
-    "TFT_Item_Spatula"
+    "DA_Component_BFSword",
+    "DA_Component_RecurveBow",
+    "DA_Component_NeedlesslyLargeRod",
+    "DA_Component_TearOfTheGoddess",
+    "DA_Component_ChainVest",
+    "DA_Component_NegatronCloak",
+    "DA_Component_GiantsBelt",
+    "DA_Component_SparringGloves",
+    "DA_Component_Spatula"
   ],
   "items": [
     {
-      "id": "TFT_Item_BFSword",
-      "name": "暴風之劍",
-      "desc": "+10% 物理攻擊",
-      "icon": "/assets/items/TFT_Item_BFSword.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_RecurveBow",
-      "name": "反曲弓",
-      "desc": "+10% 攻速",
-      "icon": "/assets/items/TFT_Item_RecurveBow.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_NeedlesslyLargeRod",
-      "name": "巨型魔棒",
-      "desc": "+10 魔法攻擊",
-      "icon": "/assets/items/TFT_Item_NeedlesslyLargeRod.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_TearOfTheGoddess",
-      "name": "女神之淚",
-      "desc": "+1魔力回復",
-      "icon": "/assets/items/TFT_Item_TearOfTheGoddess.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_ChainVest",
-      "name": "鎖子甲",
-      "desc": "+20 物理防禦",
-      "icon": "/assets/items/TFT_Item_ChainVest.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_NegatronCloak",
-      "name": "負極斗篷",
-      "desc": "+20 魔法防禦",
-      "icon": "/assets/items/TFT_Item_NegatronCloak.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_GiantsBelt",
-      "name": "巨人腰帶",
-      "desc": "+150 生命",
-      "icon": "/assets/items/TFT_Item_GiantsBelt.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_SparringGloves",
-      "name": "格鬥手套",
-      "desc": "+20 暴擊率",
-      "icon": "/assets/items/TFT_Item_SparringGloves.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_Spatula",
-      "name": "鍋鏟",
-      "desc": "這東西一定有什麼用處……",
-      "icon": "/assets/items/TFT_Item_Spatula.png",
-      "composition": [],
-      "isComponent": true,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_RabadonsDeathcap",
-      "name": "死亡之帽",
-      "desc": "這頂小小的帽子能夠助你創造或毀滅世界。\n@TFTUnitProperty.:TFT_Augment_DeadlierCaps_TRAKey@",
-      "icon": "/assets/items/TFT_Item_RabadonsDeathcap.png",
-      "composition": [
-        "TFT_Item_NeedlesslyLargeRod",
-        "TFT_Item_NeedlesslyLargeRod"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_InfinityEdge",
-      "name": "無盡之刃",
-      "desc": "獲得精準。\n{{TFT_Keyword_Precision}}",
-      "icon": "/assets/items/TFT_Item_InfinityEdge.png",
-      "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_FrozenHeart",
-      "name": "保衛者之誓",
-      "desc": "戰鬥開始：獲得20魔力。\n生命降至40%時，獲得15魔力和等同於20%最大生命的護盾。",
-      "icon": "/assets/items/TFT_Item_FrozenHeart.png",
-      "composition": [
-        "TFT_Item_TearOfTheGoddess",
-        "TFT_Item_ChainVest"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_Redemption",
-      "name": "振奮盔甲",
-      "desc": "每秒回復2%已損失生命。",
-      "icon": "/assets/items/TFT_Item_Redemption.png",
-      "composition": [
-        "TFT_Item_TearOfTheGoddess",
-        "TFT_Item_GiantsBelt"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_ThiefsGloves",
-      "name": "竊賊手套",
-      "desc": "每個回合：裝備2件隨機道具。\n[需消耗3個裝備格。]\n@TFTUnitProperty.:TFT_BindOnEquipTRA@",
-      "icon": "/assets/items/TFT_Item_ThiefsGloves.png",
-      "composition": [
-        "TFT_Item_SparringGloves",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_GuinsoosRageblade",
-      "name": "鬼索的狂暴之刃",
-      "desc": "每秒增加7%可累加攻速。",
-      "icon": "/assets/items/TFT_Item_GuinsoosRageblade.png",
-      "composition": [
-        "TFT_Item_RecurveBow",
-        "TFT_Item_NeedlesslyLargeRod"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_IonicSpark",
-      "name": "離子星火",
-      "desc": "2格內的敵軍受到30%削抗。敵軍施放技能時，造成其消耗魔力150%的魔法傷害。\n削抗：降低魔防",
-      "icon": "/assets/items/TFT_Item_IonicSpark.png",
-      "composition": [
-        "TFT_Item_NeedlesslyLargeRod",
-        "TFT_Item_NegatronCloak"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_SteraksGage",
-      "name": "史特拉克手套",
-      "desc": "生命為60%時，獲得等同於40%裝備者最大生命的護盾。護盾會在4秒內快速衰減。",
-      "icon": "/assets/items/TFT_Item_SteraksGage.png",
-      "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_GiantsBelt"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_DragonsClaw",
-      "name": "龍之爪",
-      "desc": "增加6%最大生命。\n每2秒回復2.5%最大生命。",
-      "icon": "/assets/items/TFT_Item_DragonsClaw.png",
-      "composition": [
-        "TFT_Item_NegatronCloak",
-        "TFT_Item_NegatronCloak"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_PowerGauntlet",
-      "name": "打手連枷",
-      "desc": "暴擊賦予5%傷害增幅，持續5秒，最多疊加4層。",
-      "icon": "/assets/items/TFT_Item_PowerGauntlet.png",
-      "composition": [
-        "TFT_Item_GiantsBelt",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_GargoyleStoneplate",
-      "name": "石像鬼磐核",
-      "desc": "每有一位敵軍以裝備者為目標，便獲得10物理與10魔法防禦。",
-      "icon": "/assets/items/TFT_Item_GargoyleStoneplate.png",
-      "composition": [
-        "TFT_Item_ChainVest",
-        "TFT_Item_NegatronCloak"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_BrambleVest",
-      "name": "刺藤胸甲",
-      "desc": "增加6%最大生命。\n承受的普攻傷害降低5%。被普攻命中時，對所有鄰近敵軍造成100魔法傷害。\n冷卻時間：2秒",
-      "icon": "/assets/items/TFT_Item_BrambleVest.png",
-      "composition": [
-        "TFT_Item_ChainVest",
-        "TFT_Item_ChainVest"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_MadredsBloodrazor",
-      "name": "巨人殺手",
-      "desc": "目標為坦克時，獲得額外15%傷害增幅。",
-      "icon": "/assets/items/TFT_Item_MadredsBloodrazor.png",
-      "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_RecurveBow"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_RedBuff",
-      "name": "日炎斗篷",
-      "desc": "增加8%最大生命。\n每2秒，對2格內的敵軍造成1%燃燒與33%重創效果，持續10秒。\n燃燒：每秒對目標造成等同於其最大生命一定百分比的真實傷害\n重創：降低獲得的治療效果",
-      "icon": "/assets/items/TFT_Item_RedBuff.png",
-      "composition": [
-        "TFT_Item_ChainVest",
-        "TFT_Item_GiantsBelt"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_UnstableConcoction",
-      "name": "正義手套",
-      "desc": "獲得2項效果：15%物攻與15%魔攻。12%全能吸血。\n生命在50%以上時，物攻及魔攻的加成翻倍；生命低於50%時，全能吸血的效果翻倍。",
-      "icon": "/assets/items/TFT_Item_UnstableConcoction.png",
-      "composition": [
-        "TFT_Item_TearOfTheGoddess",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_GuardianAngel",
-      "name": "夜色緣界",
-      "desc": "生命降至60%時，短暫進入無法被指定狀態，移除負面效果，並回復20%已損失生命。",
-      "icon": "/assets/items/TFT_Item_GuardianAngel.png",
-      "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_ChainVest"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_TitansResolve",
-      "name": "泰坦的決意",
-      "desc": "普攻或承受傷害時，獲得2%物攻與2%魔攻，最多累加25層。\n滿層時，獲得10%傷害增幅，並免疫控場效果。",
-      "icon": "/assets/items/TFT_Item_TitansResolve.png",
-      "composition": [
-        "TFT_Item_ChainVest",
-        "TFT_Item_RecurveBow"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_RunaansHurricane",
-      "name": "海妖之怒",
-      "desc": "普攻可增加3.5%可累加的物攻，最多累加15層；達到15層時，增加15%攻速。",
-      "icon": "/assets/items/TFT_Item_RunaansHurricane.png",
-      "composition": [
-        "TFT_Item_NegatronCloak",
-        "TFT_Item_RecurveBow"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_Bloodthirster",
-      "name": "嗜血者",
-      "desc": "每場戰鬥一次：生命掉到40%時，獲得等同於25%最大生命的護盾，最多持續5秒。",
-      "icon": "/assets/items/TFT_Item_Bloodthirster.png",
-      "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_NegatronCloak"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_ArchangelsStaff",
-      "name": "大天使之杖",
-      "desc": "戰鬥開始時：戰鬥中每5秒獲得20%魔攻。",
-      "icon": "/assets/items/TFT_Item_ArchangelsStaff.png",
-      "composition": [
-        "TFT_Item_NeedlesslyLargeRod",
-        "TFT_Item_TearOfTheGoddess"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_SpearOfShojin",
-      "name": "精進之矛",
-      "desc": "物理攻擊賦予5額外魔力。",
-      "icon": "/assets/items/TFT_Item_SpearOfShojin.png",
-      "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_TearOfTheGoddess"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_SpectralGauntlet",
-      "name": "均等法衣",
-      "desc": "在2格內的敵軍受到30%破甲。戰鬥開始後15秒內，增加15物理防禦與魔法防禦。\n破甲：降低物理防禦",
-      "icon": "/assets/items/TFT_Item_SpectralGauntlet.png",
-      "composition": [
-        "TFT_Item_NegatronCloak",
-        "TFT_Item_GiantsBelt"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_Leviathan",
-      "name": "納什之牙",
-      "desc": "普攻賦予2額外魔力；暴擊則提升至4額外魔力。",
-      "icon": "/assets/items/TFT_Item_Leviathan.png",
-      "composition": [
-        "TFT_Item_RecurveBow",
-        "TFT_Item_GiantsBelt"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_Morellonomicon",
-      "name": "黑魔禁書",
-      "desc": "普攻和技能對敵軍造成1%燃燒及33%重創，持續10秒。\n燃燒：每秒對目標造成等同於其最大生命一定百分比的真實傷害\n重創：降低獲得的治療效果",
-      "icon": "/assets/items/TFT_Item_Morellonomicon.png",
-      "composition": [
-        "TFT_Item_NeedlesslyLargeRod",
-        "TFT_Item_GiantsBelt"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_RapidFireCannon",
-      "name": "紅Buff",
-      "desc": "普攻與技能會對敵軍造成1%燃燒與33%重創，持續5秒。\n燃燒：每秒造成目標一定比例最大生命的真實傷害\n重創：降低獲得的治療效果",
-      "icon": "/assets/items/TFT_Item_RapidFireCannon.png",
-      "composition": [
-        "TFT_Item_RecurveBow",
-        "TFT_Item_RecurveBow"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_Crownguard",
-      "name": "皇冠守衛",
-      "desc": "戰鬥開始時：獲得等同於25%最大生命的護盾，持續8秒。\n護盾消失時，增加25%魔攻。",
-      "icon": "/assets/items/TFT_Item_Crownguard.png",
-      "composition": [
-        "TFT_Item_NeedlesslyLargeRod",
-        "TFT_Item_ChainVest"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_AdaptiveHelm",
+      "id": "DA_AdaptiveHelm",
       "name": "適性神盔",
-      "desc": "從所有來源獲得額外15%魔力。裝備者根據自身職業獲得額外加成：\n坦克和鬥士：獲得30雙防。\n其他職業：增加10%物攻和魔攻。",
-      "icon": "/assets/items/TFT_Item_AdaptiveHelm.png",
+      "desc": "從所有來源獲得額外15%魔力。裝備者根據自身定位獲得額外加成：\n\n坦克和鬥士：增加30雙防。\n\n其他定位：增加10%雙攻。\n20 魔抗 3",
+      "icon": "/assets/items/DA_AdaptiveHelm.png",
       "composition": [
-        "TFT_Item_NegatronCloak",
-        "TFT_Item_TearOfTheGoddess"
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_NegatronCloak"
       ],
       "isComponent": false,
       "isEmblem": false
     },
     {
-      "id": "TFT_Item_BlueBuff",
-      "name": "藍Buff",
-      "desc": "來自所有來源的物攻和魔攻增加10%。",
-      "icon": "/assets/items/TFT_Item_BlueBuff.png",
+      "id": "DA_Arcanist19_Emblem",
+      "name": "奧術大師徽章",
+      "desc": "裝備者獲得奧術大師特性。\n\n每次擊殺獲得10魔力。\n25% 魔攻",
+      "icon": "/assets/items/DA_Arcanist19_Emblem.svg",
       "composition": [
-        "TFT_Item_TearOfTheGoddess",
-        "TFT_Item_TearOfTheGoddess"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_LastWhisper",
-      "name": "最後耳語",
-      "desc": "普攻和技能傷害對目標造成30%破甲，持續3秒。此效果無法累加。\n破甲：降低物防",
-      "icon": "/assets/items/TFT_Item_LastWhisper.png",
-      "composition": [
-        "TFT_Item_RecurveBow",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_JeweledGauntlet",
-      "name": "寶石手套",
-      "desc": "獲得精準。\n{{TFT_Keyword_Precision}}",
-      "icon": "/assets/items/TFT_Item_JeweledGauntlet.png",
-      "composition": [
-        "TFT_Item_NeedlesslyLargeRod",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_NightHarvester",
-      "name": "堅定之心",
-      "desc": "獲得5%續戰力。生命高於50%時，改為獲得15%續戰力。\n@TFTUnitProperty.:TFT_Augment_WarmogsBuckle_TRAKey@",
-      "icon": "/assets/items/TFT_Item_NightHarvester.png",
-      "composition": [
-        "TFT_Item_ChainVest",
-        "TFT_Item_SparringGloves"
-      ],
-      "isComponent": false,
-      "isEmblem": false
-    },
-    {
-      "id": "TFT_Item_ForceOfNature",
-      "name": "棋手皇冠",
-      "desc": "我方最大隊伍規模+1。\n贏得戰鬥時有10%機率掉落1金錢。\n「……英雄之心……」",
-      "icon": "/assets/items/TFT_Item_ForceOfNature.png",
-      "composition": [
-        "TFT_Item_Spatula",
-        "TFT_Item_Spatula"
+        "DA_Component_FryingPan",
+        "DA_Component_NeedlesslyLargeRod"
       ],
       "isComponent": false,
       "isEmblem": true
     },
     {
-      "id": "TFT_Item_Quicksilver",
-      "name": "水銀兜帽",
-      "desc": "戰鬥開始：免疫控場效果，持續18秒。\n每秒增加3%可累加攻速。",
-      "icon": "/assets/items/TFT_Item_Quicksilver.png",
+      "id": "DA_ArchangelsStaff",
+      "name": "大天使之杖",
+      "desc": "戰鬥中每5秒獲得20%魔攻。\n30% 魔攻 1",
+      "icon": "/assets/items/DA_ArchangelsStaff.png",
       "composition": [
-        "TFT_Item_SparringGloves",
-        "TFT_Item_NegatronCloak"
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_TearOfTheGoddess"
       ],
       "isComponent": false,
       "isEmblem": false
     },
     {
-      "id": "TFT_Item_Deathblade",
+      "id": "DA_Bloodthirster",
+      "name": "嗜血者",
+      "desc": "每場戰鬥一次：生命掉到60%時，獲得25%最大生命的護盾。此效果觸發後，獲得15%全能吸血，持續到戰鬥結束。\n15% 攻擊力 15% 魔攻 20 魔抗 20% 全能吸血",
+      "icon": "/assets/items/DA_Bloodthirster.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_NegatronCloak"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_BlueBuff",
+      "name": "藍Buff",
+      "desc": "戰鬥開始：獲得10魔力。\n15% 攻擊力 15% 魔攻 6",
+      "icon": "/assets/items/DA_BlueBuff.png",
+      "composition": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "保鑣徽章",
+      "desc": "裝備者獲得保鑣特性。\n\n獲得相當於總物防20%的物攻，以及相當於總魔防20%的魔攻。\n30 護甲 30 魔抗",
+      "icon": "/assets/items/DA_Bodyguard19_Emblem.svg",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_ChainVest"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_BrambleVest",
+      "name": "刺藤胸甲",
+      "desc": "增加6%最大生命。\n\n承受的普攻傷害降低5%。被普攻命中時，對所有鄰近敵軍造成100 魔法傷害。\n\n冷卻時間：2 秒\n50 護甲",
+      "icon": "/assets/items/DA_BrambleVest.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_ChainVest"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_BFSword",
+      "name": "暴風之劍",
+      "desc": "攻擊力+10%物攻\n10% 攻擊力",
+      "icon": "/assets/items/DA_Component_BFSword.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_ChainVest",
+      "name": "鎖子甲",
+      "desc": "護甲 +20物防\n20 護甲",
+      "icon": "/assets/items/DA_Component_ChainVest.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_FryingPan",
+      "name": "平底鍋",
+      "desc": "……不然它為什麼會在這裡？",
+      "icon": "/assets/items/DA_Component_FryingPan.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_GiantsBelt",
+      "name": "巨人腰帶",
+      "desc": "生命 +150生命\n150 生命",
+      "icon": "/assets/items/DA_Component_GiantsBelt.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "巨型魔棒",
+      "desc": "魔攻 +10%魔攻\n10% 魔攻",
+      "icon": "/assets/items/DA_Component_NeedlesslyLargeRod.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_NegatronCloak",
+      "name": "負極斗篷",
+      "desc": "魔抗 +20魔防\n20 魔抗",
+      "icon": "/assets/items/DA_Component_NegatronCloak.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_RecurveBow",
+      "name": "反曲弓",
+      "desc": "攻速 +10%攻速\n10% 攻速",
+      "icon": "/assets/items/DA_Component_RecurveBow.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_SparringGloves",
+      "name": "格鬥手套",
+      "desc": "暴擊率+20%暴擊率\n20% 暴擊率",
+      "icon": "/assets/items/DA_Component_SparringGloves.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_Spatula",
+      "name": "鍋鏟",
+      "desc": "這東西一定有什麼用處……",
+      "icon": "/assets/items/DA_Component_Spatula.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神之淚",
+      "desc": "+1魔力回復\n1",
+      "icon": "/assets/items/DA_Component_TearOfTheGoddess.png",
+      "composition": [],
+      "isComponent": true,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Crownguard",
+      "name": "皇冠守衛",
+      "desc": "戰鬥開始：獲得一個相當於20%最大生命的護盾，持續8秒。\n\n裝備者受到的所有治療和護盾效果提升25%。\n100 生命 10% 魔攻 20 護甲",
+      "icon": "/assets/items/DA_Crownguard.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_ChainVest"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Deathblade",
       "name": "死神之刃",
-      "desc": "持有者將擁有永恆的安寧——敵對者也是。\n@TFTUnitProperty.:TFT_Augment_TragicalBlade_TRAKey@",
-      "icon": "/assets/items/TFT_Item_Deathblade.png",
+      "desc": "從所有來源額外獲得15%物攻。?\n60% 攻擊力",
+      "icon": "/assets/items/DA_Deathblade.png",
       "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_BFSword"
+        "DA_Component_BFSword",
+        "DA_Component_BFSword"
       ],
       "isComponent": false,
       "isEmblem": false
     },
     {
-      "id": "TFT_Item_WarmogsArmor",
-      "name": "好戰者鎧甲",
-      "desc": "增加18%最大生命。",
-      "icon": "/assets/items/TFT_Item_WarmogsArmor.png",
+      "id": "DA_DemonVision19_Emblem",
+      "name": "搖滾徽章",
+      "desc": "裝備者獲得搖滾樂特性。\n250 生命 15% 攻速 20% 暴擊率",
+      "icon": "/assets/items/DA_DemonVision19_Emblem.svg",
       "composition": [
-        "TFT_Item_GiantsBelt",
-        "TFT_Item_GiantsBelt"
+        "DA_Component_Spatula",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_DragonsClaw",
+      "name": "龍之爪",
+      "desc": "增加6%最大生命。每2秒回復2.5%最大生命。\n60 魔抗",
+      "icon": "/assets/items/DA_DragonsClaw.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_NegatronCloak"
       ],
       "isComponent": false,
       "isEmblem": false
     },
     {
-      "id": "TFT_Item_StatikkShiv",
-      "name": "虛空之杖",
-      "desc": "普攻和技能傷害對目標造成30%削抗，持續5秒。此效果無法累加。\n削抗：降低魔防",
-      "icon": "/assets/items/TFT_Item_StatikkShiv.png",
+      "id": "DA_EdgeOfNight",
+      "name": "夜色緣界",
+      "desc": "生命降至40%時，短暫進入無法被指定狀態，移除負面效果，並回復15%已損失生命。\n10% 攻擊力 10% 魔攻 20 護甲 15% 攻速",
+      "icon": "/assets/items/DA_EdgeOfNight.png",
       "composition": [
-        "TFT_Item_RecurveBow",
-        "TFT_Item_TearOfTheGoddess"
+        "DA_Component_BFSword",
+        "DA_Component_ChainVest"
       ],
       "isComponent": false,
       "isEmblem": false
     },
     {
-      "id": "TFT_Item_HextechGunblade",
+      "id": "DA_Evenshroud",
+      "name": "均等法衣",
+      "desc": "2格內的敵軍受到30%破甲。戰鬥開始後15秒內，增加15雙防。\n\n破甲：降低物防\n20 魔抗 250 生命",
+      "icon": "/assets/items/DA_Evenshroud.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_GiantsBelt"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Frontman19_Emblem",
+      "name": "主唱徽章",
+      "desc": "裝備者獲得主唱特性。\n\n每5秒，下一次普攻造成裝備者最大生命12%的魔法傷害。\n200 生命",
+      "icon": "/assets/items/DA_Frontman19_Emblem.svg",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_GiantsBelt"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_GargoyleStoneplate",
+      "name": "石像鬼磐核",
+      "desc": "每有一位敵軍以裝備者為目標，便獲得10物理與10魔法防禦。\n100 生命 25 護甲 25 魔抗",
+      "icon": "/assets/items/DA_GargoyleStoneplate.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_NegatronCloak"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_GiantSlayer",
+      "name": "巨人殺手",
+      "desc": "目標為坦克時，額外獲得15%傷害增幅。\n15% 攻擊力 15% 魔攻 15% 攻速 15% 傷害增幅",
+      "icon": "/assets/items/DA_GiantSlayer.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_BFSword"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_GuinsoosRageblade",
+      "name": "鬼索的狂暴之刃",
+      "desc": "每秒增加7%可累加攻速。\n10% 魔攻 10% 攻速",
+      "icon": "/assets/items/DA_GuinsoosRageblade.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_HandOfJustice",
+      "name": "正義手套",
+      "desc": "獲得2項效果：\n• 18%物攻與18%魔攻。\n• 12%全能吸血。\n\n生命在50%以上時，雙攻加成翻倍。生命低於50%時，全能吸血的效果翻倍。\n20% 暴擊率 1",
+      "icon": "/assets/items/DA_HandOfJustice.png",
+      "composition": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "心鋼之聲徽章",
+      "desc": "裝備者獲得心鋼之聲特性。\n\n偏好效果：獲得每個心鋼之聲加成的125%。\n20 護甲 20 魔抗 15% 攻擊力 15% 魔攻",
+      "icon": "/assets/items/DA_Heartsteel19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_ChainVest"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_HextechGunblade",
       "name": "海克斯科技槍刃",
-      "desc": "治療生命比例最低的友軍，治療量等同於20%傷害量。\n友軍治療量：@TFTUnitProperty.item:TFT_Tracker_Value1@",
-      "icon": "/assets/items/TFT_Item_HextechGunblade.png",
+      "desc": "治療生命比例最低的友軍，治療量等同於20%傷害量。\n\n友軍治療量：?\n20% 攻擊力 20% 魔攻 15% 全能吸血 1",
+      "icon": "/assets/items/DA_HextechGunblade.png",
       "composition": [
-        "TFT_Item_BFSword",
-        "TFT_Item_NeedlesslyLargeRod"
+        "DA_Component_BFSword",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Hitmaker19_Emblem",
+      "name": "金曲製造機徽章",
+      "desc": "裝備者獲得金曲製造機特性。\n\n成為額外的潮流射手。\n25% 攻擊力",
+      "icon": "/assets/items/DA_Hitmaker19_Emblem.svg",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_BFSword"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_IllBeats19_Emblem",
+      "name": "ILLBEATS徽章",
+      "desc": "裝備者獲得IllBeats特性。\n300 生命 20% 攻速",
+      "icon": "/assets/items/DA_IllBeats19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_GiantsBelt"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_InfinityEdge",
+      "name": "無盡之刃",
+      "desc": "獲得精準。\n\n精準：技能傷害可以暴擊。額外精準會賦予10%暴擊傷害。\n35% 攻擊力 35% 暴擊率",
+      "icon": "/assets/items/DA_InfinityEdge.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_IonicSpark",
+      "name": "離子星火",
+      "desc": "2格內的敵軍受到30%削抗。每當敵軍施放技能，造成等同於150%其消耗魔力的魔法傷害。\n\n削抗：減少魔法防禦\n350 生命 15% 魔攻 35 魔抗",
+      "icon": "/assets/items/DA_IonicSpark.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_NegatronCloak"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_IonicSpark19_Emblem",
+      "name": "Ionic Spark徽章",
+      "desc": "裝備者獲得Ionic Spark特性。\n20 護甲 20 魔抗 20% 攻速",
+      "icon": "/assets/items/DA_IonicSpark19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_NegatronCloak"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_JeweledGauntlet",
+      "name": "寶石手套",
+      "desc": "獲得精準。\n\n精準：技能傷害可以暴擊。額外精準會賦予10%暴擊傷害。\n35% 魔攻 35% 暴擊率",
+      "icon": "/assets/items/DA_JeweledGauntlet.png",
+      "composition": [
+        "DA_Component_SparringGloves",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DA徽章",
+      "desc": "裝備者獲得K/DA特性。\n100 生命 10% 攻擊力 10% 魔攻",
+      "icon": "/assets/items/DA_KDA19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_KrakensFury",
+      "name": "海妖之怒",
+      "desc": "普攻可增加3.5%可累加的物攻，最多累加15層；15次普攻後，增加15%攻速。\n10% 攻擊力 20 魔抗 10% 攻速",
+      "icon": "/assets/items/DA_KrakensFury.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_NegatronCloak"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_LastWhisper",
+      "name": "最後耳語",
+      "desc": "普攻和技能傷害會對目標造成30%破甲，持續3秒。此效果無法累加。\n\n破甲：降低物防\n15% 攻擊力 20% 攻速 20% 暴擊率",
+      "icon": "/assets/items/DA_LastWhisper.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Morellonomicon",
+      "name": "黑魔禁書",
+      "desc": "普攻與技能會對敵軍造成1%燃燒與33%重創，持續10秒。\n\n燃燒：每秒造成目標一定比例最大生命的真實傷害。\n重創：降低獲得的治療效果。\n150 生命 20% 魔攻 1",
+      "icon": "/assets/items/DA_Morellonomicon.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Mosher19_Emblem",
+      "name": "殺戮者徽章",
+      "desc": "裝備者獲得「殺戮者」特性。\n\n根據敵軍損失的生命，對他們造成最多40%額外傷害。\n20 護甲 20 魔抗 15% 攻速",
+      "icon": "/assets/items/DA_Mosher19_Emblem.svg",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_NegatronCloak"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_NashorsTooth",
+      "name": "納什之牙",
+      "desc": "普攻賦予2額外魔力；暴擊則提升至4額外魔力。\n150 生命 15% 魔攻 10% 攻速 20% 暴擊率",
+      "icon": "/assets/items/DA_NashorsTooth.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_GiantsBelt"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Oceansong19_Emblem",
+      "name": "海灘流行樂徽章",
+      "desc": "裝備者獲得海灘流行樂特性。\n250 生命 2",
+      "icon": "/assets/items/DA_Oceansong19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_Pentakill19_Emblem",
+      "name": "殺五社徽章",
+      "desc": "裝備者獲得殺五社特性。\n250 生命 15% 攻擊力 15% 魔攻",
+      "icon": "/assets/items/DA_Pentakill19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_BFSword"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_ProtectorsVow",
+      "name": "保衛者之誓",
+      "desc": "戰鬥開始：獲得20魔力。\n\n生命降至40%時，獲得15魔力和20%最大生命的護盾。\n25 護甲 25 魔抗 1",
+      "icon": "/assets/items/DA_ProtectorsVow.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Quicksilver",
+      "name": "水銀兜帽",
+      "desc": "戰鬥開始18秒內處於無人能擋狀態。\n\n每秒獲得3%可累加攻速。\n20 魔抗 15% 攻速 20% 暴擊率",
+      "icon": "/assets/items/DA_Quicksilver.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_RabadonsDeathcap",
+      "name": "死亡之帽",
+      "desc": "所有來源的魔攻增加15%。?\n60% 魔攻",
+      "icon": "/assets/items/DA_RabadonsDeathcap.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_NeedlesslyLargeRod"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_RedBuff",
+      "name": "紅Buff",
+      "desc": "普攻與技能會對敵軍造成1%燃燒與33%重創，持續5秒。\n\n燃燒：每秒造成目標一定比例最大生命的真實傷害。\n重創：降低獲得的治療效果。\n45% 攻速 3% 傷害增幅",
+      "icon": "/assets/items/DA_RedBuff.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_RecurveBow"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Renegade19_Emblem",
+      "name": "叛徒徽章",
+      "desc": "裝備者獲得叛徒特性。\n\n暴擊有50%機率造成40%額外暴擊傷害。\n20% 暴擊率",
+      "icon": "/assets/items/DA_Renegade19_Emblem.svg",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_SpearOfShojin",
+      "name": "精進之矛",
+      "desc": "物理攻擊賦予5額外魔力。\n15% 攻擊力 15% 魔攻 1",
+      "icon": "/assets/items/DA_SpearOfShojin.png",
+      "composition": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_BFSword"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_SpiritVisage",
+      "name": "振奮盔甲",
+      "desc": "每秒回復2%已損失生命。\n300 生命 10% 傷害減免 2",
+      "icon": "/assets/items/DA_SpiritVisage.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_SteadfastHeart",
+      "name": "堅定之心",
+      "desc": "增加5%續戰力。生命高於50%時，改為增加15%續戰力。?\n250 生命 20 護甲 20% 暴擊率",
+      "icon": "/assets/items/DA_SteadfastHeart.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_SteraksGage",
+      "name": "史特拉克手套",
+      "desc": "生命降至40%時，獲得等同於裝備者40%最大生命的護盾。護盾會在4秒內快速衰減。\n300 生命 45% 攻擊力",
+      "icon": "/assets/items/DA_SteraksGage.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_GiantsBelt"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_StrikersFlail",
+      "name": "打手連枷",
+      "desc": "暴擊賦予5%傷害增幅，持續5秒，最多累加4層。\n150 生命 10% 攻速 20% 暴擊率 10% 傷害增幅",
+      "icon": "/assets/items/DA_StrikersFlail.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_SunfireCape",
+      "name": "日炎斗篷",
+      "desc": "增加8%最大生命。\n\n每2秒，對2格內的敵軍造成1%燃燒與33%重創效果，持續10秒。\n\n燃燒：每秒造成目標一定比例最大生命的真實傷害。\n重創：降低獲得的治療效果\n150 生命 20 護甲",
+      "icon": "/assets/items/DA_SunfireCape.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_GiantsBelt"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Swiftstriker19_Emblem",
+      "name": "迅捷先鋒徽章",
+      "desc": "裝備者獲得迅捷先鋒特性。\n\n普攻會造成?額外真實傷害。\n\n傷害量隨階段提升。\n20% 攻速",
+      "icon": "/assets/items/DA_Swiftstriker19_Emblem.svg",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_RecurveBow"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_TacticiansCape",
+      "name": "聯盟棋手披風",
+      "desc": "我方最大隊伍規模+1。\n\n戰鬥開始10秒後有10%機率掉落1金錢。\n\n……以及一點運氣。",
+      "icon": "/assets/items/DA_TacticiansCape.png",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_FryingPan"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_TacticiansCrown",
+      "name": "棋手皇冠",
+      "desc": "我方最大隊伍規模+1。\n\n贏得戰鬥時有10%機率掉落1金錢。\n\n……英雄之心……",
+      "icon": "/assets/items/DA_TacticiansCrown.png",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_Spatula"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_TacticiansShield",
+      "name": "棋手之盾",
+      "desc": "我方最大隊伍規模+1。\n\n裝備者死亡時，有10%機率掉落1金錢。\n\n充滿著賢者的智慧……",
+      "icon": "/assets/items/DA_TacticiansShield.png",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_FryingPan"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_ThiefsGloves",
+      "name": "竊賊手套",
+      "desc": "每個回合：裝備2件隨機道具。\n\n[需消耗3個裝備格]\n150 生命 20% 暴擊率",
+      "icon": "/assets/items/DA_ThiefsGloves.png",
+      "composition": [
+        "DA_Component_SparringGloves",
+        "DA_Component_SparringGloves"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_TitansResolve",
+      "name": "泰坦的決意",
+      "desc": "普攻或受到傷害時，獲得2%物攻、魔攻，最多累加25層。\n\n滿層時，獲得15%最大生命並進入無人能擋狀態。\n20 護甲 10% 攻速",
+      "icon": "/assets/items/DA_TitansResolve.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_ChainVest"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_Virtuosos19_Emblem",
+      "name": "古典樂徽章",
+      "desc": "裝備者獲得古典樂特性。被其技能命中的敵軍會被迷倒，持續3秒。\n\n被迷倒的敵軍會賦予古典樂英雄加成效果。\n20 護甲 20 魔抗 20% 攻速",
+      "icon": "/assets/items/DA_Virtuosos19_Emblem.svg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_RecurveBow"
+      ],
+      "isComponent": false,
+      "isEmblem": true
+    },
+    {
+      "id": "DA_VoidStaff",
+      "name": "虛空之杖",
+      "desc": "普攻和技能傷害會對目標造成30%削抗，持續5秒。此效果無法累加。\n\n削抗：降低魔防\n35% 魔攻 15% 攻速 1",
+      "icon": "/assets/items/DA_VoidStaff.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_TearOfTheGoddess"
+      ],
+      "isComponent": false,
+      "isEmblem": false
+    },
+    {
+      "id": "DA_WarmogsArmor",
+      "name": "好戰者鎧甲",
+      "desc": "增加18%最大生命。\n500 生命",
+      "icon": "/assets/items/DA_WarmogsArmor.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_GiantsBelt"
       ],
       "isComponent": false,
       "isEmblem": false
