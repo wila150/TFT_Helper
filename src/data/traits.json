@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:35:07.755Z",
+  "updatedAt": "2026-12-12T04:47:33.000Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -1004,13 +1004,6 @@
       "levels": []
     },
     {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_TrueDamage19",
       "name": "True Damage",
       "desc": "在A面，贏得玩家戰鬥可獲得閃光。在B面，輸了也能獲得閃光。\n\n每 4 回合，你可以選擇將閃光兌換成獎勵，或是繼續累積。",
@@ -1029,78 +1022,30 @@
       ]
     },
     {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "id": "DA_Renegade19",
+      "name": "叛徒",
+      "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
+      "icon": "/assets/traits/DA_Renegade19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 10分貝"
+          "desc": "(2) 15% 暴擊率，12% 暴擊傷害"
         },
         {
           "count": 3,
           "style": 3,
-          "desc": "(3) 16分貝"
+          "desc": "(3) 20% 暴擊率，16% 暴擊傷害"
         },
         {
           "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音效果提高50%。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
           "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的33%"
+          "desc": "(4) 25% 暴擊率、20% 暴擊傷害"
         },
         {
-          "count": 4,
+          "count": 5,
           "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的33%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音效果提高50%。"
+          "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
         }
       ]
     },
@@ -1148,112 +1093,6 @@
       ]
     },
     {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的33%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的33%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Renegade19",
-      "name": "叛徒",
-      "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
-      "icon": "/assets/traits/DA_Renegade19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 15% 暴擊率，12% 暴擊傷害"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 20% 暴擊率，16% 暴擊傷害"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 25% 暴擊率、20% 暴擊傷害"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_IonicSpark19",
-      "name": "Ionic Spark",
-      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
-      "icon": "/assets/traits/DA_IonicSpark19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
-        },
-        {
-          "count": 10,
-          "style": 6,
-          "desc": "(10)粉絲衝上舞台！"
-        }
-      ]
-    },
-    {
-      "id": "DA_EDM19",
-      "name": "電子舞曲",
-      "desc": "",
-      "icon": "/assets/traits/DA_EDM19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 5,
-          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
-        }
-      ]
-    },
-    {
       "id": "DA_Renegade19",
       "name": "叛徒",
       "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
@@ -1296,6 +1135,125 @@
           "count": 5,
           "style": 5,
           "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音效果提高50%。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的33%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的33%"
+        }
+      ]
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音效果提高50%。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的33%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的33%"
+        }
+      ]
+    },
+    {
+      "id": "DA_EDM19",
+      "name": "電子舞曲",
+      "desc": "",
+      "icon": "/assets/traits/DA_EDM19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
         }
       ]
     },
@@ -1356,6 +1314,34 @@
       ]
     },
     {
+      "id": "DA_IonicSpark19",
+      "name": "Ionic Spark",
+      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
+      "icon": "/assets/traits/DA_IonicSpark19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
+        },
+        {
+          "count": 10,
+          "style": 6,
+          "desc": "(10)粉絲衝上舞台！"
+        }
+      ]
+    },
+    {
       "id": "DA_Alistar19_UniqueTrait",
       "name": "鄉村音樂",
       "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
@@ -1367,6 +1353,20 @@
       "name": "鄉村音樂",
       "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
       "icon": "/assets/traits/DA_Alistar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1458,6 +1458,20 @@
       "levels": []
     },
     {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Zeri19_UniqueTrait",
       "name": "哥特",
       "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
@@ -1483,20 +1497,6 @@
       "name": "哥特",
       "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
       "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
       "levels": []
     },
     {
