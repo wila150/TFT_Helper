@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:04:46.839Z",
+  "updatedAt": "2026-12-12T15:25:57.318Z",
   "source": "opgg",
   "patch": "19.1c",
   "comps": [
@@ -9,7 +9,7 @@
       "tier": "A",
       "avgPlacement": 4.13,
       "top4Rate": 0.5876,
-      "winRate": 0.0973,
+      "winRate": 0.0972,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -93,6 +93,128 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 522,
+          "top4Rate": 0.487
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lulu19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 949,
+          "top4Rate": 0.515
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lulu19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Zac19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 773,
+          "top4Rate": 0.51
+        }
       ]
     },
     {
@@ -100,7 +222,7 @@
       "name": "古典樂 燼",
       "tier": "S",
       "avgPlacement": 4.25,
-      "top4Rate": 0.5443,
+      "top4Rate": 0.5444,
       "winRate": 0.1464,
       "level": 9,
       "isReroll": false,
@@ -195,6 +317,128 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Katarina19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_RenataGlasc19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 1861,
+          "top4Rate": 0.418
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Katarina19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_RenataGlasc19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 1150,
+          "top4Rate": 0.567
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_RenataGlasc19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Thresh19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 824,
+          "top4Rate": 0.364
+        }
       ]
     },
     {
@@ -203,7 +447,7 @@
       "tier": "A",
       "avgPlacement": 4.26,
       "top4Rate": 0.556,
-      "winRate": 0.093,
+      "winRate": 0.0929,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -295,6 +539,128 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 662,
+          "top4Rate": 0.625
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Camille19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 176,
+          "top4Rate": 0.608
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayle19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Mel19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Yorick19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 129,
+          "top4Rate": 0.574
+        }
       ]
     },
     {
@@ -302,8 +668,8 @@
       "name": "超流行 希格斯",
       "tier": "S",
       "avgPlacement": 4.33,
-      "top4Rate": 0.52,
-      "winRate": 0.1852,
+      "top4Rate": 0.5201,
+      "winRate": 0.1851,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -387,6 +753,122 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kobuko19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lulu19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 1777,
+          "top4Rate": 0.249
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kobuko19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lulu19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Tristana19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 3828,
+          "top4Rate": 0.283
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kobuko19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lulu19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Tristana19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Teemo19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 3877,
+          "top4Rate": 0.545
+        }
       ]
     },
     {
@@ -394,8 +876,8 @@
       "name": "心鋼之聲 賽特",
       "tier": "B",
       "avgPlacement": 4.33,
-      "top4Rate": 0.5352,
-      "winRate": 0.0948,
+      "top4Rate": 0.5351,
+      "winRate": 0.0951,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -479,6 +961,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 25,
+          "top4Rate": 0.44
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 1,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 93,
+          "top4Rate": 0.548
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Alune19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Yone19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 26,
+          "top4Rate": 0.308
+        }
       ]
     },
     {
@@ -486,8 +1090,8 @@
       "name": "迅捷先鋒 雷尼克頓",
       "tier": "C",
       "avgPlacement": 4.35,
-      "top4Rate": 0.5465,
-      "winRate": 0.0543,
+      "top4Rate": 0.5463,
+      "winRate": 0.0542,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -571,173 +1175,127 @@
           "star": 2,
           "role": null
         }
-      ]
-    },
-    {
-      "id": "b5b937b4790ea707493a42a612d7f09a",
-      "name": "殺戮者 維爾戈",
-      "tier": "A",
-      "avgPlacement": 4.36,
-      "top4Rate": 0.5202,
-      "winRate": 0.1171,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
+      ],
+      "stages": [
         {
-          "id": "DA_Viego19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_HandOfJustice",
-            "DA_EdgeOfNight"
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Sett19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            }
           ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
+          "games": 33,
+          "top4Rate": 0.485
         },
         {
-          "id": "DA_Briar19",
-          "items": [
-            "DA_TitansResolve",
-            "DA_SteraksGage",
-            "DA_Bloodthirster"
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
           ],
-          "row": 3,
-          "col": 5,
-          "star": 3,
-          "role": null
+          "games": 30,
+          "top4Rate": 0.7
         },
         {
-          "id": "DA_Amumu19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_Crownguard",
-            "DA_SpiritVisage"
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
           ],
-          "row": 0,
-          "col": 3,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Yasuo19",
-          "items": [
-            "DA_HandOfJustice",
-            "DA_Bloodthirster",
-            "DA_SteraksGage"
-          ],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Yone19",
-          "items": [],
-          "row": 3,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Camille19",
-          "items": [],
-          "row": 3,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Kayn19",
-          "items": [],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
-        }
-      ]
-    },
-    {
-      "id": "38302bd04ae7d7f066f08d26c07dfd62",
-      "name": "重裝戰士 達瑞文/凱莎",
-      "tier": "A",
-      "avgPlacement": 4.36,
-      "top4Rate": 0.5211,
-      "winRate": 0.1395,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
-        {
-          "id": "DA_Draven19",
-          "items": [
-            "DA_InfinityEdge",
-            "DA_SpearOfShojin",
-            "DA_StrikersFlail"
-          ],
-          "row": 3,
-          "col": 0,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Kaisa19",
-          "items": [
-            "DA_GuinsoosRageblade",
-            "DA_KrakensFury",
-            "DA_LastWhisper"
-          ],
-          "row": 3,
-          "col": 1,
-          "star": 3,
-          "role": "carry"
-        },
-        {
-          "id": "DA_Braum19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 3,
-          "star": 3,
-          "role": "tank"
-        },
-        {
-          "id": "DA_Yorick19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_SunfireCape"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gragas19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Gnar19",
-          "items": [],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Olaf19",
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "star": 2,
-          "role": null
+          "games": 214,
+          "top4Rate": 0.453
         }
       ]
     },
@@ -745,9 +1303,9 @@
       "id": "c387c44930c6586cd02366c296a9a43c",
       "name": "保鑣 賈克斯",
       "tier": "S",
-      "avgPlacement": 4.37,
-      "top4Rate": 0.5138,
-      "winRate": 0.1812,
+      "avgPlacement": 4.36,
+      "top4Rate": 0.5141,
+      "winRate": 0.1815,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -827,6 +1385,534 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 1583,
+          "top4Rate": 0.44
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 3784,
+          "top4Rate": 0.512
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 3178,
+          "top4Rate": 0.671
+        }
+      ]
+    },
+    {
+      "id": "b5b937b4790ea707493a42a612d7f09a",
+      "name": "殺戮者 維爾戈",
+      "tier": "A",
+      "avgPlacement": 4.36,
+      "top4Rate": 0.5203,
+      "winRate": 0.1169,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Viego19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_HandOfJustice",
+            "DA_EdgeOfNight"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Briar19",
+          "items": [
+            "DA_TitansResolve",
+            "DA_SteraksGage",
+            "DA_Bloodthirster"
+          ],
+          "row": 3,
+          "col": 5,
+          "star": 3,
+          "role": null
+        },
+        {
+          "id": "DA_Amumu19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Yasuo19",
+          "items": [
+            "DA_HandOfJustice",
+            "DA_Bloodthirster",
+            "DA_SteraksGage"
+          ],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Yone19",
+          "items": [],
+          "row": 3,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Camille19",
+          "items": [],
+          "row": 3,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Kayn19",
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Katarina19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayn19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Camille19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 136,
+          "top4Rate": 0.64
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Camille19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 231,
+          "top4Rate": 0.628
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Camille19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Yasuo19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yone19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 6496,
+          "top4Rate": 0.463
+        }
+      ]
+    },
+    {
+      "id": "38302bd04ae7d7f066f08d26c07dfd62",
+      "name": "重裝戰士 達瑞文/凱莎",
+      "tier": "A",
+      "avgPlacement": 4.36,
+      "top4Rate": 0.5213,
+      "winRate": 0.1399,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Draven19",
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin",
+            "DA_StrikersFlail"
+          ],
+          "row": 3,
+          "col": 0,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Kaisa19",
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_KrakensFury",
+            "DA_LastWhisper"
+          ],
+          "row": 3,
+          "col": 1,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Braum19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 3,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Yorick19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_SunfireCape"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Gragas19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Gnar19",
+          "items": [],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Olaf19",
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "star": 2,
+          "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 45,
+          "top4Rate": 0.556
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 62,
+          "top4Rate": 0.581
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 1,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Yorick19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 3035,
+          "top4Rate": 0.532
+        }
       ]
     },
     {
@@ -834,7 +1920,7 @@
       "name": "叛徒 姬亞娜",
       "tier": "A",
       "avgPlacement": 4.38,
-      "top4Rate": 0.5253,
+      "top4Rate": 0.5251,
       "winRate": 0.1177,
       "level": 7,
       "isReroll": true,
@@ -911,6 +1997,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 338,
+          "top4Rate": 0.518
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 612,
+          "top4Rate": 0.507
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Graves19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 7452,
+          "top4Rate": 0.517
+        }
       ]
     },
     {
@@ -918,8 +2126,8 @@
       "name": "殺五社 凱爾",
       "tier": "B",
       "avgPlacement": 4.42,
-      "top4Rate": 0.5133,
-      "winRate": 0.1086,
+      "top4Rate": 0.5132,
+      "winRate": 0.1087,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1009,6 +2217,128 @@
           "col": 1,
           "star": 2,
           "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 547,
+          "top4Rate": 0.66
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 158,
+          "top4Rate": 0.728
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayle19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yorick19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Mordekaiser19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 320,
+          "top4Rate": 0.563
         }
       ]
     },
@@ -1110,15 +2440,137 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 677,
+          "top4Rate": 0.62
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 254,
+          "top4Rate": 0.669
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Vayne19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Zac19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 128,
+          "top4Rate": 0.438
+        }
       ]
     },
     {
       "id": "414a4880cd13089247dd214ccedafd71",
       "name": "爵士樂 吉茵珂絲",
       "tier": "B",
-      "avgPlacement": 4.45,
-      "top4Rate": 0.5151,
-      "winRate": 0.0884,
+      "avgPlacement": 4.44,
+      "top4Rate": 0.5152,
+      "winRate": 0.0885,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -1210,88 +2662,127 @@
           "star": 2,
           "role": null
         }
-      ]
-    },
-    {
-      "id": "a737b4ad91fd3ecb04e3d5117ac81c98",
-      "name": "不世之才 馬爾札哈",
-      "tier": "B",
-      "avgPlacement": 4.47,
-      "top4Rate": 0.4982,
-      "winRate": 0.1245,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
+      ],
+      "stages": [
         {
-          "id": "DA_Malzahar19",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_StrikersFlail",
-            "DA_RabadonsDeathcap"
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
           ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
+          "games": 134,
+          "top4Rate": 0.507
         },
         {
-          "id": "DA_Amumu19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage"
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
           ],
-          "row": 0,
-          "col": 2,
-          "star": 3,
-          "role": "tank"
+          "games": 62,
+          "top4Rate": 0.597
         },
         {
-          "id": "DA_Alune19",
-          "items": [
-            "DA_Morellonomicon",
-            "DA_SpearOfShojin",
-            "DA_VoidStaff"
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Jinx19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Shyvana19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Yuumi19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
           ],
-          "row": 3,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Ekko19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_WarmogsArmor"
-          ],
-          "row": 0,
-          "col": 4,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Braum19",
-          "items": [],
-          "row": 1,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Lux19",
-          "items": [],
-          "row": 3,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Neeko19",
-          "items": [],
-          "row": 3,
-          "col": 0,
-          "star": 2,
-          "role": null
+          "games": 46,
+          "top4Rate": 0.609
         }
       ]
     },
@@ -1299,9 +2790,9 @@
       "id": "a45edb23b0f802f3dbbd3c61c49fd39f",
       "name": "保鑣 凱能",
       "tier": "B",
-      "avgPlacement": 4.47,
-      "top4Rate": 0.4963,
-      "winRate": 0.1391,
+      "avgPlacement": 4.46,
+      "top4Rate": 0.4967,
+      "winRate": 0.1396,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -1385,6 +2876,327 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 77,
+          "top4Rate": 0.26
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 198,
+          "top4Rate": 0.465
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 184,
+          "top4Rate": 0.679
+        }
+      ]
+    },
+    {
+      "id": "a737b4ad91fd3ecb04e3d5117ac81c98",
+      "name": "不世之才 馬爾札哈",
+      "tier": "B",
+      "avgPlacement": 4.47,
+      "top4Rate": 0.4981,
+      "winRate": 0.1244,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Malzahar19",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_StrikersFlail",
+            "DA_RabadonsDeathcap"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Amumu19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage"
+          ],
+          "row": 0,
+          "col": 2,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Alune19",
+          "items": [
+            "DA_Morellonomicon",
+            "DA_SpearOfShojin",
+            "DA_VoidStaff"
+          ],
+          "row": 3,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Ekko19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Braum19",
+          "items": [],
+          "row": 1,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Lux19",
+          "items": [],
+          "row": 3,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Neeko19",
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "star": 2,
+          "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 54,
+          "top4Rate": 0.556
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 1,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 95,
+          "top4Rate": 0.663
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 1,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Alune19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 3875,
+          "top4Rate": 0.516
+        }
       ]
     },
     {
@@ -1392,8 +3204,8 @@
       "name": "奧術大師 歐羅拉",
       "tier": "A",
       "avgPlacement": 4.49,
-      "top4Rate": 0.5184,
-      "winRate": 0.1079,
+      "top4Rate": 0.5183,
+      "winRate": 0.1078,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -1477,6 +3289,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 120,
+          "top4Rate": 0.558
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Camille19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 44,
+          "top4Rate": 0.659
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Alistar19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Aurora19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Locke19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Mel19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 41,
+          "top4Rate": 0.22
+        }
       ]
     },
     {
@@ -1485,7 +3419,7 @@
       "tier": "A",
       "avgPlacement": 4.49,
       "top4Rate": 0.5063,
-      "winRate": 0.1114,
+      "winRate": 0.1113,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -1569,89 +3503,127 @@
           "star": 2,
           "role": null
         }
-      ]
-    },
-    {
-      "id": "ac2db870f8153ccee2c1a33328eb8a32",
-      "name": "奧術大師 巴德",
-      "tier": "C",
-      "avgPlacement": 4.49,
-      "top4Rate": 0.5039,
-      "winRate": 0.1005,
-      "level": 7,
-      "isReroll": true,
-      "champions": [
+      ],
+      "stages": [
         {
-          "id": "DA_Bard19",
-          "items": [
-            "DA_JeweledGauntlet",
-            "DA_SpearOfShojin",
-            "DA_StrikersFlail"
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
           ],
-          "row": 3,
-          "col": 6,
-          "star": 3,
-          "role": "carry"
+          "games": 103,
+          "top4Rate": 0.641
         },
         {
-          "id": "DA_Amumu19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_SpiritVisage",
-            "DA_Crownguard"
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            }
           ],
-          "row": 0,
-          "col": 4,
-          "star": 3,
-          "role": "tank"
+          "games": 35,
+          "top4Rate": 0.514
         },
         {
-          "id": "DA_Mel19",
-          "items": [
-            "DA_VoidStaff",
-            "DA_Morellonomicon",
-            "DA_SpearOfShojin"
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Alune19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
           ],
-          "row": 3,
-          "col": 4,
-          "star": 1,
-          "role": null
-        },
-        {
-          "id": "DA_Swain19",
-          "items": [
-            "DA_GargoyleStoneplate",
-            "DA_ThiefsGloves",
-            "DA_SpiritVisage"
-          ],
-          "row": 2,
-          "col": 3,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Galio19",
-          "items": [],
-          "row": 2,
-          "col": 2,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_KSante19",
-          "items": [],
-          "row": 2,
-          "col": 1,
-          "star": 2,
-          "role": null
-        },
-        {
-          "id": "DA_Jax19",
-          "items": [],
-          "row": 2,
-          "col": 4,
-          "star": 2,
-          "role": null
+          "games": 31,
+          "top4Rate": 0.194
         }
       ]
     },
@@ -1660,8 +3632,8 @@
       "name": "重裝戰士 歐拉夫",
       "tier": "D",
       "avgPlacement": 4.49,
-      "top4Rate": 0.5126,
-      "winRate": 0.049,
+      "top4Rate": 0.5124,
+      "winRate": 0.0488,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -1744,6 +3716,334 @@
           "col": 0,
           "star": 1,
           "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 31,
+          "top4Rate": 0.355
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 219,
+          "top4Rate": 0.603
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Yorick19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Zac19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 101,
+          "top4Rate": 0.594
+        }
+      ]
+    },
+    {
+      "id": "ac2db870f8153ccee2c1a33328eb8a32",
+      "name": "奧術大師 巴德",
+      "tier": "C",
+      "avgPlacement": 4.5,
+      "top4Rate": 0.5031,
+      "winRate": 0.1007,
+      "level": 7,
+      "isReroll": true,
+      "champions": [
+        {
+          "id": "DA_Bard19",
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_StrikersFlail"
+          ],
+          "row": 3,
+          "col": 6,
+          "star": 3,
+          "role": "carry"
+        },
+        {
+          "id": "DA_Amumu19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "row": 0,
+          "col": 4,
+          "star": 3,
+          "role": "tank"
+        },
+        {
+          "id": "DA_Mel19",
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon",
+            "DA_SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 4,
+          "star": 1,
+          "role": null
+        },
+        {
+          "id": "DA_Swain19",
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_ThiefsGloves",
+            "DA_SpiritVisage"
+          ],
+          "row": 2,
+          "col": 3,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Galio19",
+          "items": [],
+          "row": 2,
+          "col": 2,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_KSante19",
+          "items": [],
+          "row": 2,
+          "col": 1,
+          "star": 2,
+          "role": null
+        },
+        {
+          "id": "DA_Jax19",
+          "items": [],
+          "row": 2,
+          "col": 4,
+          "star": 2,
+          "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 11,
+          "top4Rate": 0.455
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Jax19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 10,
+          "top4Rate": 0.2
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Jax19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Mel19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 2144,
+          "top4Rate": 0.563
         }
       ]
     },
@@ -1841,6 +4141,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 526,
+          "top4Rate": 0.568
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 545,
+          "top4Rate": 0.631
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Tibbers19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Jinx19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 543,
+          "top4Rate": 0.558
+        }
       ]
     },
     {
@@ -1848,8 +4270,8 @@
       "name": "IllBeats 達瑞文",
       "tier": "A",
       "avgPlacement": 4.54,
-      "top4Rate": 0.4862,
-      "winRate": 0.1455,
+      "top4Rate": 0.4864,
+      "winRate": 0.1456,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -1921,6 +4343,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 30,
+          "top4Rate": 0.633
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 40,
+          "top4Rate": 0.725
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Vayne19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 1930,
+          "top4Rate": 0.526
+        }
       ]
     },
     {
@@ -1929,7 +4473,7 @@
       "tier": "D",
       "avgPlacement": 4.55,
       "top4Rate": 0.4919,
-      "winRate": 0.0618,
+      "winRate": 0.0614,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2013,6 +4557,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Tibbers19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 78,
+          "top4Rate": 0.487
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Tibbers19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 114,
+          "top4Rate": 0.535
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Tibbers19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Aurora19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Shyvana19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Gwen19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 285,
+          "top4Rate": 0.288
+        }
       ]
     },
     {
@@ -2020,8 +4686,8 @@
       "name": "K/DA 莉莉亞",
       "tier": "B",
       "avgPlacement": 4.55,
-      "top4Rate": 0.4829,
-      "winRate": 0.13,
+      "top4Rate": 0.4825,
+      "winRate": 0.1299,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2107,6 +4773,122 @@
           "star": 3,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 124,
+          "top4Rate": 0.339
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 102,
+          "top4Rate": 0.216
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_AkaliKDA19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 48,
+          "top4Rate": 0.75
+        }
       ]
     },
     {
@@ -2114,7 +4896,7 @@
       "name": "海灘流行樂 塔莉雅/葛雷夫",
       "tier": "B",
       "avgPlacement": 4.57,
-      "top4Rate": 0.4899,
+      "top4Rate": 0.4897,
       "winRate": 0.0952,
       "level": 9,
       "isReroll": false,
@@ -2207,6 +4989,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 41,
+          "top4Rate": 0.439
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Sett19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 17,
+          "top4Rate": 0.471
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Illaoi19",
+              "row": 1,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Zac19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 38,
+          "top4Rate": 0.368
+        }
       ]
     },
     {
@@ -2215,7 +5119,7 @@
       "tier": "C",
       "avgPlacement": 4.61,
       "top4Rate": 0.4874,
-      "winRate": 0.0851,
+      "winRate": 0.085,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2309,6 +5213,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 6,
+          "top4Rate": 0.833
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 6,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ashe19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Graves19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Zac19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 7,
+          "top4Rate": 0.714
+        }
       ]
     },
     {
@@ -2316,8 +5342,8 @@
       "name": "炫技射手 達瑞文",
       "tier": "B",
       "avgPlacement": 4.65,
-      "top4Rate": 0.4614,
-      "winRate": 0.1324,
+      "top4Rate": 0.4609,
+      "winRate": 0.1326,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -2393,6 +5419,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            }
+          ],
+          "games": 19,
+          "top4Rate": 0.474
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Yone19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Yorick19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 267,
+          "top4Rate": 0.404
+        }
       ]
     },
     {
@@ -2400,8 +5548,8 @@
       "name": "重裝戰士 葛雷夫/凱爾",
       "tier": "C",
       "avgPlacement": 4.66,
-      "top4Rate": 0.479,
-      "winRate": 0.0819,
+      "top4Rate": 0.4791,
+      "winRate": 0.0818,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -2485,6 +5633,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 9,
+          "top4Rate": 0.778
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Kobuko19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 6,
+          "top4Rate": 0.333
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kobuko19",
+              "row": 0,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Ziggs19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Lulu19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Tristana19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 0.75
+        }
       ]
     },
     {
@@ -2492,8 +5762,8 @@
       "name": "叛徒 葛雷夫",
       "tier": "C",
       "avgPlacement": 4.67,
-      "top4Rate": 0.47,
-      "winRate": 0.1202,
+      "top4Rate": 0.4701,
+      "winRate": 0.1203,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -2576,6 +5846,128 @@
           "col": 6,
           "star": 2,
           "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 10,
+          "top4Rate": 0.7
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.125
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Graves19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 69,
+          "top4Rate": 0.638
         }
       ]
     },
@@ -2669,6 +6061,122 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 2498,
+          "top4Rate": 0.256
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 1852,
+          "top4Rate": 0.258
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_AkaliKDA19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 1074,
+          "top4Rate": 0.718
+        }
       ]
     },
     {
@@ -2676,8 +6184,8 @@
       "name": "古風 剎雅",
       "tier": "B",
       "avgPlacement": 4.73,
-      "top4Rate": 0.4407,
-      "winRate": 0.1404,
+      "top4Rate": 0.4406,
+      "winRate": 0.1405,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2769,15 +6277,137 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 56,
+          "top4Rate": 0.518
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Katarina19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_RenataGlasc19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 18,
+          "top4Rate": 0.611
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Alune19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 12,
+          "top4Rate": 0.333
+        }
       ]
     },
     {
       "id": "1b664ce3b420653083dfb1f172bb0ccf",
       "name": "重裝戰士 悠咪",
-      "tier": "D",
+      "tier": "C",
       "avgPlacement": 4.74,
-      "top4Rate": 0.4529,
-      "winRate": 0.0925,
+      "top4Rate": 0.4533,
+      "winRate": 0.0929,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -2869,6 +6499,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 13,
+          "top4Rate": 0.231
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Syndra19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Zac19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 0.25
+        }
       ]
     },
     {
@@ -2876,8 +6628,8 @@
       "name": "不世之才 馬爾札哈",
       "tier": "C",
       "avgPlacement": 4.75,
-      "top4Rate": 0.4446,
-      "winRate": 0.123,
+      "top4Rate": 0.4443,
+      "winRate": 0.1226,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -2968,6 +6720,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.375
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 1,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Alune19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 107,
+          "top4Rate": 0.495
+        }
       ]
     },
     {
@@ -2975,8 +6849,8 @@
       "name": "K/DA 達瑞文/凱莎",
       "tier": "C",
       "avgPlacement": 4.81,
-      "top4Rate": 0.4359,
-      "winRate": 0.1132,
+      "top4Rate": 0.4358,
+      "winRate": 0.1136,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -3052,6 +6926,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.125
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            }
+          ],
+          "games": 16,
+          "top4Rate": 0.25
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 641,
+          "top4Rate": 0.468
+        }
       ]
     },
     {
@@ -3060,7 +7056,7 @@
       "tier": "B",
       "avgPlacement": 4.87,
       "top4Rate": 0.4146,
-      "winRate": 0.1525,
+      "winRate": 0.1524,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3152,15 +7148,137 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 59,
+          "top4Rate": 0.542
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 56,
+          "top4Rate": 0.696
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 123,
+          "top4Rate": 0.431
+        }
       ]
     },
     {
       "id": "f32059dab456296879b636d6b4e65c11",
       "name": "True Damage 姍娜",
       "tier": "C",
-      "avgPlacement": 4.88,
-      "top4Rate": 0.4229,
-      "winRate": 0.1069,
+      "avgPlacement": 4.89,
+      "top4Rate": 0.4228,
+      "winRate": 0.1065,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3244,6 +7362,122 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 74,
+          "top4Rate": 0.122
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 28,
+          "top4Rate": 0.571
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Xayah19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Yasuo19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 387,
+          "top4Rate": 0.408
+        }
       ]
     },
     {
@@ -3251,8 +7485,8 @@
       "name": "重裝戰士 卡爾瑟斯",
       "tier": "D",
       "avgPlacement": 4.9,
-      "top4Rate": 0.4274,
-      "winRate": 0.0724,
+      "top4Rate": 0.4276,
+      "winRate": 0.0729,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -3332,6 +7566,122 @@
           "star": 3,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 99,
+          "top4Rate": 0.444
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Seraphine19_Indie",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 75,
+          "top4Rate": 0.733
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Yorick19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 26,
+          "top4Rate": 0.577
+        }
       ]
     },
     {
@@ -3340,7 +7690,7 @@
       "tier": "D",
       "avgPlacement": 4.9,
       "top4Rate": 0.4085,
-      "winRate": 0.1088,
+      "winRate": 0.1093,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3432,15 +7782,137 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 17,
+          "top4Rate": 0.824
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 15,
+          "top4Rate": 0.933
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Varus19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Camille19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Vayne19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 10,
+          "top4Rate": 0.1
+        }
       ]
     },
     {
       "id": "fd109bf849f8df328f411e9b0c6c469c",
       "name": "True Damage 犽宿",
       "tier": "D",
-      "avgPlacement": 4.94,
-      "top4Rate": 0.4074,
-      "winRate": 0.1028,
+      "avgPlacement": 4.95,
+      "top4Rate": 0.4068,
+      "winRate": 0.1029,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3532,6 +8004,122 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 48,
+          "top4Rate": 0.104
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Braum19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 10,
+          "top4Rate": 0.7
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Xayah19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Yasuo19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Yone19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 15,
+          "top4Rate": 0.533
+        }
       ]
     },
     {
@@ -3539,7 +8127,7 @@
       "name": "要不要來首安可曲 伊澤瑞爾",
       "tier": "D",
       "avgPlacement": 4.97,
-      "top4Rate": 0.4071,
+      "top4Rate": 0.4066,
       "winRate": 0.0367,
       "level": 8,
       "isReroll": true,
@@ -3623,6 +8211,128 @@
           "col": 3,
           "star": 2,
           "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 30,
+          "top4Rate": 0.333
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 24,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Jhin19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 94,
+          "top4Rate": 0.383
         }
       ]
     },
@@ -3724,6 +8434,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 93,
+          "top4Rate": 0.624
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 42,
+          "top4Rate": 0.619
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Alune19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 52,
+          "top4Rate": 0.365
+        }
       ]
     },
     {
@@ -3732,7 +8564,7 @@
       "tier": "D",
       "avgPlacement": 5.09,
       "top4Rate": 0.3732,
-      "winRate": 0.1188,
+      "winRate": 0.1189,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -3820,6 +8652,128 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Katarina19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 1
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.75
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Malzahar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 1,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 8,
+          "top4Rate": 0.5
+        }
       ]
     },
     {
@@ -3827,8 +8781,8 @@
       "name": "炫技射手 煞蜜拉",
       "tier": "D",
       "avgPlacement": 5.12,
-      "top4Rate": 0.3872,
-      "winRate": 0.0775,
+      "top4Rate": 0.3869,
+      "winRate": 0.0774,
       "level": 7,
       "isReroll": true,
       "champions": [
@@ -3904,6 +8858,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 16,
+          "top4Rate": 0.563
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Nasus19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            }
+          ],
+          "games": 32,
+          "top4Rate": 0.531
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Qiyana19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Thresh19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Vayne19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 63,
+          "top4Rate": 0.524
+        }
       ]
     },
     {
@@ -3911,8 +8987,8 @@
       "name": "要不要來首安可曲 剎雅",
       "tier": "D",
       "avgPlacement": 5.14,
-      "top4Rate": 0.3797,
-      "winRate": 0.0814,
+      "top4Rate": 0.3798,
+      "winRate": 0.0811,
       "level": 9,
       "isReroll": false,
       "champions": [
@@ -4000,6 +9076,128 @@
           "star": 1,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Kayn19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Sett19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Renekton19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Samira19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 5,
+          "top4Rate": 0.4
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Illaoi19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 0,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Xayah19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Yuumi19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            }
+          ],
+          "games": 6,
+          "top4Rate": 1
+        }
       ]
     },
     {
@@ -4007,8 +9205,8 @@
       "name": "R&B 索娜",
       "tier": "C",
       "avgPlacement": 5.15,
-      "top4Rate": 0.3539,
-      "winRate": 0.1511,
+      "top4Rate": 0.3534,
+      "winRate": 0.1509,
       "level": 10,
       "isReroll": false,
       "champions": [
@@ -4100,6 +9298,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 6,
+          "top4Rate": 0.5
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Sett19",
+              "row": 1,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Zoe19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_RenataGlasc19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Viego19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            }
+          ],
+          "games": 5,
+          "top4Rate": 1
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Kennen19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lux19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_RenataGlasc19",
+              "row": 2,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Ekko19",
+              "row": 1,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Senna19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Garen19",
+              "row": 1,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 1
+        }
       ]
     },
     {
@@ -4107,8 +9427,8 @@
       "name": "金曲製造機 剎雅",
       "tier": "D",
       "avgPlacement": 5.27,
-      "top4Rate": 0.3449,
-      "winRate": 0.0783,
+      "top4Rate": 0.3446,
+      "winRate": 0.0781,
       "level": 8,
       "isReroll": false,
       "champions": [
@@ -4192,6 +9512,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Katarina19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 0.75
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Elise19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Annie19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Briar19",
+              "row": 2,
+              "col": 5,
+              "star": 1
+            }
+          ],
+          "games": 3,
+          "top4Rate": 0.333
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Yunara19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Ezreal19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Jax19",
+              "row": 1,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Xayah19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 4,
+          "top4Rate": 0.5
+        }
       ]
     },
     {
@@ -4199,8 +9641,8 @@
       "name": "K/DA 阿璃",
       "tier": "D",
       "avgPlacement": 5.56,
-      "top4Rate": 0.289,
-      "winRate": 0.0447,
+      "top4Rate": 0.2893,
+      "winRate": 0.0446,
       "level": 8,
       "isReroll": true,
       "champions": [
@@ -4284,6 +9726,128 @@
           "star": 2,
           "role": null
         }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 73,
+          "top4Rate": 0.329
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 71,
+          "top4Rate": 0.451
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Lillia19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Neeko19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Evelynn19",
+              "row": 0,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_Kaisa19",
+              "row": 3,
+              "col": 5,
+              "star": 1
+            },
+            {
+              "id": "DA_Leona19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_AkaliKDA19",
+              "row": 2,
+              "col": 6,
+              "star": 1
+            }
+          ],
+          "games": 33,
+          "top4Rate": 0.333
+        }
       ]
     },
     {
@@ -4291,7 +9855,7 @@
       "name": "爵士樂 好運姐",
       "tier": "D",
       "avgPlacement": 5.98,
-      "top4Rate": 0.225,
+      "top4Rate": 0.2246,
       "winRate": 0.0789,
       "level": 9,
       "isReroll": false,
@@ -4379,6 +9943,134 @@
           "col": 3,
           "star": 2,
           "role": null
+        }
+      ],
+      "stages": [
+        {
+          "key": "opening",
+          "level": 4,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Olaf19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Karthus19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            }
+          ],
+          "games": 10,
+          "top4Rate": 0.9
+        },
+        {
+          "key": "early",
+          "level": 5,
+          "units": [
+            {
+              "id": "DA_Gnar19",
+              "row": 3,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Taric19",
+              "row": 0,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Gragas19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Lucian19",
+              "row": 3,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_Draven19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            }
+          ],
+          "games": 5,
+          "top4Rate": 0.2
+        },
+        {
+          "key": "mid",
+          "level": 7,
+          "units": [
+            {
+              "id": "DA_Jax19",
+              "row": 2,
+              "col": 3,
+              "star": 1
+            },
+            {
+              "id": "DA_Amumu19",
+              "row": 0,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Bard19",
+              "row": 3,
+              "col": 0,
+              "star": 1
+            },
+            {
+              "id": "DA_Galio19",
+              "row": 2,
+              "col": 2,
+              "star": 1
+            },
+            {
+              "id": "DA_KSante19",
+              "row": 2,
+              "col": 1,
+              "star": 1
+            },
+            {
+              "id": "DA_Swain19",
+              "row": 2,
+              "col": 4,
+              "star": 1
+            },
+            {
+              "id": "DA_Xayah19",
+              "row": 3,
+              "col": 6,
+              "star": 1
+            },
+            {
+              "id": "DA_MissFortune19",
+              "row": 3,
+              "col": 4,
+              "star": 1
+            }
+          ],
+          "games": 6,
+          "top4Rate": 0.5
         }
       ]
     }
