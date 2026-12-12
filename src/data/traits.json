@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:47:33.000Z",
+  "updatedAt": "2026-12-12T10:31:26.339Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -822,6 +822,48 @@
       ]
     },
     {
+      "id": "DA_Seraphine19_IndieTrait",
+      "name": "獨立音樂",
+      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
+      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "熱潮製造者",
+      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
+      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Seraphine19_IndieTrait",
+      "name": "獨立音樂",
+      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
+      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "熱潮製造者",
+      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
+      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_KDA19",
       "name": "K/DA",
       "desc": "K/DA英雄會根據其總星等發表新曲。戰鬥開始時以及8秒後，他們會從自身的每首歌曲獲得力量。",
@@ -962,48 +1004,6 @@
       ]
     },
     {
-      "id": "DA_Seraphine19_IndieTrait",
-      "name": "獨立音樂",
-      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
-      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Teemo19_UniqueTrait",
-      "name": "熱潮製造者",
-      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
-      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Seraphine19_IndieTrait",
-      "name": "獨立音樂",
-      "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
-      "icon": "/assets/traits/DA_Seraphine19_IndieTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Teemo19_UniqueTrait",
-      "name": "熱潮製造者",
-      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
-      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_TrueDamage19",
       "name": "True Damage",
       "desc": "在A面，贏得玩家戰鬥可獲得閃光。在B面，輸了也能獲得閃光。\n\n每 4 回合，你可以選擇將閃光兌換成獎勵，或是繼續累積。",
@@ -1022,30 +1022,15 @@
       ]
     },
     {
-      "id": "DA_Renegade19",
-      "name": "叛徒",
-      "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
-      "icon": "/assets/traits/DA_Renegade19.svg",
+      "id": "DA_EDM19",
+      "name": "電子舞曲",
+      "desc": "",
+      "icon": "/assets/traits/DA_EDM19.svg",
       "levels": [
         {
           "count": 2,
-          "style": 2,
-          "desc": "(2) 15% 暴擊率，12% 暴擊傷害"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 20% 暴擊率，16% 暴擊傷害"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 25% 暴擊率、20% 暴擊傷害"
-        },
-        {
-          "count": 5,
           "style": 5,
-          "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
+          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
         }
       ]
     },
@@ -1093,6 +1078,48 @@
       ]
     },
     {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Renegade19",
+      "name": "叛徒",
+      "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
+      "icon": "/assets/traits/DA_Renegade19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 15% 暴擊率，12% 暴擊傷害"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 20% 暴擊率，16% 暴擊傷害"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 25% 暴擊率、20% 暴擊傷害"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
+        }
+      ]
+    },
+    {
       "id": "DA_Renegade19",
       "name": "叛徒",
       "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
@@ -1139,20 +1166,6 @@
       ]
     },
     {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Illbeats19",
       "name": "IllBeats",
       "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
@@ -1245,31 +1258,46 @@
       ]
     },
     {
-      "id": "DA_EDM19",
-      "name": "電子舞曲",
-      "desc": "",
-      "icon": "/assets/traits/DA_EDM19.svg",
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
+      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
+      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_IonicSpark19",
+      "name": "Ionic Spark",
+      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
+      "icon": "/assets/traits/DA_IonicSpark19.svg",
       "levels": [
         {
-          "count": 2,
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
+        },
+        {
+          "count": 7,
           "style": 5,
-          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
+          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
+        },
+        {
+          "count": 10,
+          "style": 6,
+          "desc": "(10)粉絲衝上舞台！"
         }
       ]
-    },
-    {
-      "id": "DA_TwistedFate19_UniqueTrait",
-      "name": "探戈",
-      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
-      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_TwistedFate19_UniqueTrait",
-      "name": "探戈",
-      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
-      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
-      "levels": []
     },
     {
       "id": "DA_Malzahar19_UniqueTrait",
@@ -1314,34 +1342,6 @@
       ]
     },
     {
-      "id": "DA_IonicSpark19",
-      "name": "Ionic Spark",
-      "desc": "粉絲每4秒會贈送禮物為Ionic Spark成員應援。Ionic Spark成員獲得生命。",
-      "icon": "/assets/traits/DA_IonicSpark19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 100 生命；能恢復2%生命並賦予7% 攻速的信件"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 225 生命；可賦予25% 攻擊力或25% 魔攻的個人化禮物"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 400 生命；每2場玩家戰鬥，獲得金錢和1件消耗品！"
-        },
-        {
-          "count": 10,
-          "style": 6,
-          "desc": "(10)粉絲衝上舞台！"
-        }
-      ]
-    },
-    {
       "id": "DA_Alistar19_UniqueTrait",
       "name": "鄉村音樂",
       "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
@@ -1353,6 +1353,13 @@
       "name": "鄉村音樂",
       "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
       "icon": "/assets/traits/DA_Alistar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_DrMundo19_UniqueTrait",
+      "name": "音樂界巨頭",
+      "desc": "現在以及每4回合獲得一份唱片合約。簽約的英雄獲得5%傷害增幅，取得擊殺時，賦予蒙多醫生25生命永久。\n\n總生命：?\n下一份合約：?/4\n\n唱片藝人被出售或放到備戰區時，會退還唱片合約。",
+      "icon": "/assets/traits/DA_DrMundo19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1381,6 +1388,20 @@
       "name": "8位元",
       "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
       "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1421,13 +1442,6 @@
       "levels": []
     },
     {
-      "id": "DA_DrMundo19_UniqueTrait",
-      "name": "音樂界巨頭",
-      "desc": "現在以及每4回合獲得一份唱片合約。簽約的英雄獲得5%傷害增幅，取得擊殺時，賦予蒙多醫生25生命永久。\n\n總生命：?\n下一份合約：?/4\n\n唱片藝人被出售或放到備戰區時，會退還唱片合約。",
-      "icon": "/assets/traits/DA_DrMundo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Heavenscale19",
       "name": "古風",
       "desc": "古風英雄提升能力值，並隨著玩家等級成長。",
@@ -1458,6 +1472,20 @@
       "levels": []
     },
     {
+      "id": "DA_Zeri19_UniqueTrait",
+      "name": "哥特",
+      "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
+      "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Zeri19_UniqueTrait",
+      "name": "哥特",
+      "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
+      "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Rell19_UniqueTrait",
       "name": "節奏大師",
       "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
@@ -1469,34 +1497,6 @@
       "name": "節奏大師",
       "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
       "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Zeri19_UniqueTrait",
-      "name": "哥特",
-      "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
-      "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Zeri19_UniqueTrait",
-      "name": "哥特",
-      "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
-      "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1512,56 +1512,6 @@
       "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
       "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
       "levels": []
-    },
-    {
-      "id": "DA_Sona19_UniqueTrait",
-      "name": "製作人",
-      "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
-      "icon": "/assets/traits/DA_Sona19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Collab19",
-      "name": "合作",
-      "desc": "合作英雄在受到或造成8次傷害後會受到鼓舞，提升雙攻。\n\n玩家戰鬥期間，每累積7次鼓舞，可獲得合作英雄的複製體。(?/7)",
-      "icon": "/assets/traits/DA_Collab19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) ? 攻擊力 魔攻"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 22% 攻擊力 魔攻"
-        }
-      ]
-    },
-    {
-      "id": "DA_Sona19_UniqueTrait",
-      "name": "製作人",
-      "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
-      "icon": "/assets/traits/DA_Sona19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Collab19",
-      "name": "合作",
-      "desc": "合作英雄在受到或造成8次傷害後會受到鼓舞，提升雙攻。\n\n玩家戰鬥期間，每累積7次鼓舞，可獲得合作英雄的複製體。(?/7)",
-      "icon": "/assets/traits/DA_Collab19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) ? 攻擊力 魔攻"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 22% 攻擊力 魔攻"
-        }
-      ]
     }
   ]
 }
