@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:11:17.628Z",
+  "updatedAt": "2026-12-12T14:29:09.324Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -809,19 +809,6 @@
       ]
     },
     {
-      "id": "DA_EDM19",
-      "name": "電子舞曲",
-      "desc": "",
-      "icon": "/assets/traits/DA_EDM19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 5,
-          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
-        }
-      ]
-    },
-    {
       "id": "DA_Seraphine19_IndieTrait",
       "name": "獨立音樂",
       "desc": "戰鬥結束後，瑟菈紛會吸引新粉絲，讓你獲得一名隨機英雄。\n\n將一名英雄升至3星時，她會成為閃耀新星，技能也會升級，並提供特殊訂閱獎勵。\n\n將4名英雄升至3星後，她將成為超級巨星！",
@@ -1004,6 +991,51 @@
       ]
     },
     {
+      "id": "DA_EDM19",
+      "name": "電子舞曲",
+      "desc": "",
+      "icon": "/assets/traits/DA_EDM19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_TrueDamage19",
+      "name": "True Damage",
+      "desc": "在A面，贏得玩家戰鬥可獲得閃光。在B面，輸了也能獲得閃光。\n\n每 4 回合，你可以選擇將閃光兌換成獎勵，或是繼續累積。",
+      "icon": "/assets/traits/DA_TrueDamage19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "A面：獲勝\n3)True Damage成員造成額外?真實傷害。擊殺時獲得?閃光，戰鬥獲勝時可再獲得15閃光。\nB面：落敗\n3)落敗後獲得20閃光，且B面每次連敗額外獲得4閃光。若獲勝，則失去20%閃光。"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Illbeats19",
       "name": "IllBeats",
       "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
@@ -1137,38 +1169,6 @@
           "desc": "(4) 2次反彈；造成前一次傷害的33%"
         }
       ]
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_TrueDamage19",
-      "name": "True Damage",
-      "desc": "在A面，贏得玩家戰鬥可獲得閃光。在B面，輸了也能獲得閃光。\n\n每 4 回合，你可以選擇將閃光兌換成獎勵，或是繼續累積。",
-      "icon": "/assets/traits/DA_TrueDamage19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "A面：獲勝\n3)True Damage成員造成額外?真實傷害。擊殺時獲得?閃光，戰鬥獲勝時可再獲得15閃光。\nB面：落敗\n3)落敗後獲得20閃光，且B面每次連敗額外獲得4閃光。若獲勝，則失去20%閃光。"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
     },
     {
       "id": "DA_EDM19",
@@ -1486,20 +1486,6 @@
       "levels": []
     },
     {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Akali_TrueDamage19_UniqueTrait",
       "name": "自由發揮",
       "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
@@ -1511,6 +1497,20 @@
       "name": "自由發揮",
       "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
       "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
       "levels": []
     },
     {
