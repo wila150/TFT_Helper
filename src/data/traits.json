@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:31:26.339Z",
+  "updatedAt": "2026-12-12T13:11:17.628Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -1004,33 +1004,71 @@
       ]
     },
     {
-      "id": "DA_TrueDamage19",
-      "name": "True Damage",
-      "desc": "在A面，贏得玩家戰鬥可獲得閃光。在B面，輸了也能獲得閃光。\n\n每 4 回合，你可以選擇將閃光兌換成獎勵，或是繼續累積。",
-      "icon": "/assets/traits/DA_TrueDamage19.svg",
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
       "levels": [
         {
-          "count": 3,
+          "count": 2,
           "style": 2,
-          "desc": "A面：獲勝\n3)True Damage成員造成額外?真實傷害。擊殺時獲得?閃光，戰鬥獲勝時可再獲得15閃光。\nB面：落敗\n3)落敗後獲得20閃光，且B面每次連敗額外獲得4閃光。若獲勝，則失去20%閃光。"
+          "desc": "(2) 10分貝"
         },
         {
-          "count": 5,
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
           "style": 5,
-          "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
+          "desc": "(4) 18分貝。混音效果提高50%。"
         }
       ]
     },
     {
-      "id": "DA_EDM19",
-      "name": "電子舞曲",
-      "desc": "",
-      "icon": "/assets/traits/DA_EDM19.svg",
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
       "levels": [
         {
           "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的33%"
+        },
+        {
+          "count": 4,
           "style": 5,
-          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
+          "desc": "(4) 2次反彈；造成前一次傷害的33%"
+        }
+      ]
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音效果提高50%。"
         }
       ]
     },
@@ -1078,11 +1116,27 @@
       ]
     },
     {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的33%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的33%"
+        }
+      ]
     },
     {
       "id": "DA_Amumu19_UniqueTrait",
@@ -1090,6 +1144,44 @@
       "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
       "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
       "levels": []
+    },
+    {
+      "id": "DA_TrueDamage19",
+      "name": "True Damage",
+      "desc": "在A面，贏得玩家戰鬥可獲得閃光。在B面，輸了也能獲得閃光。\n\n每 4 回合，你可以選擇將閃光兌換成獎勵，或是繼續累積。",
+      "icon": "/assets/traits/DA_TrueDamage19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "A面：獲勝\n3)True Damage成員造成額外?真實傷害。擊殺時獲得?閃光，戰鬥獲勝時可再獲得15閃光。\nB面：落敗\n3)落敗後獲得20閃光，且B面每次連敗額外獲得4閃光。若獲勝，則失去20%閃光。"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_EDM19",
+      "name": "電子舞曲",
+      "desc": "",
+      "icon": "/assets/traits/DA_EDM19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 電子舞曲技能變得更難、更好、更快、更強。"
+        }
+      ]
     },
     {
       "id": "DA_Renegade19",
@@ -1162,98 +1254,6 @@
           "count": 5,
           "style": 5,
           "desc": "A面：獲勝\n5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\nB面：落敗\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音效果提高50%。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的33%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的33%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音效果提高50%。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的33%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的33%"
         }
       ]
     },
@@ -1370,17 +1370,17 @@
       "levels": []
     },
     {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_MissFortune19_UniqueTrait",
       "name": "8位元",
       "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
       "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1512,6 +1512,56 @@
       "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
       "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
       "levels": []
+    },
+    {
+      "id": "DA_Sona19_UniqueTrait",
+      "name": "製作人",
+      "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
+      "icon": "/assets/traits/DA_Sona19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Collab19",
+      "name": "合作",
+      "desc": "合作英雄在受到或造成8次傷害後會受到鼓舞，提升雙攻。\n\n玩家戰鬥期間，每累積7次鼓舞，可獲得合作英雄的複製體。(?/7)",
+      "icon": "/assets/traits/DA_Collab19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) ? 攻擊力 魔攻"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "(5) 22% 攻擊力 魔攻"
+        }
+      ]
+    },
+    {
+      "id": "DA_Sona19_UniqueTrait",
+      "name": "製作人",
+      "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
+      "icon": "/assets/traits/DA_Sona19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Collab19",
+      "name": "合作",
+      "desc": "合作英雄在受到或造成8次傷害後會受到鼓舞，提升雙攻。\n\n玩家戰鬥期間，每累積7次鼓舞，可獲得合作英雄的複製體。(?/7)",
+      "icon": "/assets/traits/DA_Collab19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) ? 攻擊力 魔攻"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "(5) 22% 攻擊力 魔攻"
+        }
+      ]
     }
   ]
 }
