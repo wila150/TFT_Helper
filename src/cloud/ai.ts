@@ -1,14 +1,14 @@
 /**
  * Firebase AI Logic（Gemini Developer API 免費方案）
  * - 不需要玩家自己的 API Key，額度記在 tft-helper-e7a11 專案
- * - 需登入 Google 帳號才能使用，並由 App Check（reCAPTCHA v3）防止被盜用
+ * - 需登入 Google 帳號才能使用，並由 App Check（reCAPTCHA Enterprise / Fraud Defense）防止被盜用
  */
-import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
+import { initializeAppCheck, ReCaptchaEnterpriseProvider } from 'firebase/app-check';
 import { getAI, getGenerativeModel, GoogleAIBackend, type Part } from 'firebase/ai';
 import { app, auth } from './firebase';
 import type { AiImage } from '../utils/ai';
 
-/** reCAPTCHA v3 網站金鑰（公開資訊） */
+/** reCAPTCHA Enterprise 網站金鑰（公開資訊） */
 export const RECAPTCHA_SITE_KEY = '6LevC0YuAAAAADVJmMY9HVsLwLyWcJSijtRR4OK0';
 export const AI_MODEL = 'gemini-flash-latest';
 
@@ -17,7 +17,7 @@ function init() {
   if (ready) return;
   ready = true;
   if (RECAPTCHA_SITE_KEY) {
-    initializeAppCheck(app, { provider: new ReCaptchaV3Provider(RECAPTCHA_SITE_KEY), isTokenAutoRefreshEnabled: true });
+    initializeAppCheck(app, { provider: new ReCaptchaEnterpriseProvider(RECAPTCHA_SITE_KEY), isTokenAutoRefreshEnabled: true });
   }
 }
 
