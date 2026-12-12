@@ -6,7 +6,7 @@ import { BoardEditor } from './BoardEditor';
 import { BattlePanel, Card, MyCompsCard, PredictionPanel, TraitsBar } from './Panels';
 import { OddsPanel } from './OddsPanel';
 import { UnlockPanel } from './UnlockPanel';
-import { AiPanel, AiSettings } from './AiPanel';
+import { AiPanel } from './AiPanel';
 import { MatchHistory } from '../MatchLog';
 import { RiotPanel } from '../RiotPanel';
 import { AccountPanel } from '../AccountPanel';
@@ -108,7 +108,6 @@ export function ReviewPage({ twoCol }: { twoCol: boolean }) {
           <GraduationCap size={18} className="text-accent" /> 新手教學（動畫示範）
         </button>
         <RiotPanel />
-        <AiSettings />
         <Card title="使用原則" icon={<ShieldCheck size={18} className="text-emerald-300" />}>
           <ul className="list-disc space-y-1 pl-5 text-xs leading-relaxed text-slate-400">
             <li>所有資料都由你手動輸入，工具不讀取遊戲記憶體、不擷取遊戲畫面、不自動操作。</li>

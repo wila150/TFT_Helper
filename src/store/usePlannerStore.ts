@@ -107,6 +107,12 @@ export const usePlannerStore = create<PlannerState>()(
       setAi: (patch) => set((s) => ({ ai: { ...s.ai, ...patch } })),
       setNotes: (notes) => set({ notes }),
     }),
-    { name: 'tft-planner-v1', storage: createJSONStorage(() => localStorage) },
+    {
+      name: 'tft-planner-v1',
+      storage: createJSONStorage(() => localStorage),
+      version: 2,
+      // v2：AI 改用內建免費 Gemini，清掉以前存的 AI Key
+      migrate: (persisted) => ({ ...(persisted as object), ai: { provider: 'gemini', apiKey: '', model: '' } }) as never,
+    },
   ),
 );

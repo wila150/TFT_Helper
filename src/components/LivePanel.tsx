@@ -6,6 +6,7 @@ import { usePlannerStore } from '../store/usePlannerStore';
 import { useTftStore } from '../store/useTftStore';
 import { predict, matchComp } from '../utils/predict';
 import { compareLevelPlans } from '../utils/odds';
+import { useAccount } from '../cloud/useAccount';
 import { callAi, extractJson, fileToAiImage, LIVE_PROMPT, VISION_PROMPT, type AiImage } from '../utils/ai';
 import { getCraftableItems } from '../utils/itemMatcher';
 import { ChampionAvatar, ItemIcon } from './icons';
@@ -44,7 +45,7 @@ export function LivePanel({ comp }: { comp: Comp }) {
   const gold = usePlannerStore((s) => s.odds.gold);
   const setOdds = usePlannerStore((s) => s.setOdds);
   const tables = usePlannerStore((s) => s.tables);
-  const ai = usePlannerStore((s) => s.ai);
+  const signedIn = useAccount((s) => Boolean(s.user));
   const selected = useTftStore((s) => s.selectedComponents);
 
   const [busy, setBusy] = useState<'' | 'vision' | 'ask'>('');
@@ -98,8 +99,8 @@ export function LivePanel({ comp }: { comp: Comp }) {
 
   // ── 截圖辨識 ──
   const recognize = async (image: AiImage) => {
-    if (!ai.apiKey) {
-      setMsg('請先到「賽後檢討 → AI 設定」填入 API Key');
+    if (!signedIn) {
+      setMsg('請先到「覆盤 → 帳號」登入 Google，才能使用免費 AI');
       return;
     }
     setBusy('vision');
@@ -108,7 +109,6 @@ export function LivePanel({ comp }: { comp: Comp }) {
       const names = boardChampions.map((c) => c.name).join('、');
       const itemNames = completedItems.map((i) => i.name).join('、');
       const text = await callAi({
-        ...ai,
         system: VISION_PROMPT,
         maxTokens: 800,
         image,
@@ -154,12 +154,12 @@ export function LivePanel({ comp }: { comp: Comp }) {
     window.addEventListener('paste', onPaste);
     return () => window.removeEventListener('paste', onPaste);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ai, comp, board]);
+  }, [signedIn, comp, board]);
 
   // ── 一鍵問 AI ──
   const ask = async () => {
-    if (!ai.apiKey) {
-      setMsg('請先到「賽後檢討 → AI 設定」填入 API Key');
+    if (!signedIn) {
+      setMsg('請先到「覆盤 → 帳號」登入 Google，才能使用免費 AI');
       return;
     }
     setBusy('ask');
@@ -183,7 +183,7 @@ export function LivePanel({ comp }: { comp: Comp }) {
 【手上散件】${comps_ || '無'}　【可合成】${craft || '無'}
 【工具預估】平均名次 ${pred.placement.toFixed(2)}${chase ? `；追主C ${chase.goal === 9 ? '3★' : '2★'}：${chase.res.map((r) => `${r.level}級 ${Math.round(r.pHit * 100)}%`).join('、')}` : ''}
 請給這回合可以考慮的 2～3 個選項（散件怎麼合、要不要搜牌或升級、擺位注意）。`;
-      const text = await callAi({ ...ai, system: LIVE_PROMPT, maxTokens: 500, prompt });
+      const text = await callAi({ system: LIVE_PROMPT, maxTokens: 500, prompt });
       setAnswer(text);
     } catch (e) {
       setAnswer(`錯誤：${(e as Error).message}`);

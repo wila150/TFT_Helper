@@ -77,7 +77,7 @@ const STEPS: Step[] = [
   },
   {
     title: '即時算給你看',
-    body: '預估名次、陣容完成度、還缺誰、追主C升星在各等級的機率都會即時更新。卡住時可以按「問 AI」（需先設定 API Key）。',
+    body: '預估名次、陣容完成度、還缺誰、追主C升星在各等級的機率都會即時更新。卡住時可以按「問 AI」（登入 Google 帳號後免費使用）。',
     setup: quick('pinned'),
     target: '[data-tour="live-results"]',
   },
@@ -93,14 +93,14 @@ const STEPS: Step[] = [
     target: '[data-tour="plan-tabs"]',
   },
   {
-    title: '賽後檢討與 AI 設定',
-    body: '想用 AI（截圖辨識、問 AI、賽後檢討），在這裡貼上自己的 API Key。Key 只存在這台裝置。',
+    title: '賽後檢討與 AI',
+    body: 'AI（截圖辨識、問 AI、賽後檢討）已內建免費版，只要登入 Google 帳號就能用，不需要自己的 API Key。',
     setup: (mode) => {
       const s = useTftStore.getState();
       if (mode === 'desktop') s.setDesktopMode('review');
       else s.setMobileTab('review');
     },
-    target: '[data-tour="ai-settings"]',
+    target: '[data-tour="account"]',
   },
   { kind: 'done', title: '完成！', body: '之後想再看一次，到「賽後檢討」頁（電腦版右上角）按「新手教學」即可重播。' },
 ];

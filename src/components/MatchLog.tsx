@@ -9,6 +9,7 @@ import { usePlannerStore } from '../store/usePlannerStore';
 import { matchStats, useMatchStore, type MatchRecord } from '../store/useMatchStore';
 import { useCustomCompStore } from '../store/useCustomCompStore';
 import { callAi } from '../utils/ai';
+import { useAccount } from '../cloud/useAccount';
 import { HexBoard } from './HexBoard';
 import { ChampionAvatar } from './icons';
 import { Card } from './planner/Panels';
@@ -167,7 +168,7 @@ function MatchRow({ m }: { m: MatchRecord }) {
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [confirmDel, setConfirmDel] = useState(false);
-  const ai = usePlannerStore((s) => s.ai);
+  const signedIn = useAccount((s) => Boolean(s.user));
   const update = useMatchStore((s) => s.update);
   const remove = useMatchStore((s) => s.remove);
   const carry = [...m.board].sort((a, b) => b.items.length - a.items.length || b.star - a.star)[0];
@@ -180,7 +181,6 @@ function MatchRow({ m }: { m: MatchRecord }) {
         .map((u) => `${championById.get(u.id)?.name}${u.star}★${u.items.length ? `（${u.items.map((i) => itemById.get(i)?.name).join('、')}）` : ''}`)
         .join('、');
       const text = await callAi({
-        ...ai,
         prompt: `這是一場已結束對局的賽後檢討。\n【名次】第 ${m.placement} 名\n【目標陣容】${m.compName ?? '未釘選'}\n【最終棋盤】${boardText || '未記錄'}\n【等級 / 金幣】${m.level} / ${m.gold}\n【散件】${m.components.map((c) => itemById.get(c)?.name).join('、') || '未記錄'}\n【玩家心得】${m.notes || '無'}\n請指出 2～3 個可以改進的地方，並各給一個下次可以嘗試的做法。`,
       });
       update(m.id, { review: text });
@@ -230,11 +230,11 @@ function MatchRow({ m }: { m: MatchRecord }) {
             <button
               type="button"
               onClick={review}
-              disabled={busy || !ai.apiKey}
+              disabled={busy || !signedIn}
               className="inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-lg bg-linear-to-r from-accent-2 to-accent text-sm font-bold text-ink-900 disabled:opacity-40"
             >
               {busy ? <Loader2 size={16} className="animate-spin" /> : <Bot size={16} />}
-              {ai.apiKey ? 'AI 檢討這局' : '需先設定 API Key'}
+              {signedIn ? 'AI 檢討這局' : '登入後可用 AI 檢討'}
             </button>
             <button
               type="button"

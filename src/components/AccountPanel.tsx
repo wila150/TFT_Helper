@@ -64,7 +64,7 @@ export function AccountPanel() {
             </span>
           </div>
           <p className="mt-2 text-xs text-slate-400">
-            {games} 場戰績、{comps} 套自訂陣容已存在你的帳號，用同一個 Google 帳號在其他手機或電腦登入就會自動同步。API Key 不會上傳。
+            {games} 場戰績、{comps} 套自訂陣容已存在你的帳號，用同一個 Google 帳號在其他手機或電腦登入就會自動同步。Riot Key 不會上傳。
           </p>
           {sync === 'error' && <p className="mt-1 text-xs text-rose-300">錯誤：{error}</p>}
           {confirmOut ? (

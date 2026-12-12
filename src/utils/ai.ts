@@ -1,7 +1,6 @@
 /**
- * 直接從瀏覽器呼叫 AI（使用玩家自己的 API Key，Key 只存在本機 localStorage）
+ * AI 分析：透過 Firebase AI Logic 呼叫 Gemini（免費方案，玩家不需要自己的 API Key）
  */
-import type { AiProvider } from '../store/usePlannerStore';
 
 export interface AiImage {
   mediaType: string;
@@ -16,90 +15,25 @@ export const SYSTEM_PROMPT = `你是聯盟戰棋（Teamfight Tactics）的教練
 - 回答精簡，使用條列，總長度約 300 字以內。`;
 
 export async function callAi(opts: {
-  provider: AiProvider;
-  apiKey: string;
-  model: string;
+  /** 舊版欄位，保留相容，已不使用 */
+  provider?: string;
+  apiKey?: string;
+  model?: string;
   prompt: string;
   image?: AiImage | null;
   signal?: AbortSignal;
   system?: string;
   maxTokens?: number;
 }): Promise<string> {
-  const { provider, apiKey, model, prompt, image, signal } = opts;
-  const system = opts.system ?? SYSTEM_PROMPT;
-  const maxTokens = opts.maxTokens ?? 1200;
-  if (!apiKey) throw new Error('請先在設定中填入 API Key');
-  if (!model) throw new Error('請填入模型名稱');
-
-  if (provider === 'anthropic') {
-    const content: unknown[] = [];
-    if (image) content.push({ type: 'image', source: { type: 'base64', media_type: image.mediaType, data: image.base64 } });
-    content.push({ type: 'text', text: prompt });
-    const res = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      signal,
-      headers: {
-        'content-type': 'application/json',
-        'x-api-key': apiKey,
-        'anthropic-version': '2023-06-01',
-        'anthropic-dangerous-direct-browser-access': 'true',
-      },
-      body: JSON.stringify({ model, max_tokens: maxTokens, system, messages: [{ role: 'user', content }] }),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
-    return (data.content ?? [])
-      .filter((b: { type: string }) => b.type === 'text')
-      .map((b: { text: string }) => b.text)
-      .join('\n');
-  }
-
-  if (provider === 'gemini') {
-    const parts: unknown[] = [];
-    if (image) parts.push({ inline_data: { mime_type: image.mediaType, data: image.base64 } });
-    parts.push({ text: prompt });
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model.replace(/^models\//, ''))}:generateContent`,
-      {
-        method: 'POST',
-        signal,
-        headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
-        body: JSON.stringify({
-          system_instruction: { parts: [{ text: system }] },
-          contents: [{ role: 'user', parts }],
-          generationConfig: { maxOutputTokens: Math.max(maxTokens, 2048) },
-        }),
-      },
-    );
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(geminiError(res.status, data?.error?.message));
-    const cand = data.candidates?.[0];
-    const text = (cand?.content?.parts ?? [])
-      .filter((p: { text?: string; thought?: boolean }) => p.text && !p.thought)
-      .map((p: { text: string }) => p.text)
-      .join('\n');
-    if (!text) throw new Error(cand?.finishReason ? `Gemini 沒有回覆（${cand.finishReason}）` : 'Gemini 沒有回覆');
-    return text;
-  }
-
-  // OpenAI 相容（Chat Completions）
-  const userContent: unknown[] = [{ type: 'text', text: prompt }];
-  if (image) userContent.push({ type: 'image_url', image_url: { url: `data:${image.mediaType};base64,${image.base64}` } });
-  const res = await fetch('https://api.openai.com/v1/chat/completions', {
-    method: 'POST',
-    signal,
-    headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
-    body: JSON.stringify({
-      model,
-      messages: [
-        { role: 'system', content: system },
-        { role: 'user', content: userContent },
-      ],
-    }),
+  const { askGemini } = await import('../cloud/ai');
+  const text = await askGemini({
+    system: opts.system ?? SYSTEM_PROMPT,
+    prompt: opts.prompt,
+    image: opts.image ?? null,
+    maxTokens: opts.maxTokens ?? 1200,
   });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
-  return data.choices?.[0]?.message?.content ?? '';
+  if (opts.signal?.aborted) throw new DOMException('aborted', 'AbortError');
+  return text;
 }
 
 /** 讀圖並壓縮成 ≤ 1600px 的 JPEG，降低 token 用量 */
@@ -145,24 +79,3 @@ export function extractJson<T>(text: string): T | null {
   }
 }
 
-function geminiError(status: number, msg?: string): string {
-  if (status === 400 && /API key/i.test(msg ?? '')) return 'Gemini Key 無效，請確認有完整貼上';
-  if (status === 404) return `找不到這個模型，按「可用模型」重新選一個（${msg ?? ''}）`;
-  if (status === 429) return '超過 Gemini 免費額度的速率限制，等一分鐘再試';
-  return msg ?? `HTTP ${status}`;
-}
-
-/** 列出這把 Gemini Key 可用、能產生文字的模型 */
-export async function listGeminiModels(apiKey: string): Promise<string[]> {
-  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', {
-    headers: { 'x-goog-api-key': apiKey },
-  });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(geminiError(res.status, data?.error?.message));
-  return (data.models ?? [])
-    .filter((m: { name: string; supportedGenerationMethods?: string[] }) =>
-      m.supportedGenerationMethods?.includes('generateContent') &&
-      /gemini/.test(m.name) && !/(tts|image|audio|live|embedding|robotics)/.test(m.name))
-    .map((m: { name: string }) => m.name.replace(/^models\//, ''))
-    .sort((a: string, b: string) => b.localeCompare(a, undefined, { numeric: true }));
-}
