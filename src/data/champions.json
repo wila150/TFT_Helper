@@ -4,7 +4,7 @@
     "name": "版本 19.1c",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-12T15:25:57.318Z",
+  "updatedAt": "2026-12-12T18:38:33.676Z",
   "champions": [
     {
       "id": "DA_Yunara19",
@@ -3177,40 +3177,13 @@
       "id": "DA_Sona19",
       "name": "索娜",
       "cost": 7,
-      "traits": [
-        "製作人",
-        "合作"
-      ],
-      "role": "carry",
-      "range": 10,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
       "icon": "/assets/champions/DA_Sona19.jpg",
-      "stats": {
-        "hp": 500,
-        "ad": 40,
-        "as": 0.8,
-        "armor": 50,
-        "mr": 50,
-        "mana": 240,
-        "initialMana": 0,
-        "crit": 0.25,
-        "critMult": 1.4
-      },
-      "ability": {
-        "name": "合作演出：索娜",
-        "desc": "被動：無法普攻。改為每3秒獲得?魔力，對最近的3/3/10名敵人造成120/180/1000 魔攻魔法傷害，並為2/2/5名友軍提供40/65/9999 魔攻護盾，持續3/3/10秒。索娜處於無人能擋狀態。\n\n主動：向戰場發出音波，對所有敵人造成總共1500/2400/9999999 魔攻的分攤魔法傷害，並使其暈眩2/2/30秒。友軍獲得總共250/450/99999 魔攻的分攤護盾，持續5/5/10秒。",
-        "damage": {
-          "values": [
-            1500,
-            2400,
-            9999999
-          ],
-          "kind": "ap"
-        }
-      },
-      "unlock": [
-        "解鎖等級：10",
-        "合作英雄會在玩家戰鬥期間受到20次鼓舞。"
-      ]
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Smeech19",
