@@ -45,7 +45,7 @@ const STEPS: Step[] = [
   },
   {
     title: '第 3 步：拿到散件就點一下',
-    body: '到「散件合成」點你拿到的散件，例如大劍＋拳套。點錯按左上角「−」。電腦可直接按數字鍵 1–9。',
+    body: '到「散件合成」點你拿到的散件，例如大劍＋拳套。點錯按左上角「−」。電腦可直接按數字鍵 1–9、0。',
     setup: (mode) => {
       useTftStore.getState().clearComponents();
       quick('craft')(mode);

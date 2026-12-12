@@ -9,7 +9,8 @@
     "DA_Component_NegatronCloak",
     "DA_Component_GiantsBelt",
     "DA_Component_SparringGloves",
-    "DA_Component_Spatula"
+    "DA_Component_Spatula",
+    "DA_Component_FryingPan"
   ],
   "items": [
     {

@@ -201,7 +201,7 @@ export async function syncCommunityDragon() {
   const byApi = new Map(rawItems.map((it) => [it.apiName, it]));
 
   const components = BASE_COMPONENTS.map((id) => byApi.get(id)).filter(Boolean);
-  if (components.length < 9) warn(`基礎散件只找到 ${components.length}/9 個`);
+  if (components.length < 9) warn(`基礎散件只找到 ${components.length} 個`);
 
   // 可合成成裝：composition 剛好 2 個基礎散件；同組合有多個版本時優先採用本賽季清單中的
   const byPair = new Map();
@@ -615,6 +615,7 @@ const OPGG_COMPONENTS = [
   'DA_Component_GiantsBelt',
   'DA_Component_SparringGloves',
   'DA_Component_Spatula',
+  'DA_Component_FryingPan',
 ];
 const OPGG_TANK_COMPONENTS = new Set(['DA_Component_ChainVest', 'DA_Component_NegatronCloak', 'DA_Component_GiantsBelt']);
 

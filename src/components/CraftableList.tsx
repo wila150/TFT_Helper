@@ -45,7 +45,7 @@ export function CraftableList({ onOpenComp }: { onOpenComp?: (compId: string) =>
                   <div className="flex items-center gap-1.5">
                     <span className="truncate font-semibold text-slate-100">{item.name}</span>
                     {count > 1 && <span className="rounded bg-accent/20 px-1.5 text-xs font-bold text-accent">×{count}</span>}
-                    {item.isEmblem && <span className="rounded bg-accent-2/25 px-1.5 text-[10px] text-purple-200">紋章</span>}
+                    {item.isEmblem && <span className="rounded bg-accent-2/25 px-1.5 text-[10px] text-purple-200">徽章</span>}
                   </div>
                   <div className="mt-0.5 flex items-center gap-0.5 text-slate-500">
                     <ItemIcon id={item.composition[0]} size={16} />

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Lock, Search, X } from 'lucide-react';
-import { boardChampions, completedItems, traitByName } from '../../data';
+import { boardChampions, completedItems, componentItems, traitByName } from '../../data';
 import type { Champion } from '../../types';
 import { ChampionAvatar, ItemIcon } from '../icons';
 
@@ -160,27 +160,28 @@ export function ChampionPicker({ onPick, onClose, title = '選擇英雄' }: { on
 }
 
 export function ItemPicker({ onPick, onClose }: { onPick: (id: string) => void; onClose: () => void }) {
-  const [tab, setTab] = useState<'core' | 'emblem'>('core');
+  const [tab, setTab] = useState<'core' | 'emblem' | 'component'>('core');
   const [q, setQ] = useState('');
-  const list = completedItems.filter((i) => (tab === 'emblem' ? i.isEmblem : !i.isEmblem) && (!q || i.name.includes(q)));
+  const source = tab === 'component' ? componentItems : completedItems.filter((i) => (tab === 'emblem' ? i.isEmblem : !i.isEmblem));
+  const list = source.filter((i) => !q || i.name.includes(q));
   return (
     <Modal title="選擇裝備" onClose={onClose}>
       <div className="mb-3 flex gap-2">
-        {(['core', 'emblem'] as const).map((t) => (
+        {(['core', 'emblem', 'component'] as const).map((t) => (
           <button
             key={t}
             type="button"
             onClick={() => setTab(t)}
             className={`h-10 flex-1 rounded-lg text-sm font-semibold ${tab === t ? 'bg-accent text-ink-900' : 'bg-ink-800 text-slate-300'}`}
           >
-            {t === 'core' ? '成裝' : '紋章'}
+            {t === 'core' ? '成裝' : t === 'emblem' ? '徽章' : '散件'}
           </button>
         ))}
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="搜尋"
-          className="h-10 w-28 rounded-lg bg-ink-800 px-3 text-sm text-white outline-none ring-1 ring-ink-600 focus:ring-accent"
+          className="h-10 w-24 rounded-lg bg-ink-800 px-3 text-sm text-white outline-none ring-1 ring-ink-600 focus:ring-accent"
         />
       </div>
       <div className="grid grid-cols-[repeat(auto-fill,minmax(64px,1fr))] gap-2">

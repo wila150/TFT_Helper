@@ -253,7 +253,7 @@ function CraftTab({ split }: { split: boolean }) {
   const setOpen = useTftStore((s) => s.setOpenCompId);
   return split ? (
     // 左欄寬度依螢幕高度計算，讓 3 排散件剛好放得下；其餘寬度給可合成成裝
-    <div className="grid items-start gap-4" style={{ gridTemplateColumns: 'min(calc((100dvh - 9rem) * 1.12), 46%) minmax(0, 1fr)' }}>
+    <div className="grid items-start gap-4" style={{ gridTemplateColumns: 'min(calc((100dvh - 9rem) * 2.4), 56%) minmax(0, 1fr)' }}>
       <div>
         <ComponentPicker big />
       </div>

@@ -4,7 +4,7 @@ import { componentItems } from '../data';
 import { useTftStore } from '../store/useTftStore';
 
 /**
- * 鍵盤快捷鍵（電腦版）：1–9 = 對應散件 +1、Shift+1–9 = −1、0 = 清空。
+ * 鍵盤快捷鍵（電腦版）：1–9、0 = 對應散件 +1（0 = 第 10 個：平底鍋）、Shift+數字 = −1、Delete / Backspace = 清空。
  * 焦點在輸入框時不作用。
  */
 export function useComponentHotkeys(enabled: boolean) {
@@ -14,18 +14,19 @@ export function useComponentHotkeys(enabled: boolean) {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const s = useTftStore.getState();
+      if (e.key === 'Delete' || e.key === 'Backspace') {
+        s.clearComponents();
+        e.preventDefault();
+        return;
+      }
       const m = e.code.match(/^(?:Digit|Numpad)(\d)$/);
       if (!m) return;
       const n = Number(m[1]);
-      const s = useTftStore.getState();
-      if (n === 0) {
-        s.clearComponents();
-      } else {
-        const it = componentItems[n - 1];
-        if (!it) return;
-        if (e.shiftKey) s.removeComponent(it.id);
-        else s.addComponent(it.id);
-      }
+      const it = componentItems[n === 0 ? 9 : n - 1];
+      if (!it) return;
+      if (e.shiftKey) s.removeComponent(it.id);
+      else s.addComponent(it.id);
       e.preventDefault();
     };
     window.addEventListener('keydown', onKey);
