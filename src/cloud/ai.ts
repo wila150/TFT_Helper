@@ -9,7 +9,7 @@ import { app, auth } from './firebase';
 import type { AiImage } from '../utils/ai';
 
 /** reCAPTCHA v3 網站金鑰（公開資訊） */
-export const RECAPTCHA_SITE_KEY = '';
+export const RECAPTCHA_SITE_KEY = '6LevC0YuAAAAADVJmMY9HVsLwLyWcJSijtRR4OK0';
 export const AI_MODEL = 'gemini-flash-latest';
 
 let ready = false;
