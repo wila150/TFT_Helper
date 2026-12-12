@@ -24,6 +24,8 @@ export async function callAi(opts: {
   signal?: AbortSignal;
   system?: string;
   maxTokens?: number;
+  /** 要求 AI 只回 JSON（截圖辨識用） */
+  json?: boolean;
 }): Promise<string> {
   const { askGemini } = await import('../cloud/ai');
   const text = await askGemini({
@@ -31,6 +33,7 @@ export async function callAi(opts: {
     prompt: opts.prompt,
     image: opts.image ?? null,
     maxTokens: opts.maxTokens ?? 1200,
+    json: opts.json,
   });
   if (opts.signal?.aborted) throw new DOMException('aborted', 'AbortError');
   return text;
@@ -65,7 +68,12 @@ export const LIVE_PROMPT = `你是聯盟戰棋教練，用繁體中文回答。�
 export const VISION_PROMPT = `你負責辨識聯盟戰棋截圖中「玩家自己棋盤上」的單位（不含備戰席、不含對手）。
 只輸出 JSON，不要任何其他文字，格式：
 {"level": 數字或 null, "gold": 數字或 null, "units": [{"name": "英雄名", "star": 1到3, "items": ["裝備名"]}]}
-英雄名與裝備名必須從使用者提供的清單中挑選；看不清楚的就省略。`;
+英雄名與裝備名必須從使用者提供的清單中挑選；看不清楚的就省略。
+- 棋盤在畫面中央的六角格區域；星級看棋子頭上的星星數，裝備是棋子頭上血條旁的小圖示。
+- 棋子很小、沒有名字標示，請交叉比對三種線索再決定：(1) 棋子外型；(2) 畫面左側羈絆欄的羈絆名稱與數量（場上棋子的羈絆加總必須吻合）；(3) 玩家目前追的陣容。
+- 棋盤上的棋子數量通常等於等級（畫面下方「等級 N」）；畫面最下方一排是商店，不要算進去；棋盤下方邊緣的一排是備戰席，也不要算。
+- 等級看畫面下方「等級 N」，金幣看下方中間的金幣數字。
+- 如果截圖裡沒有棋盤（例如只有商店、選秀、或結算畫面），回傳 {"level": null, "gold": null, "units": [], "reason": "看到的是什麼畫面"}。`;
 
 /** 從 AI 回應中取出第一個 JSON 物件 */
 export function extractJson<T>(text: string): T | null {

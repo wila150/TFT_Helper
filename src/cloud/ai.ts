@@ -29,14 +29,15 @@ function friendly(e: unknown): Error {
   return new Error(msg);
 }
 
-export async function askGemini(opts: { system: string; prompt: string; image: AiImage | null; maxTokens: number }): Promise<string> {
+export async function askGemini(opts: { system: string; prompt: string; image: AiImage | null; maxTokens: number; json?: boolean }): Promise<string> {
   if (!auth.currentUser) throw new Error('請先登入 Google 帳號（覆盤 → 帳號），才能使用免費 AI');
   init();
   const ai = getAI(app, { backend: new GoogleAIBackend() });
   const model = getGenerativeModel(ai, {
     model: AI_MODEL,
     systemInstruction: opts.system,
-    generationConfig: { maxOutputTokens: Math.max(opts.maxTokens, 2048) },
+    // 新版 Gemini 會先「思考」再回答，思考也吃輸出額度，給足 8192 以免答案被截斷
+    generationConfig: { maxOutputTokens: 8192, ...(opts.json ? { responseMimeType: 'application/json' } : {}) },
   });
   const parts: Part[] = [];
   if (opts.image) parts.push({ inlineData: { mimeType: opts.image.mediaType, data: opts.image.base64 } });

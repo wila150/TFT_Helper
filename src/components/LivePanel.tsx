@@ -106,16 +106,24 @@ export function LivePanel({ comp }: { comp: Comp }) {
     setBusy('vision');
     setMsg('辨識中…');
     try {
-      const names = boardChampions.map((c) => c.name).join('、');
+      const names = boardChampions.map((c) => `${c.name}(${c.cost}費/${c.traits.join('/')})`).join('、');
+      const target = comp.champions.map((u) => championById.get(u.id)?.name).filter(Boolean).join('、');
       const itemNames = completedItems.map((i) => i.name).join('、');
       const text = await callAi({
         system: VISION_PROMPT,
         maxTokens: 800,
+        json: true,
         image,
-        prompt: `英雄清單：${names}\n裝備清單：${itemNames}\n請辨識這張截圖。`,
+        prompt: `英雄清單（名稱(費用/羈絆)）：${names}\n裝備清單：${itemNames}\n玩家目前追的陣容（場上很可能有其中幾隻）：${target}\n請辨識這張截圖。`,
       });
-      const data = extractJson<{ level?: number | null; gold?: number | null; units?: { name: string; star?: number; items?: string[] }[] }>(text);
-      if (!data?.units?.length) throw new Error('沒有辨識到棋子，請換一張較清楚的截圖');
+      const data = extractJson<{ level?: number | null; gold?: number | null; reason?: string; units?: { name: string; star?: number; items?: string[] }[] }>(text);
+      if (!data) throw new Error(`AI 的回覆無法解讀，請再試一次（AI 回：${text.slice(0, 60) || '空白'}…）`);
+      if (!data.units?.length)
+        throw new Error(
+          data.reason
+            ? `AI 說截圖裡看不到你的棋盤：${data.reason}。請截「準備階段」整個畫面`
+            : '沒有辨識到棋子。請截「準備階段」整個遊戲畫面（要看得到自己的棋盤），不要只截局部',
+        );
       const byName = new Map(boardChampions.map((c) => [c.name, c]));
       const itemByName = new Map(completedItems.map((i) => [i.name, i]));
       const next: BoardUnit[] = [];
