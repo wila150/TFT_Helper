@@ -95,6 +95,17 @@ export interface Comp {
   /** 玩家自訂陣容 */
   custom?: boolean;
   champions: CompUnit[];
+  /** 過渡階段棋盤（OP.GG 開局 / 前期 / 中期），最終陣容 = champions */
+  stages?: CompStage[];
+}
+
+export interface CompStage {
+  key: 'opening' | 'early' | 'mid';
+  level: number;
+  units: { id: string; row: number | null; col: number | null; star: number | null }[];
+  /** 這個階段棋盤的樣本場數 / 前四率 */
+  games?: number;
+  top4Rate?: number | null;
 }
 
 export interface ChampionsFile {

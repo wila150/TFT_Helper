@@ -12,7 +12,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { OPGG_BASE, cleanText, jsonAfter, normOpggTier, objectsWithKey, parseAbilityDamage, parseItemStats, positionsFromDetail, resolvePayloadRefs, rscText, ROLE_MAP, cellToRowCol } from './opgg.mjs';
+import { OPGG_BASE, cleanText, jsonAfter, normOpggTier, objectsWithKey, parseAbilityDamage, parseItemStats, positionsFromDetail, stagesFromDetail, resolvePayloadRefs, rscText, ROLE_MAP, cellToRowCol } from './opgg.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -764,6 +764,11 @@ export async function syncFromOpgg() {
     try {
       const { rsc } = await opggPage(`${OPGG_BASE}/comps/${comp.id}`);
       const pos = positionsFromDetail(rsc);
+      const known = new Set(champById.keys());
+      const stages = stagesFromDetail(rsc)
+        .map((st) => ({ ...st, units: st.units.filter((u) => known.has(u.id)) }))
+        .filter((st) => st.units.length);
+      if (stages.length) comp.stages = stages;
       const taken = new Set();
       // 先放主C / 主坦，再放其他
       const order = [...comp.champions].sort((a, b) => (a.role ? 0 : 1) - (b.role ? 0 : 1));

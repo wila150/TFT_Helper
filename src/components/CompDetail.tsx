@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { PencilLine, Pin, PinOff } from 'lucide-react';
 import { usePlannerStore } from '../store/usePlannerStore';
-import type { Comp } from '../types';
+import type { Comp, CompStage } from '../types';
 import { championById, itemById } from '../data';
 import { useComponentCounts } from '../hooks/useTft';
 import { useTftStore } from '../store/useTftStore';
@@ -103,6 +103,10 @@ export function CompDetail({
   sidePanel?: { label: string; node: ReactNode };
 }) {
   const [side, setSide] = useState<'panel' | 'recipes'>('panel');
+  const [stageKey, setStageKey] = useState<string>('final');
+  const stages = comp.stages ?? [];
+  const stage = stages.find((s) => s.key === stageKey) ?? null;
+  const shown = stage ? stageAsComp(comp, stage) : comp;
   const carriers = [...comp.champions]
     .filter((u) => u.items.length)
     .sort((a, b) => (a.role === 'carry' ? 0 : a.role === 'tank' ? 1 : 2) - (b.role === 'carry' ? 0 : b.role === 'tank' ? 1 : 2));
@@ -118,7 +122,9 @@ export function CompDetail({
   );
   const board = (
     <div className="rounded-xl bg-ink-850 p-2 ring-1 ring-ink-700" data-tour="pinned-board">
-      <HexBoard comp={comp} size={boardSize} />
+      {stages.length > 0 && <StageTabs comp={comp} value={stageKey} onChange={setStageKey} />}
+      <HexBoard comp={shown} size={boardSize} />
+      {stages.length > 0 && <StageHint comp={comp} stageKey={stageKey} />}
     </div>
   );
   const recipes = (
@@ -216,4 +222,76 @@ export function goPlanBoard() {
   s.setMobileTab('plan');
   s.setDesktopMode('plan');
   window.scrollTo({ top: 0 });
+}
+
+const STAGE_LABEL: Record<string, string> = { opening: '開局', early: '前期', mid: '中期', final: '最終' };
+
+/** 把過渡階段的棋盤轉成可以畫的 Comp（沿用最終陣容的主C/主坦標記，裝備只在最終顯示） */
+function stageAsComp(comp: Comp, stage: CompStage): Comp {
+  const roleOf = new Map(comp.champions.map((u) => [u.id, u.role]));
+  return {
+    ...comp,
+    champions: stage.units.map((u) => ({ id: u.id, row: u.row, col: u.col, star: u.star, items: [], role: roleOf.get(u.id) ?? null })),
+  };
+}
+
+function stageIds(comp: Comp, key: string): string[] {
+  if (key === 'final') return comp.champions.map((u) => u.id);
+  return comp.stages?.find((s) => s.key === key)?.units.map((u) => u.id) ?? [];
+}
+
+function StageTabs({ comp, value, onChange }: { comp: Comp; value: string; onChange: (k: string) => void }) {
+  const list = [...(comp.stages ?? []).map((s) => ({ key: s.key, level: s.level })), { key: 'final', level: comp.level ?? comp.champions.length }];
+  return (
+    <div className="mb-2 flex gap-1 rounded-lg bg-ink-900 p-0.5" role="tablist" aria-label="陣容階段">
+      {list.map((s, i) => (
+        <button
+          key={s.key}
+          type="button"
+          role="tab"
+          aria-selected={value === s.key}
+          onClick={() => onChange(s.key)}
+          className={`flex h-9 flex-1 items-center justify-center gap-1 rounded-md text-xs font-semibold whitespace-nowrap ${
+            value === s.key ? 'bg-accent text-ink-900' : 'text-slate-300 hover:bg-ink-700'
+          }`}
+        >
+          {i > 0 && <span className={value === s.key ? 'text-ink-900/60' : 'text-slate-600'}>›</span>}
+          {STAGE_LABEL[s.key]}
+          <span className={`font-normal ${value === s.key ? 'text-ink-900/70' : 'text-slate-500'}`}>{s.level}級</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** 這一階段相對上一階段新增 / 移除了誰 */
+function StageHint({ comp, stageKey }: { comp: Comp; stageKey: string }) {
+  const order = [...(comp.stages ?? []).map((s) => s.key as string), 'final'];
+  const idx = order.indexOf(stageKey);
+  const cur = stageIds(comp, stageKey);
+  const prev = idx > 0 ? stageIds(comp, order[idx - 1]) : [];
+  const name = (id: string) => championById.get(id)?.name ?? id;
+  const added = cur.filter((id) => !prev.includes(id)).map(name);
+  const removed = prev.filter((id) => !cur.includes(id)).map(name);
+  const stage = comp.stages?.find((s) => s.key === stageKey);
+  return (
+    <div className="mt-2 space-y-0.5 px-1 text-[11px] leading-relaxed">
+      {idx === 0 ? (
+        <p className="text-slate-300">先上：{cur.map(name).join('、')}</p>
+      ) : (
+        <>
+          {added.length > 0 && <p className="text-emerald-300">＋ 加入：{added.join('、')}</p>}
+          {removed.length > 0 && <p className="text-rose-300">－ 換掉：{removed.join('、')}</p>}
+          {!added.length && !removed.length && <p className="text-slate-400">棋子相同，升星或補裝備</p>}
+        </>
+      )}
+      {stage?.games ? (
+        <p className="text-slate-500">
+          OP.GG {stage.games.toLocaleString()} 場{stage.top4Rate != null ? ` · 前四 ${Math.round(stage.top4Rate * 100)}%` : ''}
+        </p>
+      ) : stageKey === 'final' ? (
+        <p className="text-slate-500">裝備請看下方合成路線</p>
+      ) : null}
+    </div>
+  );
 }

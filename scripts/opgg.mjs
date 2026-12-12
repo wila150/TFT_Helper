@@ -221,3 +221,44 @@ export function parseAbilityDamage(desc = '') {
   if (!best) return null;
   return { values: best.values, kind: best.kind };
 }
+
+/** 陣容詳細頁的分段棋盤：開局 / 前期 / 中期（最終陣容另外存在 comp.champions） */
+export function stagesFromDetail(rsc) {
+  const tables = jsonAfter(rsc, '"tables":');
+  const i = rsc.indexOf('"early":{');
+  if (!tables?.champions || i < 0) return [];
+  let depth = 0;
+  let k = i - 1;
+  for (; k > 0; k--) {
+    if (rsc[k] === '}') depth++;
+    else if (rsc[k] === '{') {
+      if (depth === 0) break;
+      depth--;
+    }
+  }
+  let obj;
+  try {
+    obj = JSON.parse(extractBalanced(rsc, k));
+  } catch {
+    return [];
+  }
+  const toStage = (key, st) => {
+    if (!st || !Array.isArray(st.units) || !st.units.length) return null;
+    const units = [];
+    for (const u of st.units) {
+      const id = tables.champions[u.champion]?.key;
+      if (!id || units.some((x) => x.id === id)) continue;
+      const rc = cellToRowCol(u.cell);
+      units.push({ id, row: rc?.row ?? null, col: rc?.col ?? null, star: u.star ?? 1 });
+    }
+    const play = st.play ?? 0;
+    return { key, level: st.level ?? units.length, units, games: play, top4Rate: play ? Math.round(((st.win ?? 0) / play) * 1000) / 1000 : null };
+  };
+  const early = toStage('early', obj.early);
+  const mid = toStage('mid', obj.middle);
+  const firstLevel = early?.level ?? mid?.level ?? 99;
+  const opening = (Array.isArray(obj.buildUp) ? obj.buildUp : [])
+    .filter((b) => (b?.level ?? 99) < firstLevel)
+    .sort((a, b) => (a.level ?? 0) - (b.level ?? 0) || (b.play ?? 0) - (a.play ?? 0))[0];
+  return [toStage('opening', opening), early, mid].filter(Boolean);
+}
