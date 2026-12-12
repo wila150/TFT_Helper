@@ -3,7 +3,7 @@ import { createJSONStorage, persist } from 'zustand/middleware';
 import type { BoardUnit } from '../types';
 import { DEFAULT_TABLES, type OddsInput, type OddsTables } from '../utils/odds';
 
-export type AiProvider = 'anthropic' | 'openai';
+export type AiProvider = 'anthropic' | 'openai' | 'gemini';
 
 interface PlannerState {
   board: BoardUnit[];
@@ -41,6 +41,7 @@ const at = (b: BoardUnit[], r: number, c: number) => b.findIndex((u) => u.row ==
 export const DEFAULT_MODELS: Record<AiProvider, string> = {
   anthropic: 'claude-sonnet-5-5',
   openai: '',
+  gemini: 'gemini-flash-latest',
 };
 
 export const usePlannerStore = create<PlannerState>()(

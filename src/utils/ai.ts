@@ -54,6 +54,34 @@ export async function callAi(opts: {
       .join('\n');
   }
 
+  if (provider === 'gemini') {
+    const parts: unknown[] = [];
+    if (image) parts.push({ inline_data: { mime_type: image.mediaType, data: image.base64 } });
+    parts.push({ text: prompt });
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model.replace(/^models\//, ''))}:generateContent`,
+      {
+        method: 'POST',
+        signal,
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+        body: JSON.stringify({
+          system_instruction: { parts: [{ text: system }] },
+          contents: [{ role: 'user', parts }],
+          generationConfig: { maxOutputTokens: Math.max(maxTokens, 2048) },
+        }),
+      },
+    );
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(geminiError(res.status, data?.error?.message));
+    const cand = data.candidates?.[0];
+    const text = (cand?.content?.parts ?? [])
+      .filter((p: { text?: string; thought?: boolean }) => p.text && !p.thought)
+      .map((p: { text: string }) => p.text)
+      .join('\n');
+    if (!text) throw new Error(cand?.finishReason ? `Gemini 沒有回覆（${cand.finishReason}）` : 'Gemini 沒有回覆');
+    return text;
+  }
+
   // OpenAI 相容（Chat Completions）
   const userContent: unknown[] = [{ type: 'text', text: prompt }];
   if (image) userContent.push({ type: 'image_url', image_url: { url: `data:${image.mediaType};base64,${image.base64}` } });
@@ -115,4 +143,26 @@ export function extractJson<T>(text: string): T | null {
   } catch {
     return null;
   }
+}
+
+function geminiError(status: number, msg?: string): string {
+  if (status === 400 && /API key/i.test(msg ?? '')) return 'Gemini Key 無效，請確認有完整貼上';
+  if (status === 404) return `找不到這個模型，按「可用模型」重新選一個（${msg ?? ''}）`;
+  if (status === 429) return '超過 Gemini 免費額度的速率限制，等一分鐘再試';
+  return msg ?? `HTTP ${status}`;
+}
+
+/** 列出這把 Gemini Key 可用、能產生文字的模型 */
+export async function listGeminiModels(apiKey: string): Promise<string[]> {
+  const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', {
+    headers: { 'x-goog-api-key': apiKey },
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(geminiError(res.status, data?.error?.message));
+  return (data.models ?? [])
+    .filter((m: { name: string; supportedGenerationMethods?: string[] }) =>
+      m.supportedGenerationMethods?.includes('generateContent') &&
+      /gemini/.test(m.name) && !/(tts|image|audio|live|embedding|robotics)/.test(m.name))
+    .map((m: { name: string }) => m.name.replace(/^models\//, ''))
+    .sort((a: string, b: string) => b.localeCompare(a, undefined, { numeric: true }));
 }
