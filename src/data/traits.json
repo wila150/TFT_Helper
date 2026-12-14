@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:34:49.839Z",
+  "updatedAt": "2026-12-14T08:59:08.183Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -1050,6 +1050,20 @@
       ]
     },
     {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Teemo19_UniqueTrait",
       "name": "熱潮製造者",
       "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
@@ -1075,20 +1089,6 @@
       "name": "熱潮製造者",
       "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
       "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1391,6 +1391,20 @@
       "levels": []
     },
     {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Heavenscale19",
       "name": "古風",
       "desc": "古風英雄提升能力值，並隨著玩家等級成長。",
@@ -1479,20 +1493,6 @@
       "levels": []
     },
     {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Zeri19_UniqueTrait",
       "name": "哥特",
       "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
@@ -1500,20 +1500,6 @@
       "levels": []
     },
     {
-      "id": "DA_Akali_TrueDamage19_UniqueTrait",
-      "name": "自由發揮",
-      "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
-      "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Akali_TrueDamage19_UniqueTrait",
-      "name": "自由發揮",
-      "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
-      "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Sona19_UniqueTrait",
       "name": "製作人",
       "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
@@ -1562,6 +1548,20 @@
           "desc": "(5) 22% 攻擊力 魔攻"
         }
       ]
+    },
+    {
+      "id": "DA_Akali_TrueDamage19_UniqueTrait",
+      "name": "自由發揮",
+      "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
+      "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Akali_TrueDamage19_UniqueTrait",
+      "name": "自由發揮",
+      "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
+      "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
+      "levels": []
     }
   ]
 }
