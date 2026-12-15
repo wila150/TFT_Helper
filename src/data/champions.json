@@ -4,7 +4,7 @@
     "name": "版本 19.1c",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-14T08:59:08.183Z",
+  "updatedAt": "2026-12-15T14:58:36.211Z",
   "champions": [
     {
       "id": "DA_Yunara19",
@@ -2676,12 +2676,36 @@
       "id": "DA_Nidalee19",
       "name": "奈德麗",
       "cost": 5,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
+      "traits": [
+        "流浪樂手",
+        "編舞者"
+      ],
+      "role": "carry",
+      "range": 6,
       "icon": "/assets/champions/DA_Nidalee19.jpg",
-      "stats": null,
-      "ability": null,
+      "stats": {
+        "hp": 1200,
+        "ad": 50,
+        "as": 0.8,
+        "armor": 65,
+        "mr": 65,
+        "mana": 45,
+        "initialMana": 20,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "撲擊派對/生命之舞",
+        "desc": "撲擊派對：朝敵軍猛撲4/4/99次，造成125/185/2000 魔攻魔法傷害，傷害逐次+ 40/40/75%。\n\n生命之舞：回復325/500/2000 魔攻生命。朝目標投擲標槍，造成360/540/3000 魔攻魔法傷害，並在目標周圍撒落3朵花。片刻後，花朵對1格範圍內的敵軍造成80/120/500 魔攻魔法傷害。\n\n處於美洲獅形態時施放「撲擊派對」，處於人類形態時施放「生命之舞」。",
+        "damage": {
+          "values": [
+            360,
+            540,
+            3000
+          ],
+          "kind": "ap"
+        }
+      },
       "unlock": null
     },
     {
@@ -3165,52 +3189,50 @@
       "id": "DA_BaronNashor19",
       "name": "巴龍納什",
       "cost": 7,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/DA_BaronNashor19.jpg",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "DA_Sona19",
-      "name": "索娜",
-      "cost": 7,
       "traits": [
-        "製作人",
-        "合作"
+        "一怪樂團"
       ],
       "role": "carry",
-      "range": 10,
-      "icon": "/assets/champions/DA_Sona19.jpg",
+      "range": 2,
+      "icon": "/assets/champions/DA_BaronNashor19.jpg",
       "stats": {
-        "hp": 500,
-        "ad": 40,
-        "as": 0.8,
-        "armor": 50,
-        "mr": 50,
-        "mana": 240,
-        "initialMana": 0,
+        "hp": 2500,
+        "ad": 140,
+        "as": 0.55,
+        "armor": 80,
+        "mr": 80,
+        "mana": 120,
+        "initialMana": 80,
         "crit": 0.25,
         "critMult": 1.4
       },
       "ability": {
-        "name": "合作演出：索娜",
-        "desc": "被動：無法普攻。改為每3秒獲得?魔力，對最近的3/3/10名敵人造成120/180/1000 魔攻魔法傷害，並為2/2/5名友軍提供40/65/9999 魔攻護盾，持續3/3/10秒。索娜處於無人能擋狀態。\n\n主動：向戰場發出音波，對所有敵人造成總共1500/2400/9999999 魔攻的分攤魔法傷害，並使其暈眩2/2/30秒。友軍獲得總共250/450/99999 魔攻的分攤護盾，持續5/5/10秒。",
+        "name": "集合吧！樂團",
+        "desc": "召喚一支8人管弦樂團和一隻樂句使者，將所有敵人擊飛1秒。對所有敵人造成總共550/825/2475 攻擊力物理傷害與650/1000/3000 魔攻魔法傷害，由敵人分攤。\n\n每隻小兵攻擊4次，每次造成33/50/250 攻擊力物理傷害。",
         "damage": {
           "values": [
-            1500,
-            2400,
-            9999999
+            650,
+            1000,
+            3000
           ],
           "kind": "ap"
         }
       },
       "unlock": [
-        "解鎖等級：10",
-        "合作英雄會在玩家戰鬥期間受到20次鼓舞。"
+        "收集巴龍樂團全部5名成員。\n用我方最強大的馬爾札哈造成60000傷害。"
       ]
+    },
+    {
+      "id": "DA_Sona19",
+      "name": "索娜",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/DA_Sona19.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Smeech19",

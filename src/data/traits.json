@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:59:08.183Z",
+  "updatedAt": "2026-12-15T14:58:36.211Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -976,120 +976,96 @@
       "levels": []
     },
     {
-      "id": "DA_Prodigy19",
-      "name": "不世之才",
-      "desc": "我方隊伍獲得1魔力回復。不世之才獲得更多。",
-      "icon": "/assets/traits/DA_Prodigy19.svg",
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 2"
+          "desc": "(2) 10分貝"
         },
         {
           "count": 3,
           "style": 3,
-          "desc": "(3) 3"
+          "desc": "(3) 16分貝"
         },
         {
           "count": 4,
-          "style": 3,
-          "desc": "(4) 5"
-        },
-        {
-          "count": 5,
           "style": 5,
-          "desc": "(5) 6 ；生命最低的友軍會回復相當於「不世之才」技能傷害10%的生命。"
+          "desc": "(4) 18分貝。混音效果提高50%。"
         }
       ]
     },
     {
-      "id": "DA_Manager19",
-      "name": "經紀人",
-      "desc": "獲得一個聚光燈棋格。戰鬥開始時與每隔5秒，站在其中的友軍獲得加成。",
-      "icon": "/assets/traits/DA_Manager19.svg",
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 6% 攻擊力 魔攻"
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
         },
         {
           "count": 3,
-          "style": 5,
-          "desc": "(3)且獲得8魔力"
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的33%"
         },
         {
           "count": 4,
           "style": 5,
-          "desc": "(4) 而且還會掉落1金幣!?（累計：?）"
+          "desc": "(4) 2次反彈；造成前一次傷害的33%"
         }
       ]
     },
     {
-      "id": "DA_Mosher19",
-      "name": "殺戮者",
-      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
-      "icon": "/assets/traits/DA_Mosher19.svg",
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 20% 攻速，8% 全能吸血"
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
         },
         {
           "count": 4,
-          "style": 3,
-          "desc": "(4) 35% 攻速，10% 全能吸血"
-        },
-        {
-          "count": 6,
           "style": 5,
-          "desc": "(6) 55% 攻速、12% 全能吸血"
+          "desc": "(4) 18分貝。混音效果提高50%。"
         }
       ]
     },
     {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Teemo19_UniqueTrait",
-      "name": "熱潮製造者",
-      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
-      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Teemo19_UniqueTrait",
-      "name": "熱潮製造者",
-      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
-      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
-      "levels": []
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的33%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的33%"
+        }
+      ]
     },
     {
       "id": "DA_Renegade19",
@@ -1116,6 +1092,34 @@
           "count": 5,
           "style": 5,
           "desc": "(5) 35% 暴擊率、22% 暴擊傷害。此外，叛徒會獲得10%續戰力。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Prodigy19",
+      "name": "不世之才",
+      "desc": "我方隊伍獲得1魔力回復。不世之才獲得更多。",
+      "icon": "/assets/traits/DA_Prodigy19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 2"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 3"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 5"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "(5) 6 ；生命最低的友軍會回復相當於「不世之才」技能傷害10%的生命。"
         }
       ]
     },
@@ -1166,108 +1170,90 @@
       ]
     },
     {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的33%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的33%"
-        }
-      ]
-    },
-    {
-      "id": "DA_TwistedFate19_UniqueTrait",
-      "name": "探戈",
-      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
-      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "熱潮製造者",
+      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
+      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
       "levels": []
     },
     {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的33%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的33%"
-        }
-      ]
-    },
-    {
-      "id": "DA_TwistedFate19_UniqueTrait",
-      "name": "探戈",
-      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
-      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
       "levels": []
     },
     {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "熱潮製造者",
+      "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
+      "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Mosher19",
+      "name": "殺戮者",
+      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
+      "icon": "/assets/traits/DA_Mosher19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
+          "desc": "(2) 20% 攻速，8% 全能吸血"
         },
         {
           "count": 4,
+          "style": 3,
+          "desc": "(4) 35% 攻速，10% 全能吸血"
+        },
+        {
+          "count": 6,
           "style": 5,
-          "desc": "(4) 18分貝。混音效果提高50%。"
+          "desc": "(6) 55% 攻速、12% 全能吸血"
         }
       ]
     },
     {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "id": "DA_Manager19",
+      "name": "經紀人",
+      "desc": "獲得一個聚光燈棋格。戰鬥開始時與每隔5秒，站在其中的友軍獲得加成。",
+      "icon": "/assets/traits/DA_Manager19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 10分貝"
+          "desc": "(2) 6% 攻擊力 魔攻"
         },
         {
           "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
+          "style": 5,
+          "desc": "(3)且獲得8魔力"
         },
         {
           "count": 4,
           "style": 5,
-          "desc": "(4) 18分貝。混音效果提高50%。"
+          "desc": "(4) 而且還會掉落1金幣!?（累計：?）"
         }
       ]
     },
@@ -1300,10 +1286,38 @@
       ]
     },
     {
-      "id": "DA_Malzahar19_UniqueTrait",
-      "name": "作曲",
-      "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
-      "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
+      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
+      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Alistar19_UniqueTrait",
+      "name": "鄉村音樂",
+      "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
+      "icon": "/assets/traits/DA_Alistar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Alistar19_UniqueTrait",
+      "name": "鄉村音樂",
+      "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
+      "icon": "/assets/traits/DA_Alistar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_DrMundo19_UniqueTrait",
+      "name": "音樂界巨頭",
+      "desc": "現在以及每4回合獲得一份唱片合約。簽約的英雄獲得5%傷害增幅，取得擊殺時，賦予蒙多醫生25生命永久。\n\n總生命：?\n下一份合約：?/4\n\n唱片藝人被出售或放到備戰區時，會退還唱片合約。",
+      "icon": "/assets/traits/DA_DrMundo19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1311,6 +1325,34 @@
       "name": "作曲",
       "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
       "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "流浪樂手",
+      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
+      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_DrMundo19_UniqueTrait",
+      "name": "音樂界巨頭",
+      "desc": "現在以及每4回合獲得一份唱片合約。簽約的英雄獲得5%傷害增幅，取得擊殺時，賦予蒙多醫生25生命永久。\n\n總生命：?\n下一份合約：?/4\n\n唱片藝人被出售或放到備戰區時，會退還唱片合約。",
+      "icon": "/assets/traits/DA_DrMundo19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Malzahar19_UniqueTrait",
+      "name": "作曲",
+      "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
+      "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "流浪樂手",
+      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
+      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1342,20 +1384,6 @@
       ]
     },
     {
-      "id": "DA_Alistar19_UniqueTrait",
-      "name": "鄉村音樂",
-      "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
-      "icon": "/assets/traits/DA_Alistar19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Alistar19_UniqueTrait",
-      "name": "鄉村音樂",
-      "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
-      "icon": "/assets/traits/DA_Alistar19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Gwen19_UniqueTrait",
       "name": "旋律之心",
       "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
@@ -1370,13 +1398,6 @@
       "levels": []
     },
     {
-      "id": "DA_DrMundo19_UniqueTrait",
-      "name": "音樂界巨頭",
-      "desc": "現在以及每4回合獲得一份唱片合約。簽約的英雄獲得5%傷害增幅，取得擊殺時，賦予蒙多醫生25生命永久。\n\n總生命：?\n下一份合約：?/4\n\n唱片藝人被出售或放到備戰區時，會退還唱片合約。",
-      "icon": "/assets/traits/DA_DrMundo19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Gwen19_UniqueTrait",
       "name": "旋律之心",
       "desc": "戰鬥開始後的12秒內，你最強的關被迷霧包圍，無法成為普攻目標。身處迷霧的友軍獲得10%續戰力。",
@@ -1388,20 +1409,6 @@
       "name": "8位元",
       "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
       "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1432,13 +1439,6 @@
       "name": "風之女神",
       "desc": "戰鬥開始：我方最強大的珍娜釋放一道往前移動的龍捲風，擊飛路徑上的敵軍1.25秒。",
       "icon": "/assets/traits/DA_Janna19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_DrMundo19_UniqueTrait",
-      "name": "音樂界巨頭",
-      "desc": "現在以及每4回合獲得一份唱片合約。簽約的英雄獲得5%傷害增幅，取得擊殺時，賦予蒙多醫生25生命永久。\n\n總生命：?\n下一份合約：?/4\n\n唱片藝人被出售或放到備戰區時，會退還唱片合約。",
-      "icon": "/assets/traits/DA_DrMundo19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1486,10 +1486,17 @@
       "levels": []
     },
     {
-      "id": "DA_Zeri19_UniqueTrait",
-      "name": "哥特",
-      "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
-      "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
+      "id": "DA_BaronNashor19_UniqueTrait",
+      "name": "一怪樂團",
+      "desc": "巴龍納什占據2個隊伍人口，並且無人能擋。\n\n巴龍納什第一次施放技能後，會用歌聲籠罩盤面，會從所有敵軍身上竊取?物攻、魔攻、攻速和暴擊率。",
+      "icon": "/assets/traits/DA_BaronNashor19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_BaronNashor19_UniqueTrait",
+      "name": "一怪樂團",
+      "desc": "巴龍納什占據2個隊伍人口，並且無人能擋。\n\n巴龍納什第一次施放技能後，會用歌聲籠罩盤面，會從所有敵軍身上竊取?物攻、魔攻、攻速和暴擊率。",
+      "icon": "/assets/traits/DA_BaronNashor19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1500,54 +1507,25 @@
       "levels": []
     },
     {
-      "id": "DA_Sona19_UniqueTrait",
-      "name": "製作人",
-      "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
-      "icon": "/assets/traits/DA_Sona19_UniqueTrait.svg",
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
       "levels": []
     },
     {
-      "id": "DA_Collab19",
-      "name": "合作",
-      "desc": "合作英雄在受到或造成8次傷害後會受到鼓舞，提升雙攻。\n\n玩家戰鬥期間，每累積7次鼓舞，可獲得合作英雄的複製體。(?/7)",
-      "icon": "/assets/traits/DA_Collab19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) ? 攻擊力 魔攻"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 22% 攻擊力 魔攻"
-        }
-      ]
-    },
-    {
-      "id": "DA_Sona19_UniqueTrait",
-      "name": "製作人",
-      "desc": "索娜上場時，選擇一個樂團共同演出，並獲得他們的特性。\n\n索娜會將所有額外的物攻與攻速轉化為魔攻。",
-      "icon": "/assets/traits/DA_Sona19_UniqueTrait.svg",
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "己方每秒回復0.8%最大生命。\n\n施放技能6次後，進入迪斯可狂熱，為己方提供125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
       "levels": []
     },
     {
-      "id": "DA_Collab19",
-      "name": "合作",
-      "desc": "合作英雄在受到或造成8次傷害後會受到鼓舞，提升雙攻。\n\n玩家戰鬥期間，每累積7次鼓舞，可獲得合作英雄的複製體。(?/7)",
-      "icon": "/assets/traits/DA_Collab19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) ? 攻擊力 魔攻"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 22% 攻擊力 魔攻"
-        }
-      ]
+      "id": "DA_Zeri19_UniqueTrait",
+      "name": "哥特",
+      "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
+      "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
+      "levels": []
     },
     {
       "id": "DA_Akali_TrueDamage19_UniqueTrait",
