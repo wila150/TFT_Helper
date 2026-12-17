@@ -4,28 +4,28 @@
     "name": "版本 19.2",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-17T01:24:56.512Z",
+  "updatedAt": "2026-12-17T23:37:41.541Z",
   "champions": [
     {
-      "id": "DA_Yunara19",
+      "id": "Yunara",
       "name": "尤娜拉",
       "cost": 1,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Yunara19.jpg",
+      "icon": "/assets/champions/Yunara.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
     },
     {
-      "id": "DA_Katarina19",
+      "id": "Katarina",
       "name": "卡特蓮娜",
       "cost": 1,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Katarina19.jpg",
+      "icon": "/assets/champions/Katarina.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -177,13 +177,13 @@
       "unlock": null
     },
     {
-      "id": "DA_Varus19",
+      "id": "Varus",
       "name": "法洛士",
       "cost": 1,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Varus19.jpg",
+      "icon": "/assets/champions/Varus.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -936,6 +936,30 @@
       ]
     },
     {
+      "id": "SeraphineRisingStar",
+      "name": "瑟菈紛",
+      "cost": 2,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/SeraphineRisingStar.webp",
+      "stats": null,
+      "ability": null,
+      "unlock": null
+    },
+    {
+      "id": "SeraphineSuperstar",
+      "name": "瑟菈紛",
+      "cost": 2,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/SeraphineSuperstar.webp",
+      "stats": null,
+      "ability": null,
+      "unlock": null
+    },
+    {
       "id": "DA_Jax19",
       "name": "賈克斯",
       "cost": 2,
@@ -1046,13 +1070,13 @@
       "unlock": null
     },
     {
-      "id": "DA_RenataGlasc19",
+      "id": "RenataGlasc",
       "name": "睿娜妲．格萊斯克",
       "cost": 2,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_RenataGlasc19.jpg",
+      "icon": "/assets/champions/RenataGlasc.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -3186,13 +3210,13 @@
       ]
     },
     {
-      "id": "DA_BaronNashor19",
+      "id": "BaronNashor",
       "name": "巴龍納什",
       "cost": 7,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_BaronNashor19.jpg",
+      "icon": "/assets/champions/BaronNashor.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -3201,10 +3225,97 @@
       "id": "DA_Sona19",
       "name": "索娜",
       "cost": 7,
+      "traits": [
+        "製作人",
+        "合作"
+      ],
+      "role": "carry",
+      "range": 10,
+      "icon": "/assets/champions/DA_Sona19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 40,
+        "as": 0.8,
+        "armor": 50,
+        "mr": 50,
+        "mana": 240,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "合作演出：索娜",
+        "desc": "被動：無法普攻，改為每3秒獲得?魔力，對3/3/10名最靠近的敵軍造成120/180/1000 魔攻魔法傷害，並賦予2/2/5名友軍40/65/9999 魔攻護盾，持續3/3/10秒。索娜進入無人能擋狀態。\n\n主動：在戰場上釋放一道音波，造成1750/2750/9999999 魔攻魔法傷害(由所有敵軍均分)，並使其暈眩2/2/30秒。友軍獲得300/650/99999 魔攻護盾(由所有友軍均分)，持續5/5/10秒。",
+        "damage": {
+          "values": [
+            1750,
+            2750,
+            9999999
+          ],
+          "kind": "ap"
+        }
+      },
+      "unlock": [
+        "解鎖等級：10",
+        "合作英雄會在玩家戰鬥期間受到20次鼓舞。"
+      ]
+    },
+    {
+      "id": "SonaHeartsteel",
+      "name": "索娜",
+      "cost": 7,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Sona19.jpg",
+      "icon": "/assets/champions/SonaHeartsteel.webp",
+      "stats": null,
+      "ability": null,
+      "unlock": null
+    },
+    {
+      "id": "SonaIonicSpark",
+      "name": "索娜",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/SonaIonicSpark.webp",
+      "stats": null,
+      "ability": null,
+      "unlock": null
+    },
+    {
+      "id": "SonaKDA",
+      "name": "索娜",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/SonaKDA.webp",
+      "stats": null,
+      "ability": null,
+      "unlock": null
+    },
+    {
+      "id": "SonaPentakill",
+      "name": "索娜",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/SonaPentakill.webp",
+      "stats": null,
+      "ability": null,
+      "unlock": null
+    },
+    {
+      "id": "SonaTrueDamage",
+      "name": "索娜",
+      "cost": 7,
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/SonaTrueDamage.webp",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -3249,13 +3360,13 @@
       ]
     },
     {
-      "id": "DA_Rakan19",
+      "id": "Rakan",
       "name": "銳空",
       "cost": 7,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/DA_Rakan19.jpg",
+      "icon": "/assets/champions/Rakan.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
