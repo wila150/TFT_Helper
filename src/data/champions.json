@@ -4,7 +4,7 @@
     "name": "版本 19.2",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-17T23:37:41.541Z",
+  "updatedAt": "2026-12-18T23:41:43.259Z",
   "champions": [
     {
       "id": "Yunara",
@@ -3222,43 +3222,16 @@
       "unlock": null
     },
     {
-      "id": "DA_Sona19",
+      "id": "Sona",
       "name": "索娜",
       "cost": 7,
-      "traits": [
-        "製作人",
-        "合作"
-      ],
-      "role": "carry",
-      "range": 10,
-      "icon": "/assets/champions/DA_Sona19.jpg",
-      "stats": {
-        "hp": 500,
-        "ad": 40,
-        "as": 0.8,
-        "armor": 50,
-        "mr": 50,
-        "mana": 240,
-        "initialMana": 0,
-        "crit": 0.25,
-        "critMult": 1.4
-      },
-      "ability": {
-        "name": "合作演出：索娜",
-        "desc": "被動：無法普攻，改為每3秒獲得?魔力，對3/3/10名最靠近的敵軍造成120/180/1000 魔攻魔法傷害，並賦予2/2/5名友軍40/65/9999 魔攻護盾，持續3/3/10秒。索娜進入無人能擋狀態。\n\n主動：在戰場上釋放一道音波，造成1750/2750/9999999 魔攻魔法傷害(由所有敵軍均分)，並使其暈眩2/2/30秒。友軍獲得300/650/99999 魔攻護盾(由所有友軍均分)，持續5/5/10秒。",
-        "damage": {
-          "values": [
-            1750,
-            2750,
-            9999999
-          ],
-          "kind": "ap"
-        }
-      },
-      "unlock": [
-        "解鎖等級：10",
-        "合作英雄會在玩家戰鬥期間受到20次鼓舞。"
-      ]
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/Sona.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "SonaHeartsteel",
