@@ -4,7 +4,7 @@
     "name": "版本 19.2",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-18T23:41:43.259Z",
+  "updatedAt": "2026-12-19T23:00:29.567Z",
   "champions": [
     {
       "id": "Yunara",
@@ -177,15 +177,39 @@
       "unlock": null
     },
     {
-      "id": "Varus",
+      "id": "DA_Varus19",
       "name": "法洛士",
       "cost": 1,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/Varus.jpg",
-      "stats": null,
-      "ability": null,
+      "traits": [
+        "搖滾樂",
+        "要不要來首安可曲"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_Varus19.jpg",
+      "stats": {
+        "hp": 500,
+        "ad": 35,
+        "as": 0.7,
+        "armor": 25,
+        "mr": 25,
+        "mana": 65,
+        "initialMana": 30,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "千箭齊發",
+        "desc": "釋放腐敗箭雨，對目標造成275/415/660 攻擊力 魔攻物理傷害，並對相鄰敵軍造成137.5/207.5/330 攻擊力 魔攻傷害。並使其緩速20%，持續4秒。\n\n緩速：降低攻速",
+        "damage": {
+          "values": [
+            275,
+            415,
+            660
+          ],
+          "kind": "ad"
+        }
+      },
       "unlock": null
     },
     {
