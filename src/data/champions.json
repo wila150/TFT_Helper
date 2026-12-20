@@ -4,7 +4,7 @@
     "name": "版本 19.2",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-19T23:00:29.567Z",
+  "updatedAt": "2026-12-20T23:31:45.555Z",
   "champions": [
     {
       "id": "Yunara",
@@ -177,39 +177,15 @@
       "unlock": null
     },
     {
-      "id": "DA_Varus19",
+      "id": "Varus",
       "name": "法洛士",
       "cost": 1,
-      "traits": [
-        "搖滾樂",
-        "要不要來首安可曲"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_Varus19.jpg",
-      "stats": {
-        "hp": 500,
-        "ad": 35,
-        "as": 0.7,
-        "armor": 25,
-        "mr": 25,
-        "mana": 65,
-        "initialMana": 30,
-        "crit": 0.25,
-        "critMult": 1.4
-      },
-      "ability": {
-        "name": "千箭齊發",
-        "desc": "釋放腐敗箭雨，對目標造成275/415/660 攻擊力 魔攻物理傷害，並對相鄰敵軍造成137.5/207.5/330 攻擊力 魔攻傷害。並使其緩速20%，持續4秒。\n\n緩速：降低攻速",
-        "damage": {
-          "values": [
-            275,
-            415,
-            660
-          ],
-          "kind": "ad"
-        }
-      },
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/Varus.jpg",
+      "stats": null,
+      "ability": null,
       "unlock": null
     },
     {
@@ -884,43 +860,16 @@
       ]
     },
     {
-      "id": "DA_Samira19",
+      "id": "Samira",
       "name": "煞蜜拉",
       "cost": 2,
-      "traits": [
-        "古典樂",
-        "叛徒",
-        "炫技射手"
-      ],
-      "role": "carry",
-      "range": 4,
-      "icon": "/assets/champions/DA_Samira19.jpg",
-      "stats": {
-        "hp": 550,
-        "ad": 42,
-        "as": 0.75,
-        "armor": 30,
-        "mr": 30,
-        "mana": 55,
-        "initialMana": 0,
-        "crit": 0.25,
-        "critMult": 1.4
-      },
-      "ability": {
-        "name": "子彈與玫瑰",
-        "desc": "被動：煞蜜拉暴擊敵軍時，使其進入迷倒狀態，持續7秒\n\n主動：對當前目標發射10顆子彈，每顆造成35/53/79 攻擊力 魔攻傷害。\n\n被迷倒的敵軍會賦予古典樂英雄加成效果。",
-        "damage": {
-          "values": [
-            35,
-            53,
-            79
-          ],
-          "kind": "ad"
-        }
-      },
-      "unlock": [
-        "為古典樂、叛徒或炫技射手英雄裝備2件道具。"
-      ]
+      "traits": [],
+      "role": "fighter",
+      "range": 1,
+      "icon": "/assets/champions/Samira.jpg",
+      "stats": null,
+      "ability": null,
+      "unlock": null
     },
     {
       "id": "DA_Seraphine19_Indie",

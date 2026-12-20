@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:00:29.567Z",
+  "updatedAt": "2026-12-20T23:31:45.555Z",
   "traits": [
     {
       "id": "DA_OceanSong19",
@@ -359,6 +359,158 @@
       ]
     },
     {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_RnB19",
+      "name": "R&B",
+      "desc": "",
+      "icon": "/assets/traits/DA_RnB19.svg",
+      "levels": [
+        {
+          "count": 1,
+          "style": 2,
+          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
+        },
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
+        }
+      ]
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "搖滾樂",
+      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
+      "icon": "/assets/traits/DA_DemonVision19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 召喚煉獄偶像。"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "流浪樂手",
+      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
+      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Mosher19",
+      "name": "殺戮者",
+      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
+      "icon": "/assets/traits/DA_Mosher19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 20% 攻速，8% 全能吸血"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 35% 攻速，10% 全能吸血"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 55% 攻速、12% 全能吸血"
+        }
+      ]
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "流浪樂手",
+      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
+      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Pentakill19",
+      "name": "殺五社",
+      "desc": "殺五社成員獲得物攻與魔攻。\n\n前幾名生命降至10%以下的敵軍會遭到處決，並在原地召喚一個友方屍鬼。",
+      "icon": "/assets/traits/DA_Pentakill19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 15% 攻擊力 魔攻，2名敵軍"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 35% 攻擊力 魔攻，3名敵軍。"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 40% 攻擊力 魔攻，4名敵軍。第一個死亡的敵軍改為召喚鐵娘子。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_RnB19",
+      "name": "R&B",
+      "desc": "",
+      "icon": "/assets/traits/DA_RnB19.svg",
+      "levels": [
+        {
+          "count": 1,
+          "style": 2,
+          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
+        },
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
+        }
+      ]
+    },
+    {
       "id": "DA_KDA19",
       "name": "K/DA",
       "desc": "K/DA英雄會根據其總星等發表新曲。戰鬥開始時以及8秒後，他們會從自身的每首歌曲獲得力量。",
@@ -680,24 +832,6 @@
       ]
     },
     {
-      "id": "DA_RnB19",
-      "name": "R&B",
-      "desc": "",
-      "icon": "/assets/traits/DA_RnB19.svg",
-      "levels": [
-        {
-          "count": 1,
-          "style": 2,
-          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
-        },
-        {
-          "count": 2,
-          "style": 5,
-          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
-        }
-      ]
-    },
-    {
       "id": "DA_Jazz19",
       "name": "爵士樂",
       "desc": "每發動一項特性(唯一特性除外)，我方隊伍獲得額外生命和傷害增幅。",
@@ -735,29 +869,6 @@
           "count": 4,
           "style": 5,
           "desc": "(4) 2個大人物，45% 攻擊力"
-        }
-      ]
-    },
-    {
-      "id": "DA_Mosher19",
-      "name": "殺戮者",
-      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
-      "icon": "/assets/traits/DA_Mosher19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 20% 攻速，8% 全能吸血"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 35% 攻速，10% 全能吸血"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 55% 攻速、12% 全能吸血"
         }
       ]
     },
@@ -844,24 +955,6 @@
       ]
     },
     {
-      "id": "DA_RnB19",
-      "name": "R&B",
-      "desc": "",
-      "icon": "/assets/traits/DA_RnB19.svg",
-      "levels": [
-        {
-          "count": 1,
-          "style": 2,
-          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
-        },
-        {
-          "count": 2,
-          "style": 5,
-          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
-        }
-      ]
-    },
-    {
       "id": "DA_Virtuosos19",
       "name": "古典樂",
       "desc": "古典樂英雄會以獨特方式迷倒敵軍。他獲得傷害增幅，並且每有一名敵軍被迷倒6秒，傷害增幅會提升1%。",
@@ -881,6 +974,126 @@
           "count": 6,
           "style": 5,
           "desc": "(6) 38% 傷害增幅；被迷倒的敵軍死亡時有15%機率加入我方備戰區。"
+        }
+      ]
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "搖滾樂",
+      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
+      "icon": "/assets/traits/DA_DemonVision19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 召喚煉獄偶像。"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音50%更強。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的30%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的30%"
+        }
+      ]
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音50%更強。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的30%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的30%"
         }
       ]
     },
@@ -987,215 +1200,81 @@
       ]
     },
     {
-      "id": "DA_DemonVision19",
-      "name": "搖滾樂",
-      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
-      "icon": "/assets/traits/DA_DemonVision19.svg",
+      "id": "DA_Mosher19",
+      "name": "殺戮者",
+      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
+      "icon": "/assets/traits/DA_Mosher19.svg",
       "levels": [
         {
-          "count": 3,
+          "count": 2,
           "style": 2,
-          "desc": "(3) 召喚煉獄偶像。"
+          "desc": "(2) 20% 攻速，8% 全能吸血"
         },
         {
           "count": 4,
           "style": 3,
-          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
+          "desc": "(4) 35% 攻速，10% 全能吸血"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 55% 攻速、12% 全能吸血"
+        }
+      ]
+    },
+    {
+      "id": "DA_Malzahar19_UniqueTrait",
+      "name": "作曲",
+      "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
+      "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Malzahar19_UniqueTrait",
+      "name": "作曲",
+      "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
+      "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Prodigy19",
+      "name": "不世之才",
+      "desc": "我方隊伍獲得1魔力回復。不世之才獲得更多。",
+      "icon": "/assets/traits/DA_Prodigy19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 2"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 3"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 5"
         },
         {
           "count": 5,
-          "style": 3,
-          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
-        },
-        {
-          "count": 7,
           "style": 5,
-          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
-        }
-      ]
-    },
-    {
-      "id": "DA_DemonVision19",
-      "name": "搖滾樂",
-      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
-      "icon": "/assets/traits/DA_DemonVision19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 召喚煉獄偶像。"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Pentakill19",
-      "name": "殺五社",
-      "desc": "殺五社成員獲得物攻與魔攻。\n\n前幾名生命降至10%以下的敵軍會遭到處決，並在原地召喚一個友方屍鬼。",
-      "icon": "/assets/traits/DA_Pentakill19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 15% 攻擊力 魔攻，2名敵軍"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 35% 攻擊力 魔攻，3名敵軍。"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 40% 攻擊力 魔攻，4名敵軍。第一個死亡的敵軍改為召喚鐵娘子。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nidalee19_UniqueTrait",
-      "name": "流浪樂手",
-      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
-      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nidalee19_UniqueTrait",
-      "name": "流浪樂手",
-      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
-      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音50%更強。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的30%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的30%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音50%更強。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的30%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的30%"
+          "desc": "(5) 6 ；生命最低的友軍會回復相當於「不世之才」技能傷害10%的生命。"
         }
       ]
     },
@@ -1242,85 +1321,6 @@
       ]
     },
     {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Mosher19",
-      "name": "殺戮者",
-      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
-      "icon": "/assets/traits/DA_Mosher19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 20% 攻速，8% 全能吸血"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 35% 攻速，10% 全能吸血"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 55% 攻速、12% 全能吸血"
-        }
-      ]
-    },
-    {
-      "id": "DA_Malzahar19_UniqueTrait",
-      "name": "作曲",
-      "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
-      "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Malzahar19_UniqueTrait",
-      "name": "作曲",
-      "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
-      "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Prodigy19",
-      "name": "不世之才",
-      "desc": "我方隊伍獲得1魔力回復。不世之才獲得更多。",
-      "icon": "/assets/traits/DA_Prodigy19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 2"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 3"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 5"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 6 ；生命最低的友軍會回復相當於「不世之才」技能傷害10%的生命。"
-        }
-      ]
-    },
-    {
       "id": "DA_TwistedFate19_UniqueTrait",
       "name": "探戈",
       "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
@@ -1332,6 +1332,20 @@
       "name": "探戈",
       "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
       "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_MissFortune19_UniqueTrait",
+      "name": "8-Bit",
+      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
+      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_MissFortune19_UniqueTrait",
+      "name": "8-Bit",
+      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
+      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1356,20 +1370,6 @@
           "desc": "(4)並且還會掉落1金錢！(總計：?)"
         }
       ]
-    },
-    {
-      "id": "DA_MissFortune19_UniqueTrait",
-      "name": "8-Bit",
-      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
-      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_MissFortune19_UniqueTrait",
-      "name": "8-Bit",
-      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
-      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
-      "levels": []
     },
     {
       "id": "DA_Alistar19_UniqueTrait",
