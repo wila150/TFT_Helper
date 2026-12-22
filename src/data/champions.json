@@ -1,31 +1,31 @@
 {
   "set": {
     "number": "19",
-    "name": "版本 19.2",
+    "name": "版本 19.2b",
     "mutator": "TFTSet19"
   },
-  "updatedAt": "2026-12-20T23:31:45.555Z",
+  "updatedAt": "2026-12-22T02:08:53.435Z",
   "champions": [
     {
-      "id": "Yunara",
+      "id": "DA_Yunara19",
       "name": "尤娜拉",
       "cost": 1,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/Yunara.jpg",
+      "icon": "/assets/champions/DA_Yunara19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
     },
     {
-      "id": "Katarina",
+      "id": "DA_Katarina19",
       "name": "卡特蓮娜",
       "cost": 1,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/Katarina.jpg",
+      "icon": "/assets/champions/DA_Katarina19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -177,13 +177,13 @@
       "unlock": null
     },
     {
-      "id": "Varus",
+      "id": "DA_Varus19",
       "name": "法洛士",
       "cost": 1,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/Varus.jpg",
+      "icon": "/assets/champions/DA_Varus19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -860,13 +860,13 @@
       ]
     },
     {
-      "id": "Samira",
+      "id": "DA_Samira19",
       "name": "煞蜜拉",
       "cost": 2,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/Samira.jpg",
+      "icon": "/assets/champions/DA_Samira19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -907,30 +907,6 @@
       "unlock": [
         "在階段2聯合徵召前重抽4次。"
       ]
-    },
-    {
-      "id": "SeraphineRisingStar",
-      "name": "瑟菈紛",
-      "cost": 2,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SeraphineRisingStar.webp",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "SeraphineSuperstar",
-      "name": "瑟菈紛",
-      "cost": 2,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SeraphineSuperstar.webp",
-      "stats": null,
-      "ability": null,
-      "unlock": null
     },
     {
       "id": "DA_Jax19",
@@ -1043,15 +1019,39 @@
       "unlock": null
     },
     {
-      "id": "RenataGlasc",
+      "id": "DA_RenataGlasc19",
       "name": "睿娜妲．格萊斯克",
       "cost": 2,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/RenataGlasc.jpg",
-      "stats": null,
-      "ability": null,
+      "traits": [
+        "古典樂",
+        "編舞者"
+      ],
+      "role": "carry",
+      "range": 4,
+      "icon": "/assets/champions/DA_RenataGlasc19.jpg",
+      "stats": {
+        "hp": 550,
+        "ad": 30,
+        "as": 0.75,
+        "armor": 30,
+        "mr": 30,
+        "mana": 45,
+        "initialMana": 0,
+        "crit": 0.25,
+        "critMult": 1.4
+      },
+      "ability": {
+        "name": "敵意音符",
+        "desc": "向目標射出一個音樂小節，施加2層毒素。毒素層數會在15秒內造成175/260/600 魔攻魔法傷害。此外，對2名鄰近敵軍施加1層毒素，優先選擇未中毒的敵軍。\n\n敵軍被施加毒素後會被迷倒3秒，如果他們的星等低於睿娜妲，時間增加至6秒。\n\n被迷倒的敵軍會賦予古典樂英雄加成效果。",
+        "damage": {
+          "values": [
+            175,
+            260,
+            600
+          ],
+          "kind": "ap"
+        }
+      },
       "unlock": null
     },
     {
@@ -3183,85 +3183,25 @@
       ]
     },
     {
-      "id": "BaronNashor",
+      "id": "DA_BaronNashor19",
       "name": "巴龍納什",
       "cost": 7,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/BaronNashor.jpg",
+      "icon": "/assets/champions/DA_BaronNashor19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
     },
     {
-      "id": "Sona",
+      "id": "DA_Sona19",
       "name": "索娜",
       "cost": 7,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/Sona.jpg",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "SonaHeartsteel",
-      "name": "索娜",
-      "cost": 7,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SonaHeartsteel.webp",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "SonaIonicSpark",
-      "name": "索娜",
-      "cost": 7,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SonaIonicSpark.webp",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "SonaKDA",
-      "name": "索娜",
-      "cost": 7,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SonaKDA.webp",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "SonaPentakill",
-      "name": "索娜",
-      "cost": 7,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SonaPentakill.webp",
-      "stats": null,
-      "ability": null,
-      "unlock": null
-    },
-    {
-      "id": "SonaTrueDamage",
-      "name": "索娜",
-      "cost": 7,
-      "traits": [],
-      "role": "fighter",
-      "range": 1,
-      "icon": "/assets/champions/SonaTrueDamage.webp",
+      "icon": "/assets/champions/DA_Sona19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null
@@ -3306,13 +3246,13 @@
       ]
     },
     {
-      "id": "Rakan",
+      "id": "DA_Rakan19",
       "name": "銳空",
       "cost": 7,
       "traits": [],
       "role": "fighter",
       "range": 1,
-      "icon": "/assets/champions/Rakan.jpg",
+      "icon": "/assets/champions/DA_Rakan19.jpg",
       "stats": null,
       "ability": null,
       "unlock": null

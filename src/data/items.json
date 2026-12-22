@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:31:45.555Z",
+  "updatedAt": "2026-12-22T02:08:53.435Z",
   "components": [
     "DA_Component_BFSword",
     "DA_Component_RecurveBow",
@@ -16,7 +16,7 @@
     {
       "id": "DA_AdaptiveHelm",
       "name": "適性神盔",
-      "desc": "從所有來源獲得額外15%魔力。裝備者根據自身定位獲得額外加成：\n\n坦克和鬥士：增加30雙防。\n\n其他定位：增加10%雙攻。\n20 魔抗 3",
+      "desc": "從所有來源獲得額外15%魔力。裝備者根據自身定位獲得額外加成：\n\n坦克和鬥士：增加35雙防。\n\n其他定位：增加10%雙攻。\n20 魔抗 3",
       "icon": "/assets/items/DA_AdaptiveHelm.png",
       "composition": [
         "DA_Component_TearOfTheGoddess",
@@ -61,7 +61,7 @@
     {
       "id": "DA_Bloodthirster",
       "name": "嗜血者",
-      "desc": "每場戰鬥一次：生命掉到60%時，獲得25%最大生命的護盾。此效果觸發後，獲得15%全能吸血，持續到戰鬥結束。\n15% 攻擊力 15% 魔攻 20 魔抗 20% 全能吸血",
+      "desc": "每場戰鬥一次：生命掉到50%時，獲得25%最大生命的護盾。此效果觸發後，獲得15%全能吸血，持續到戰鬥結束。\n15% 攻擊力 15% 魔攻 20 魔抗 20% 全能吸血",
       "icon": "/assets/items/DA_Bloodthirster.png",
       "composition": [
         "DA_Component_BFSword",
@@ -240,7 +240,7 @@
     {
       "id": "DA_Crownguard",
       "name": "皇冠守衛",
-      "desc": "戰鬥開始：獲得一個相當於20%最大生命的護盾，持續8秒。\n\n裝備者受到的所有治療和護盾效果提升25%。\n100 生命 10% 魔攻 20 護甲",
+      "desc": "戰鬥開始：獲得一個相當於20%最大生命的護盾，持續8秒。\n\n裝備者受到的所有治療和護盾效果提升20%。\n100 生命 10% 魔攻 20 護甲",
       "icon": "/assets/items/DA_Crownguard.png",
       "composition": [
         "DA_Component_NeedlesslyLargeRod",
@@ -289,7 +289,7 @@
     {
       "id": "DA_DragonsClaw",
       "name": "龍之爪",
-      "desc": "增加6%最大生命。每2秒回復2.5%最大生命。\n60 魔抗",
+      "desc": "增加9%最大生命。每2秒回復2.5%最大生命。\n60 魔抗",
       "icon": "/assets/items/DA_DragonsClaw.png",
       "composition": [
         "DA_Component_NegatronCloak",
@@ -500,7 +500,7 @@
     },
     {
       "id": "DA_IonicSpark",
-      "name": "離子星火",
+      "name": "Ionic Spark",
       "desc": "2格內的敵軍受到30%削抗。每當敵軍施放技能，造成等同於150%其消耗魔力的魔法傷害。\n\n削抗：減少魔法防禦\n350 生命 15% 魔攻 35 魔抗",
       "icon": "/assets/items/DA_IonicSpark.png",
       "composition": [
@@ -813,7 +813,7 @@
     {
       "id": "DA_SteraksGage",
       "name": "史特拉克手套",
-      "desc": "生命降至40%時，獲得等同於裝備者40%最大生命的護盾。護盾會在4秒內快速衰減。\n300 生命 45% 攻擊力",
+      "desc": "生命降至60%時，獲得等同於裝備者40%最大生命的護盾。護盾會在4秒內快速衰減。\n300 生命 45% 攻擊力",
       "icon": "/assets/items/DA_SteraksGage.png",
       "composition": [
         "DA_Component_BFSword",

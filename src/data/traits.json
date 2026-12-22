@@ -1,6 +1,329 @@
 {
-  "updatedAt": "2026-12-20T23:31:45.555Z",
+  "updatedAt": "2026-12-22T02:08:53.435Z",
   "traits": [
+    {
+      "id": "DA_Pentakill19",
+      "name": "殺五社",
+      "desc": "殺五社成員獲得物攻與魔攻。\n\n前幾名生命降至10%以下的敵軍會遭到處決，並在原地召喚一個友方屍鬼。",
+      "icon": "/assets/traits/DA_Pentakill19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 15% 攻擊力 魔攻，2名敵軍"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 35% 攻擊力 魔攻，3名敵軍。"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 40% 攻擊力 魔攻，4名敵軍。第一個死亡的敵軍改為召喚鐵娘子。"
+        }
+      ]
+    },
+    {
+      "id": "DA_RnB19",
+      "name": "R&B",
+      "desc": "",
+      "icon": "/assets/traits/DA_RnB19.svg",
+      "levels": [
+        {
+          "count": 1,
+          "style": 2,
+          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
+        },
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Arcanist19",
+      "name": "奧術大師",
+      "desc": "我方隊伍增加魔攻，奧術大師獲得更多加成。",
+      "icon": "/assets/traits/DA_Arcanist19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)12% 魔攻，適用於奧術大師：25% 魔攻"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 18% 魔攻；奧術大師則為50% 魔攻"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6)35% 魔攻；奧術大師則為80% 魔攻"
+        }
+      ]
+    },
+    {
+      "id": "DA_Juggernaut19",
+      "name": "重裝戰士",
+      "desc": "重裝戰士獲得續戰力，數值會隨著已損失生命而提升。",
+      "icon": "/assets/traits/DA_Juggernaut19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)18% 傷害減免至25% 傷害減免"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4)28% 傷害減免至35% 傷害減免"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 35% 傷害減免至48% 傷害減免"
+        }
+      ]
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Choreographer19",
+      "name": "編舞者",
+      "desc": "開局時位於前2排的友軍獲得護盾，其他所有友軍獲得傷害增幅。編舞者獲得雙倍增益。",
+      "icon": "/assets/traits/DA_Choreographer19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 150護盾，6% 傷害增幅"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 225護盾，9%"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 375護盾，13% 傷害增幅"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "(5) 550護盾，18%"
+        }
+      ]
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "搖滾樂",
+      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
+      "icon": "/assets/traits/DA_DemonVision19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 召喚煉獄偶像。"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "流浪樂手",
+      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
+      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Mosher19",
+      "name": "殺戮者",
+      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
+      "icon": "/assets/traits/DA_Mosher19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 20% 攻速，8% 全能吸血"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 35% 攻速，10% 全能吸血"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 55% 攻速、12% 全能吸血"
+        }
+      ]
+    },
+    {
+      "id": "DA_Arcanist19",
+      "name": "奧術大師",
+      "desc": "我方隊伍增加魔攻，奧術大師獲得更多加成。",
+      "icon": "/assets/traits/DA_Arcanist19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)12% 魔攻，適用於奧術大師：25% 魔攻"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 18% 魔攻；奧術大師則為50% 魔攻"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6)35% 魔攻；奧術大師則為80% 魔攻"
+        }
+      ]
+    },
+    {
+      "id": "DA_Choreographer19",
+      "name": "編舞者",
+      "desc": "開局時位於前2排的友軍獲得護盾，其他所有友軍獲得傷害增幅。編舞者獲得雙倍增益。",
+      "icon": "/assets/traits/DA_Choreographer19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 150護盾，6% 傷害增幅"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 225護盾，9%"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 375護盾，13% 傷害增幅"
+        },
+        {
+          "count": 5,
+          "style": 5,
+          "desc": "(5) 550護盾，18%"
+        }
+      ]
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成波",
+      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
+      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Juggernaut19",
+      "name": "重裝戰士",
+      "desc": "重裝戰士獲得續戰力，數值會隨著已損失生命而提升。",
+      "icon": "/assets/traits/DA_Juggernaut19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)18% 傷害減免至25% 傷害減免"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4)28% 傷害減免至35% 傷害減免"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 35% 傷害減免至48% 傷害減免"
+        }
+      ]
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "流浪樂手",
+      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
+      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Pentakill19",
+      "name": "殺五社",
+      "desc": "殺五社成員獲得物攻與魔攻。\n\n前幾名生命降至10%以下的敵軍會遭到處決，並在原地召喚一個友方屍鬼。",
+      "icon": "/assets/traits/DA_Pentakill19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 15% 攻擊力 魔攻，2名敵軍"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 35% 攻擊力 魔攻，3名敵軍。"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 40% 攻擊力 魔攻，4名敵軍。第一個死亡的敵軍改為召喚鐵娘子。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "節奏大師",
+      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
+      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_RnB19",
+      "name": "R&B",
+      "desc": "",
+      "icon": "/assets/traits/DA_RnB19.svg",
+      "levels": [
+        {
+          "count": 1,
+          "style": 2,
+          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
+        },
+        {
+          "count": 2,
+          "style": 5,
+          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
+        }
+      ]
+    },
     {
       "id": "DA_OceanSong19",
       "name": "海灘流行樂",
@@ -81,52 +404,6 @@
       ]
     },
     {
-      "id": "DA_Arcanist19",
-      "name": "奧術大師",
-      "desc": "我方隊伍增加魔攻，奧術大師獲得更多加成。",
-      "icon": "/assets/traits/DA_Arcanist19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)12% 魔攻，適用於奧術大師：25% 魔攻"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 18% 魔攻；奧術大師則為50% 魔攻"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6)35% 魔攻；奧術大師則為80% 魔攻"
-        }
-      ]
-    },
-    {
-      "id": "DA_Juggernaut19",
-      "name": "重裝戰士",
-      "desc": "重裝戰士獲得續戰力，數值會隨著已損失生命而提升。",
-      "icon": "/assets/traits/DA_Juggernaut19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)18% 傷害減免至25% 傷害減免"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4)28% 傷害減免至35% 傷害減免"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 35% 傷害減免至48% 傷害減免"
-        }
-      ]
-    },
-    {
       "id": "DA_GlitterBomb19",
       "name": "超流行",
       "desc": "超流行英雄獲得生命和攻速。在玩家戰鬥後，英雄會根據自身星等產生3/6/12/40點熱潮，外加每次參與擊殺產生1點熱潮。\n\n熱潮達到新等級時會獲得特殊獎勵！特性等級越高，可獲得更多熱潮！",
@@ -155,108 +432,6 @@
       ]
     },
     {
-      "id": "DA_Choreographer19",
-      "name": "編舞者",
-      "desc": "開局時位於前2排的友軍獲得護盾，其他所有友軍獲得傷害增幅。編舞者獲得雙倍增益。",
-      "icon": "/assets/traits/DA_Choreographer19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 150護盾，6% 傷害增幅"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 225護盾，9%"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 375護盾，13% 傷害增幅"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 550護盾，18%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Pentakill19",
-      "name": "殺五社",
-      "desc": "殺五社成員獲得物攻與魔攻。\n\n前幾名生命降至10%以下的敵軍會遭到處決，並在原地召喚一個友方屍鬼。",
-      "icon": "/assets/traits/DA_Pentakill19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 15% 攻擊力 魔攻，2名敵軍"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 35% 攻擊力 魔攻，3名敵軍。"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 40% 攻擊力 魔攻，4名敵軍。第一個死亡的敵軍改為召喚鐵娘子。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Arcanist19",
-      "name": "奧術大師",
-      "desc": "我方隊伍增加魔攻，奧術大師獲得更多加成。",
-      "icon": "/assets/traits/DA_Arcanist19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)12% 魔攻，適用於奧術大師：25% 魔攻"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 18% 魔攻；奧術大師則為50% 魔攻"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6)35% 魔攻；奧術大師則為80% 魔攻"
-        }
-      ]
-    },
-    {
-      "id": "DA_Choreographer19",
-      "name": "編舞者",
-      "desc": "開局時位於前2排的友軍獲得護盾，其他所有友軍獲得傷害增幅。編舞者獲得雙倍增益。",
-      "icon": "/assets/traits/DA_Choreographer19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 150護盾，6% 傷害增幅"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 225護盾，9%"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 375護盾，13% 傷害增幅"
-        },
-        {
-          "count": 5,
-          "style": 5,
-          "desc": "(5) 550護盾，18%"
-        }
-      ]
-    },
-    {
       "id": "DA_GlitterBomb19",
       "name": "超流行",
       "desc": "超流行英雄獲得生命和攻速。在玩家戰鬥後，英雄會根據自身星等產生3/6/12/40點熱潮，外加每次參與擊殺產生1點熱潮。\n\n熱潮達到新等級時會獲得特殊獎勵！特性等級越高，可獲得更多熱潮！",
@@ -281,29 +456,6 @@
           "count": 5,
           "style": 5,
           "desc": "(5) 350 生命、33% 攻速、3x熱潮"
-        }
-      ]
-    },
-    {
-      "id": "DA_Juggernaut19",
-      "name": "重裝戰士",
-      "desc": "重裝戰士獲得續戰力，數值會隨著已損失生命而提升。",
-      "icon": "/assets/traits/DA_Juggernaut19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)18% 傷害減免至25% 傷害減免"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4)28% 傷害減免至35% 傷害減免"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 35% 傷害減免至48% 傷害減免"
         }
       ]
     },
@@ -355,158 +507,6 @@
           "count": 5,
           "style": 5,
           "desc": "(5) 每層22%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_RnB19",
-      "name": "R&B",
-      "desc": "",
-      "icon": "/assets/traits/DA_RnB19.svg",
-      "levels": [
-        {
-          "count": 1,
-          "style": 2,
-          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
-        },
-        {
-          "count": 2,
-          "style": 5,
-          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
-        }
-      ]
-    },
-    {
-      "id": "DA_DemonVision19",
-      "name": "搖滾樂",
-      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
-      "icon": "/assets/traits/DA_DemonVision19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 召喚煉獄偶像。"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Nidalee19_UniqueTrait",
-      "name": "流浪樂手",
-      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
-      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Mosher19",
-      "name": "殺戮者",
-      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
-      "icon": "/assets/traits/DA_Mosher19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 20% 攻速，8% 全能吸血"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 35% 攻速，10% 全能吸血"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 55% 攻速、12% 全能吸血"
-        }
-      ]
-    },
-    {
-      "id": "DA_Garen19_UniqueTrait",
-      "name": "合成波",
-      "desc": "生命低於35%時，獲得持續4秒的護盾，護盾量等同於本場戰鬥所受治療與護盾量的40%。",
-      "icon": "/assets/traits/DA_Garen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nidalee19_UniqueTrait",
-      "name": "流浪樂手",
-      "desc": "奈德麗在生命高於75%時施放技能，會變身為美洲獅形態並施放「撲擊派對」。人類形態時，她會施放「生命之舞」。\n\n生命低於50%時，她會跳開並變回人類形態。",
-      "icon": "/assets/traits/DA_Nidalee19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Pentakill19",
-      "name": "殺五社",
-      "desc": "殺五社成員獲得物攻與魔攻。\n\n前幾名生命降至10%以下的敵軍會遭到處決，並在原地召喚一個友方屍鬼。",
-      "icon": "/assets/traits/DA_Pentakill19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 15% 攻擊力 魔攻，2名敵軍"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 35% 攻擊力 魔攻，3名敵軍。"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 40% 攻擊力 魔攻，4名敵軍。第一個死亡的敵軍改為召喚鐵娘子。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Rell19_UniqueTrait",
-      "name": "節奏大師",
-      "desc": "生命降至50%時，銳兒會騎乘坐騎，並在1.5秒內回復至滿血。\n\n騎乘狀態下，她的最大魔力減少45，每第3次普攻會對直線上的敵軍造成其總雙防70/105/500%的魔法傷害。",
-      "icon": "/assets/traits/DA_Rell19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_RnB19",
-      "name": "R&B",
-      "desc": "",
-      "icon": "/assets/traits/DA_RnB19.svg",
-      "levels": [
-        {
-          "count": 1,
-          "style": 2,
-          "desc": "(1) 我方戰隊受到的技能傷害減少6%。"
-        },
-        {
-          "count": 2,
-          "style": 5,
-          "desc": "(2) 我方最強大的梅爾與銳兒會進行靈魂連結。梅爾所受到70%的傷害會轉移給銳兒。銳兒會回復相當於梅爾所造成傷害25%的生命。"
         }
       ]
     },
@@ -657,7 +657,7 @@
     {
       "id": "DA_Heartsteel19",
       "name": "心鋼之聲",
-      "desc": "賽特：75\n慨影：7%\n伊澤瑞爾：10%\n卡桑帝：8\n亞盧妮：7%\n犽凝：5%\n亞菲利歐：6%\n徽章：3%\n索娜：5%額外治療/護盾量",
+      "desc": "賽特：75 生命\n慨影：7% 攻擊力\n伊澤瑞爾：10% 暴擊率\n卡桑帝：8 護甲 魔抗\n亞盧妮：7% 魔攻\n犽凝：5% 全能吸血\n亞菲利歐：6% 攻速\n徽章：3% 傷害減免\n索娜：5%額外治療/護盾量",
       "icon": "/assets/traits/DA_Heartsteel19.svg",
       "levels": [
         {
@@ -715,7 +715,7 @@
     {
       "id": "DA_Heartsteel19",
       "name": "心鋼之聲",
-      "desc": "賽特：75\n慨影：7%\n伊澤瑞爾：10%\n卡桑帝：8\n亞盧妮：7%\n犽凝：5%\n亞菲利歐：6%\n徽章：3%\n索娜：5%額外治療/護盾量",
+      "desc": "賽特：75 生命\n慨影：7% 攻擊力\n伊澤瑞爾：10% 暴擊率\n卡桑帝：8 護甲 魔抗\n亞盧妮：7% 魔攻\n犽凝：5% 全能吸血\n亞菲利歐：6% 攻速\n徽章：3% 傷害減免\n索娜：5%額外治療/護盾量",
       "icon": "/assets/traits/DA_Heartsteel19.svg",
       "levels": [
         {
@@ -791,221 +791,6 @@
       "levels": []
     },
     {
-      "id": "DA_Encore19",
-      "name": "要不要來首安可曲",
-      "desc": "安可英雄使用技能發射射彈時，會額外發射一個效果較弱的射彈。",
-      "icon": "/assets/traits/DA_Encore19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 25%效果"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 50%效果"
-        }
-      ]
-    },
-    {
-      "id": "DA_Frontman19",
-      "name": "主唱",
-      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
-      "icon": "/assets/traits/DA_Frontman19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 15% 生命，提升至25% 生命"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 22% 生命，提升至40% 生命"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 35% 生命，提升至60% 生命"
-        }
-      ]
-    },
-    {
-      "id": "DA_Jazz19",
-      "name": "爵士樂",
-      "desc": "每發動一項特性(唯一特性除外)，我方隊伍獲得額外生命和傷害增幅。",
-      "icon": "/assets/traits/DA_Jazz19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1% 生命、1% 傷害增幅"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1.5% 生命、1.5% 傷害增幅"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4)爵士樂英雄透過此加成獲得的增益提升50%。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Hitmaker19",
-      "name": "金曲製造機",
-      "desc": "金曲製造機獲得12%物攻。裝備最多道具的金曲製造機會成為大人物，獲得更多物攻。",
-      "icon": "/assets/traits/DA_Hitmaker19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)1狂暴一擊，20% 攻擊力"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2個大人物，45% 攻擊力"
-        }
-      ]
-    },
-    {
-      "id": "DA_Encore19",
-      "name": "要不要來首安可曲",
-      "desc": "安可英雄使用技能發射射彈時，會額外發射一個效果較弱的射彈。",
-      "icon": "/assets/traits/DA_Encore19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 25%效果"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 50%效果"
-        }
-      ]
-    },
-    {
-      "id": "DA_Frontman19",
-      "name": "主唱",
-      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
-      "icon": "/assets/traits/DA_Frontman19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 15% 生命，提升至25% 生命"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 22% 生命，提升至40% 生命"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 35% 生命，提升至60% 生命"
-        }
-      ]
-    },
-    {
-      "id": "DA_Hitmaker19",
-      "name": "金曲製造機",
-      "desc": "金曲製造機獲得12%物攻。裝備最多道具的金曲製造機會成為大人物，獲得更多物攻。",
-      "icon": "/assets/traits/DA_Hitmaker19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)1狂暴一擊，20% 攻擊力"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2個大人物，45% 攻擊力"
-        }
-      ]
-    },
-    {
-      "id": "DA_Jazz19",
-      "name": "爵士樂",
-      "desc": "每發動一項特性(唯一特性除外)，我方隊伍獲得額外生命和傷害增幅。",
-      "icon": "/assets/traits/DA_Jazz19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1% 生命、1% 傷害增幅"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1.5% 生命、1.5% 傷害增幅"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4)爵士樂英雄透過此加成獲得的增益提升50%。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Virtuosos19",
-      "name": "古典樂",
-      "desc": "古典樂英雄會以獨特方式迷倒敵軍。他獲得傷害增幅，並且每有一名敵軍被迷倒6秒，傷害增幅會提升1%。",
-      "icon": "/assets/traits/DA_Virtuosos19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 8%；被迷倒的單位造成的傷害降低10%。"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 20% 傷害增幅；被迷倒的敵軍死亡時會拋出玫瑰，為古典樂英雄回復8% 生命生命"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 38% 傷害增幅；被迷倒的敵軍死亡時有15%機率加入我方備戰區。"
-        }
-      ]
-    },
-    {
-      "id": "DA_DemonVision19",
-      "name": "搖滾樂",
-      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
-      "icon": "/assets/traits/DA_DemonVision19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 召喚煉獄偶像。"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
-        }
-      ]
-    },
-    {
       "id": "DA_Illbeats19",
       "name": "IllBeats",
       "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
@@ -1048,6 +833,80 @@
           "count": 4,
           "style": 5,
           "desc": "(4) 2次反彈；造成前一次傷害的30%"
+        }
+      ]
+    },
+    {
+      "id": "DA_Frontman19",
+      "name": "主唱",
+      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
+      "icon": "/assets/traits/DA_Frontman19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 15% 生命，提升至25% 生命"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 22% 生命，提升至40% 生命"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 35% 生命，提升至60% 生命"
+        }
+      ]
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "搖滾樂",
+      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
+      "icon": "/assets/traits/DA_DemonVision19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 召喚煉獄偶像。"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Frontman19",
+      "name": "主唱",
+      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
+      "icon": "/assets/traits/DA_Frontman19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 15% 生命，提升至25% 生命"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 22% 生命，提升至40% 生命"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 35% 生命，提升至60% 生命"
         }
       ]
     },
@@ -1200,25 +1059,143 @@
       ]
     },
     {
-      "id": "DA_Mosher19",
-      "name": "殺戮者",
-      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
-      "icon": "/assets/traits/DA_Mosher19.svg",
+      "id": "DA_Encore19",
+      "name": "要不要來首安可曲",
+      "desc": "安可英雄使用技能發射射彈時，會額外發射一個效果較弱的射彈。",
+      "icon": "/assets/traits/DA_Encore19.svg",
       "levels": [
         {
           "count": 2,
           "style": 2,
-          "desc": "(2) 20% 攻速，8% 全能吸血"
+          "desc": "(2) 25%效果"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 50%效果"
+        }
+      ]
+    },
+    {
+      "id": "DA_Jazz19",
+      "name": "爵士樂",
+      "desc": "每發動一項特性(唯一特性除外)，我方隊伍獲得額外生命和傷害增幅。",
+      "icon": "/assets/traits/DA_Jazz19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1% 生命、1% 傷害增幅"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1.5% 生命、1.5% 傷害增幅"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4)爵士樂英雄透過此加成獲得的增益提升50%。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Hitmaker19",
+      "name": "金曲製造機",
+      "desc": "金曲製造機獲得12%物攻。裝備最多道具的金曲製造機會成為大人物，獲得更多物攻。",
+      "icon": "/assets/traits/DA_Hitmaker19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)1狂暴一擊，20% 攻擊力"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2個大人物，45% 攻擊力"
+        }
+      ]
+    },
+    {
+      "id": "DA_Encore19",
+      "name": "要不要來首安可曲",
+      "desc": "安可英雄使用技能發射射彈時，會額外發射一個效果較弱的射彈。",
+      "icon": "/assets/traits/DA_Encore19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 25%效果"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 50%效果"
+        }
+      ]
+    },
+    {
+      "id": "DA_Hitmaker19",
+      "name": "金曲製造機",
+      "desc": "金曲製造機獲得12%物攻。裝備最多道具的金曲製造機會成為大人物，獲得更多物攻。",
+      "icon": "/assets/traits/DA_Hitmaker19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)1狂暴一擊，20% 攻擊力"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2個大人物，45% 攻擊力"
+        }
+      ]
+    },
+    {
+      "id": "DA_Jazz19",
+      "name": "爵士樂",
+      "desc": "每發動一項特性(唯一特性除外)，我方隊伍獲得額外生命和傷害增幅。",
+      "icon": "/assets/traits/DA_Jazz19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1% 生命、1% 傷害增幅"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1.5% 生命、1.5% 傷害增幅"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4)爵士樂英雄透過此加成獲得的增益提升50%。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Virtuosos19",
+      "name": "古典樂",
+      "desc": "古典樂英雄會以獨特方式迷倒敵軍。他獲得傷害增幅，並且每有一名敵軍被迷倒6秒，傷害增幅會提升1%。",
+      "icon": "/assets/traits/DA_Virtuosos19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 8%；被迷倒的單位造成的傷害降低10%。"
         },
         {
           "count": 4,
           "style": 3,
-          "desc": "(4) 35% 攻速，10% 全能吸血"
+          "desc": "(4) 20% 傷害增幅；被迷倒的敵軍死亡時會拋出玫瑰，為古典樂英雄回復8% 生命生命"
         },
         {
           "count": 6,
           "style": 5,
-          "desc": "(6) 55% 攻速、12% 全能吸血"
+          "desc": "(6) 38% 傷害增幅；被迷倒的敵軍死亡時有15%機率加入我方備戰區。"
         }
       ]
     },
@@ -1275,6 +1252,29 @@
           "count": 5,
           "style": 5,
           "desc": "(5) 6 ；生命最低的友軍會回復相當於「不世之才」技能傷害10%的生命。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Mosher19",
+      "name": "殺戮者",
+      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
+      "icon": "/assets/traits/DA_Mosher19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 20% 攻速，8% 全能吸血"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 35% 攻速，10% 全能吸血"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 55% 攻速、12% 全能吸血"
         }
       ]
     },
