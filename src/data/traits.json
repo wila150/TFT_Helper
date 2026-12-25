@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:14:01.088Z",
+  "updatedAt": "2026-12-25T23:58:36.175Z",
   "traits": [
     {
       "id": "DA_Pentakill19",
@@ -791,172 +791,6 @@
       "levels": []
     },
     {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音50%更強。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的30%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的30%"
-        }
-      ]
-    },
-    {
-      "id": "DA_Frontman19",
-      "name": "主唱",
-      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
-      "icon": "/assets/traits/DA_Frontman19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 15% 生命，提升至25% 生命"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 22% 生命，提升至40% 生命"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 35% 生命，提升至60% 生命"
-        }
-      ]
-    },
-    {
-      "id": "DA_DemonVision19",
-      "name": "搖滾樂",
-      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
-      "icon": "/assets/traits/DA_DemonVision19.svg",
-      "levels": [
-        {
-          "count": 3,
-          "style": 2,
-          "desc": "(3) 召喚煉獄偶像。"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
-        },
-        {
-          "count": 5,
-          "style": 3,
-          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
-        },
-        {
-          "count": 7,
-          "style": 5,
-          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Frontman19",
-      "name": "主唱",
-      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
-      "icon": "/assets/traits/DA_Frontman19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 15% 生命，提升至25% 生命"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 22% 生命，提升至40% 生命"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 35% 生命，提升至60% 生命"
-        }
-      ]
-    },
-    {
-      "id": "DA_Illbeats19",
-      "name": "IllBeats",
-      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
-      "icon": "/assets/traits/DA_Illbeats19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 10分貝"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 16分貝"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 18分貝。混音50%更強。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Trickshot19",
-      "name": "炫技射手",
-      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
-      "icon": "/assets/traits/DA_Trickshot19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 1反彈；造成前一次傷害的22%"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 1反彈；造成前一次傷害的30%"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 2次反彈；造成前一次傷害的30%"
-        }
-      ]
-    },
-    {
       "id": "DA_Renegade19",
       "name": "叛徒",
       "desc": "叛徒增加精準、暴擊率與暴擊傷害。",
@@ -1057,6 +891,200 @@
           "desc": "5) 30%真實傷害。擊殺時獲得4閃光，戰鬥獲勝可再獲得20閃光。\n5) 每回合的戰鬥結束後，回復2玩家生命並獲得2經驗值。"
         }
       ]
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的30%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的30%"
+        }
+      ]
+    },
+    {
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
+      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音50%更強。"
+        }
+      ]
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "搖滾樂",
+      "desc": "煉獄偶像的強度取決於我方搖滾樂英雄的星等。",
+      "icon": "/assets/traits/DA_DemonVision19.svg",
+      "levels": [
+        {
+          "count": 3,
+          "style": 2,
+          "desc": "(3) 召喚煉獄偶像。"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 他會回復相當於搖滾英雄所造成傷害10%的生命。"
+        },
+        {
+          "count": 5,
+          "style": 3,
+          "desc": "(5) 施放時，他會向敵軍最多的方向釋放一道巨大的衝擊波！"
+        },
+        {
+          "count": 7,
+          "style": 5,
+          "desc": "(7) 每存活3秒，2道閃電會轟擊鄰近敵軍，重複由搖滾樂英雄造成傷害18%的魔法傷害。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "IllBeats",
+      "desc": "開啟Illbeats混音器來分配分貝。Illbeats英雄會根據你的混音獲得不同能力值。我方隊伍獲得50%的混音效果。",
+      "icon": "/assets/traits/DA_Illbeats19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 10分貝"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 16分貝"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 18分貝。混音50%更強。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "炫技射手",
+      "desc": "炫技射手的普攻和技能可彈射。每次彈射會造成相當於上次彈射一定比例的傷害。",
+      "icon": "/assets/traits/DA_Trickshot19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 1反彈；造成前一次傷害的22%"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 1反彈；造成前一次傷害的30%"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 2次反彈；造成前一次傷害的30%"
+        }
+      ]
+    },
+    {
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
+      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Frontman19",
+      "name": "主唱",
+      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
+      "icon": "/assets/traits/DA_Frontman19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 15% 生命，提升至25% 生命"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 22% 生命，提升至40% 生命"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 35% 生命，提升至60% 生命"
+        }
+      ]
+    },
+    {
+      "id": "DA_Frontman19",
+      "name": "主唱",
+      "desc": "我方隊伍增加100生命。主唱會獲得更多生命，並在首次施放技能後進一步提升。",
+      "icon": "/assets/traits/DA_Frontman19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 15% 生命，提升至25% 生命"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 22% 生命，提升至40% 生命"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 35% 生命，提升至60% 生命"
+        }
+      ]
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "情緒搖滾",
+      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
+      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
+      "levels": []
     },
     {
       "id": "DA_Encore19",
@@ -1200,18 +1228,27 @@
       ]
     },
     {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "在戰鬥的前12秒，我方最強大的關會被黯霧圍繞，使她無法被普攻指定。友軍在黯霧中時會獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Gwen19_UniqueTrait",
-      "name": "旋律之心",
-      "desc": "在戰鬥的前12秒，我方最強大的關會被黯霧圍繞，使她無法被普攻指定。友軍在黯霧中時會獲得10%續戰力。",
-      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
-      "levels": []
+      "id": "DA_Mosher19",
+      "name": "殺戮者",
+      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
+      "icon": "/assets/traits/DA_Mosher19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2) 20% 攻速，8% 全能吸血"
+        },
+        {
+          "count": 4,
+          "style": 3,
+          "desc": "(4) 35% 攻速，10% 全能吸血"
+        },
+        {
+          "count": 6,
+          "style": 5,
+          "desc": "(6) 55% 攻速、12% 全能吸血"
+        }
+      ]
     },
     {
       "id": "DA_IonicSpark19",
@@ -1242,24 +1279,24 @@
       ]
     },
     {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "在戰鬥的前12秒，我方最強大的關會被黯霧圍繞，使她無法被普攻指定。友軍在黯霧中時會獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "旋律之心",
+      "desc": "在戰鬥的前12秒，我方最強大的關會被黯霧圍繞，使她無法被普攻指定。友軍在黯霧中時會獲得10%續戰力。",
+      "icon": "/assets/traits/DA_Gwen19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
       "id": "DA_Malzahar19_UniqueTrait",
       "name": "作曲",
       "desc": "神祕樂器可能會出現在你的商店裡。每種稀有度各有一個。\n\n每擁有一個，我方隊伍增加3%魔攻。馬爾札哈獲得雙倍效果。\n\n若他已造成60000傷害且你擁有全部5種樂器，馬爾札哈就會創作他的傑作，解鎖巴龍納什。",
       "icon": "/assets/traits/DA_Malzahar19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Amumu19_UniqueTrait",
-      "name": "情緒搖滾",
-      "desc": "戰鬥開始時，若阿姆姆沒有相鄰的友軍，獲得25/40/55雙防。",
-      "icon": "/assets/traits/DA_Amumu19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1298,40 +1335,17 @@
       ]
     },
     {
-      "id": "DA_Mosher19",
-      "name": "殺戮者",
-      "desc": "殺戮者獲得攻速和全能吸血，最多增加100%，取決於自身已損失生命。",
-      "icon": "/assets/traits/DA_Mosher19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2) 20% 攻速，8% 全能吸血"
-        },
-        {
-          "count": 4,
-          "style": 3,
-          "desc": "(4) 35% 攻速，10% 全能吸血"
-        },
-        {
-          "count": 6,
-          "style": 5,
-          "desc": "(6) 55% 攻速、12% 全能吸血"
-        }
-      ]
-    },
-    {
-      "id": "DA_TwistedFate19_UniqueTrait",
-      "name": "探戈",
-      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
-      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "id": "DA_MissFortune19_UniqueTrait",
+      "name": "8-Bit",
+      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
+      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
       "levels": []
     },
     {
-      "id": "DA_TwistedFate19_UniqueTrait",
-      "name": "探戈",
-      "desc": "逆命將最靠近的友軍標記為他的探戈舞伴。該友軍被點燃熱情，獲得15%攻速，其傷害會對敵軍施加1%燃燒及33%重創，持續3秒。",
-      "icon": "/assets/traits/DA_TwistedFate19_UniqueTrait.svg",
+      "id": "DA_MissFortune19_UniqueTrait",
+      "name": "8-Bit",
+      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
+      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1358,20 +1372,6 @@
       ]
     },
     {
-      "id": "DA_MissFortune19_UniqueTrait",
-      "name": "8-Bit",
-      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
-      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_MissFortune19_UniqueTrait",
-      "name": "8-Bit",
-      "desc": "記錄我方隊伍的傷害分數，其中好運姐造成的傷害以三倍計算。突破高分時可獲得獎品。\n\n目前分數：?\n\n最高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
-      "icon": "/assets/traits/DA_MissFortune19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Alistar19_UniqueTrait",
       "name": "鄉村音樂",
       "desc": "戰鬥開始：如果我方最強大的亞歷斯塔擁有超過450額外生命，他會獲得15%續戰力。\n\n目前：?額外 生命",
@@ -1397,6 +1397,36 @@
       "name": "熱潮製造者",
       "desc": "超流行英雄每造成2500傷害或受到2500傷害，額外儲存一層超流行熱度。\n\n此戰鬥已儲存熱度：?",
       "icon": "/assets/traits/DA_Teemo19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Heavenscale19",
+      "name": "古風",
+      "desc": "古風英雄提升能力值，並隨著玩家等級成長。",
+      "icon": "/assets/traits/DA_Heavenscale19.svg",
+      "levels": [
+        {
+          "count": 2,
+          "style": 2,
+          "desc": "(2)每級獲得2% 攻擊力 魔攻，以及2 護甲 魔抗。"
+        },
+        {
+          "count": 3,
+          "style": 3,
+          "desc": "(3) 以及每級獲得2% 生命。"
+        },
+        {
+          "count": 4,
+          "style": 5,
+          "desc": "(4) 從兩個可由古風英雄裝備的卷軸中選擇其一。其中一個卷軸會開啟一條通往等級11的危險道路。"
+        }
+      ]
+    },
+    {
+      "id": "DA_Janna19_UniqueTrait",
+      "name": "風之女神",
+      "desc": "戰鬥開始：我方最強大的珍娜釋放一道往前移動的龍捲風，擊飛路徑上的敵軍1.25/1.75/99秒。",
+      "icon": "/assets/traits/DA_Janna19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1444,36 +1474,6 @@
       "levels": []
     },
     {
-      "id": "DA_Heavenscale19",
-      "name": "古風",
-      "desc": "古風英雄提升能力值，並隨著玩家等級成長。",
-      "icon": "/assets/traits/DA_Heavenscale19.svg",
-      "levels": [
-        {
-          "count": 2,
-          "style": 2,
-          "desc": "(2)每級獲得2% 攻擊力 魔攻，以及2 護甲 魔抗。"
-        },
-        {
-          "count": 3,
-          "style": 3,
-          "desc": "(3) 以及每級獲得2% 生命。"
-        },
-        {
-          "count": 4,
-          "style": 5,
-          "desc": "(4) 從兩個可由古風英雄裝備的卷軸中選擇其一。其中一個卷軸會開啟一條通往等級11的危險道路。"
-        }
-      ]
-    },
-    {
-      "id": "DA_Janna19_UniqueTrait",
-      "name": "風之女神",
-      "desc": "戰鬥開始：我方最強大的珍娜釋放一道往前移動的龍捲風，擊飛路徑上的敵軍1.25/1.75/99秒。",
-      "icon": "/assets/traits/DA_Janna19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
       "id": "DA_Akali_TrueDamage19_UniqueTrait",
       "name": "自由發揮",
       "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
@@ -1485,6 +1485,20 @@
       "name": "自由發揮",
       "desc": "阿卡莉會在True Damage唱片的兩面分別獲得不同被動效果。A面可產生金錢。B面可回復玩家生命。",
       "icon": "/assets/traits/DA_Akali_TrueDamage19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "我方隊伍每秒回復0.8%最大生命。\n\n施放5次後，進入迪斯可狂熱，我方隊伍獲得125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
+      "levels": []
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯可",
+      "desc": "我方隊伍每秒回復0.8%最大生命。\n\n施放5次後，進入迪斯可狂熱，我方隊伍獲得125%攻速。",
+      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
       "levels": []
     },
     {
@@ -1492,20 +1506,6 @@
       "name": "哥特",
       "desc": "每場戰鬥中，我方最強大的婕莉首次對敵軍造成傷害時，吸血蝙蝠會從敵軍身上偷取8%物攻，並帶回給婕莉。",
       "icon": "/assets/traits/DA_Zeri19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "我方隊伍每秒回復0.8%最大生命。\n\n施放5次後，進入迪斯可狂熱，我方隊伍獲得125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
-      "levels": []
-    },
-    {
-      "id": "DA_Nunu19_UniqueTrait",
-      "name": "迪斯可",
-      "desc": "我方隊伍每秒回復0.8%最大生命。\n\n施放5次後，進入迪斯可狂熱，我方隊伍獲得125%攻速。",
-      "icon": "/assets/traits/DA_Nunu19_UniqueTrait.svg",
       "levels": []
     },
     {
